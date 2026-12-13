@@ -2512,6 +2512,7 @@ function expStatusText(key){
   return Object.keys(EXP_SRC).map(src=>{const x=s&&s.sources&&s.sources[src],lab=EXP_SRC[src];
     if(x&&x.status==='ok')return `${lab}: ✓ ${x.count||0} pronostici`;
     if(x&&x.status==='locked')return `${lab}: solo per abbonati${x.note?' ('+x.note+')':''}`;
+    if(x&&x.status==='error')return `${lab}: lettura non riuscita${x.note?' ('+x.note+')':''}, riprovo al prossimo controllo`;
     return `${lab}: non ancora disponibili`;}).join(' · ');
 }
 function expSummaryMsg(){
