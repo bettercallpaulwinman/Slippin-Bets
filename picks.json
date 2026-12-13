@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T16:20:16Z",
+ "updatedAt": "2026-12-13T19:14:31Z",
  "sports": {
   "nba": {
    "sources": {
@@ -175,17 +175,17 @@
     "pickdawgz": {
      "status": "ok",
      "count": 4,
-     "note": "4 partite trovate; la pagina elenco era una copia del giorno prima, possibili altre partite non coperte"
+     "note": "Pick letti in un giro precedente di oggi; in questo giro la pagina elenco non si è aperta (WebFetch). Lo slate di oggi ha 4 partite"
     },
     "pickswise": {
-     "status": "error",
-     "count": 0,
-     "note": "La pagina NHL viene servita in una copia vecchia (26/10): pick di oggi non leggibili"
+     "status": "ok",
+     "count": 4,
+     "note": "Quote tra pagina elenco e articolo a volte diverse: riportata la quota dell'articolo alla pubblicazione"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "Pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine trovato per oggi"
+     "note": "Pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine trovato per le partite di oggi"
     }
    },
    "games": [
@@ -202,9 +202,17 @@
        "stars": null,
        "reason": "Entrambi gli attacchi segnano molto e Boston ha superato 6.5 gol in 4 delle ultime 5.",
        "url": "https://pickdawgz.com/nhl-picks/bruins-vs-hurricanes-prediction-12-13-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 6",
+       "odds": 1.91,
+       "stars": 4,
+       "reason": "Boston senza riposo dopo il match di sabato e sempre Under in quella situazione; anche Carolina in serie di Under, primo confronto 2-1.",
+       "url": "https://www.pickswise.com/nhl/games/carolina-hurricanes-boston-bruins-nhl-2026-12-13-1300/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (Over). Pickswise non leggibile oggi per l'NHL. La bio dell'autore cita classifiche e record autodichiarati, non verificabili."
+     "consensus": "Disaccordo: PickDawgz Over 6.5, Pickswise Under 6 (4 stelle). Quote Pickswise incoerenti (-110 nell'articolo, -131 su linea 6.5 nell'elenco); la bio PickDawgz cita record autodichiarati, non verificabili."
     },
     {
      "start": "2026-12-13T23:00:00Z",
@@ -219,9 +227,17 @@
        "stars": null,
        "reason": "Columbus in forma in trasferta, dubbi sui portieri dei Rangers; entrambe al secondo match in due giorni.",
        "url": "https://pickdawgz.com/nhl-picks/blue-jackets-vs-rangers-prediction-12-13-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Blue Jackets vincente",
+       "odds": 2.3,
+       "stars": 2,
+       "reason": "Rangers deboli in porta senza Shesterkin e poco prolifici: valore sugli ospiti sfavoriti nonostante il back-to-back.",
+       "url": "https://www.pickswise.com/nhl/games/new-york-rangers-columbus-blue-jackets-nhl-2026-12-13-1800/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz. Quota incoerente nell'articolo (+115 nel titolo, +120 in tabella); la bio cita un 'sistema' con migliaia di pick vincenti, non verificabile. Non specificato se vale solo nei tempi regolamentari."
+     "consensus": "Accordo: entrambe le fonti su Columbus vincente (moneyline, non 3-Way). Quote incoerenti: PickDawgz +115/+120, Pickswise +130 (DraftKings +105); il 'sistema' citato dalla bio PickDawgz non è verificabile."
     },
     {
      "start": "2026-12-14T00:00:00Z",
@@ -236,9 +252,17 @@
        "stars": null,
        "reason": "Toronto debole in casa e in astinenza di gol, Bobrovsky ko nelle ultime 9; Ducks con il miglior power play.",
        "url": "https://pickdawgz.com/nhl-picks/ducks-vs-maple-leafs-prediction-12-13-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 6.5",
+       "odds": 1.71,
+       "stars": 4,
+       "reason": "Difese e portieri deboli da entrambe le parti e power play efficaci: attese molte occasioni anche con un totale alto.",
+       "url": "https://www.pickswise.com/nhl/games/toronto-maple-leafs-anaheim-ducks-nhl-2026-12-13-1900/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (Ducks da sfavoriti). Non specificato se il moneyline include supplementari/rigori."
+     "consensus": "Mercati diversi ma compatibili: PickDawgz Ducks vincente (cita il power play di Anaheim), Pickswise Over 6.5. Quota Pickswise incoerente (-140 nell'articolo, -116 nell'elenco)."
     },
     {
      "start": "2026-12-14T01:00:00Z",
@@ -253,9 +277,17 @@
        "stars": null,
        "reason": "Tampa fredda (1 vittoria nelle ultime 5, 6 gol) e in back-to-back; Blues forti in casa.",
        "url": "https://pickdawgz.com/nhl-picks/lightning-vs-blues-prediction-12-13-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Blues vincente",
+       "odds": 2.0,
+       "stars": 3,
+       "reason": "Tampa in back-to-back senza Hagel, Kucherov e Cirelli, probabile Hildeby in porta; Blues solidi in casa.",
+       "url": "https://www.pickswise.com/nhl/games/st-louis-blues-tampa-bay-lightning-nhl-2026-12-13-2000/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (Blues da sfavoriti). L'autore suggerisce di dividere la puntata tra pre-partita e dopo 40 minuti."
+     "consensus": "Accordo: entrambe le fonti sui Blues vincenti (moneyline, non 3-Way), stessi motivi (back-to-back e assenze di Tampa). Quote: PickDawgz +105, Pickswise +100 nell'articolo, +110 nell'elenco."
     }
    ]
   },
