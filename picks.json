@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T19:14:31Z",
+ "updatedAt": "2026-12-13T21:09:19Z",
  "sports": {
   "nba": {
    "sources": {
@@ -110,7 +110,7 @@
       {
        "src": "pickswise",
        "pick": "Rockets -10.5",
-       "odds": 1.93,
+       "odds": 1.95,
        "stars": 4,
        "reason": "Houston al completo e 10 vinte nelle ultime 12; Chicago con molti infortuni.",
        "url": "https://www.pickswise.com/nba/games/chicago-bulls-houston-rockets-nba-2026-12-13-1800/picks/"
@@ -135,7 +135,7 @@
       {
        "src": "pickswise",
        "pick": "Clippers +7.5",
-       "odds": 1.95,
+       "odds": 1.96,
        "stars": 2,
        "reason": "Spurs senza Fox e con Wembanyama in dubbio.",
        "url": "https://www.pickswise.com/nba/games/san-antonio-spurs-los-angeles-clippers-nba-2026-12-13-1900/picks/"
@@ -160,7 +160,7 @@
       {
        "src": "pickswise",
        "pick": "Pelicans -4.5",
-       "odds": 1.95,
+       "odds": 1.91,
        "stars": 2,
        "reason": "Kings tra le peggiori difese per punti concessi; Porter Jr. in gran forma.",
        "url": "https://www.pickswise.com/nba/games/sacramento-kings-new-orleans-pelicans-nba-2026-12-13-2100/picks/"
@@ -180,7 +180,7 @@
     "pickswise": {
      "status": "ok",
      "count": 4,
-     "note": "Quote tra pagina elenco e articolo a volte diverse: riportata la quota dell'articolo alla pubblicazione"
+     "note": "Quote aggiornate dalla pagina elenco per le partite non ancora iniziate; Sabres-Senators (lun. 14, 20:00 italiane) fuori finestra"
     },
     "cbs": {
      "status": "locked",
@@ -231,7 +231,7 @@
       {
        "src": "pickswise",
        "pick": "Blue Jackets vincente",
-       "odds": 2.3,
+       "odds": 2.15,
        "stars": 2,
        "reason": "Rangers deboli in porta senza Shesterkin e poco prolifici: valore sugli ospiti sfavoriti nonostante il back-to-back.",
        "url": "https://www.pickswise.com/nhl/games/new-york-rangers-columbus-blue-jackets-nhl-2026-12-13-1800/picks/"
@@ -256,7 +256,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6.5",
-       "odds": 1.71,
+       "odds": 1.87,
        "stars": 4,
        "reason": "Difese e portieri deboli da entrambe le parti e power play efficaci: attese molte occasioni anche con un totale alto.",
        "url": "https://www.pickswise.com/nhl/games/toronto-maple-leafs-anaheim-ducks-nhl-2026-12-13-1900/picks/"
@@ -281,7 +281,7 @@
       {
        "src": "pickswise",
        "pick": "Blues vincente",
-       "odds": 2.0,
+       "odds": 2.1,
        "stars": 3,
        "reason": "Tampa in back-to-back senza Hagel, Kucherov e Cirelli, probabile Hildeby in porta; Blues solidi in casa.",
        "url": "https://www.pickswise.com/nhl/games/st-louis-blues-tampa-bay-lightning-nhl-2026-12-13-2000/picks/"
