@@ -1,0 +1,65 @@
+{
+ "updatedAt": "2026-12-13T15:16:09Z",
+ "sports": {
+  "nba": {
+   "sources": {
+    "pickdawgz": {
+     "status": "pending",
+     "count": 0,
+     "note": "Pagina non leggibile in questa esecuzione automatica (permesso di lettura web non concesso): nessun pronostico riportato"
+    },
+    "pickswise": {
+     "status": "pending",
+     "count": 0,
+     "note": "Pagina non leggibile in questa esecuzione automatica (permesso di lettura web non concesso): nessun pronostico riportato"
+    },
+    "cbs": {
+     "status": "pending",
+     "count": 0,
+     "note": "Pagina non leggibile in questa esecuzione automatica (permesso di lettura web non concesso): nessun pronostico riportato"
+    }
+   },
+   "games": []
+  },
+  "nhl": {
+   "sources": {
+    "pickdawgz": {
+     "status": "pending",
+     "count": 0,
+     "note": "Pagina non leggibile in questa esecuzione automatica (permesso di lettura web non concesso): nessun pronostico riportato"
+    },
+    "pickswise": {
+     "status": "pending",
+     "count": 0,
+     "note": "Pagina non leggibile in questa esecuzione automatica (permesso di lettura web non concesso): nessun pronostico riportato"
+    },
+    "cbs": {
+     "status": "pending",
+     "count": 0,
+     "note": "Pagina non leggibile in questa esecuzione automatica (permesso di lettura web non concesso): nessun pronostico riportato"
+    }
+   },
+   "games": []
+  },
+  "nfl": {
+   "sources": {
+    "pickdawgz": {
+     "status": "pending",
+     "count": 0,
+     "note": "Pagina non leggibile in questa esecuzione automatica (permesso di lettura web non concesso): nessun pronostico riportato"
+    },
+    "pickswise": {
+     "status": "pending",
+     "count": 0,
+     "note": "Pagina non leggibile in questa esecuzione automatica (permesso di lettura web non concesso): nessun pronostico riportato"
+    },
+    "cbs": {
+     "status": "pending",
+     "count": 0,
+     "note": "Pagina non leggibile in questa esecuzione automatica (permesso di lettura web non concesso): nessun pronostico riportato"
+    }
+   },
+   "games": []
+  }
+ }
+}
