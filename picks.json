@@ -1,16 +1,17 @@
 {
- "updatedAt": "2026-12-14T11:16:42Z",
+ "updatedAt": "2026-12-14T12:14:35Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
-     "count": 8
+     "status": "error",
+     "count": 8,
+     "note": "pagine elenco rifiutate da WebFetch in questo giro; pick dal giro delle 12:16"
     },
     "pickswise": {
      "status": "ok",
      "count": 5,
-     "note": "Pick esperti solo per 3 partite (best bet dell'articolo del giorno + pick per partita); nessuna stella mostrata, solo fiducia Medium"
+     "note": "Best bet del 14/12 riletti (3 partite); pagina elenco rifiutata da WebFetch; nessuna stella, solo fiducia Medium"
     },
     "cbs": {
      "status": "locked",
@@ -289,7 +290,7 @@
        "pick": "Mavericks -6.5",
        "odds": 1.88,
        "stars": null,
-       "reason": "Uno dei tre best bet Pickswise del giorno; motivo non dettagliato nella parte letta.",
+       "reason": "Bucks 5-21 e 1-11 in trasferta, tre sconfitte di fila; Dallas 8-5 in casa e reduce dal +34 sui Blazers.",
        "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-14-picks-predictions/"
       }
      ],
@@ -350,14 +351,14 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "Nessun articolo trovato per Sabres-Senators; pagina elenco disponibile solo in copia del 13/12"
+     "note": "pagine elenco rifiutate da WebFetch in questo giro; pick dal giro delle 12:16"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 1,
-     "note": "La pagina elenco mostra un solo pick per lunedì 14"
+     "note": "pagine elenco rifiutate da WebFetch in questo giro; pick dal giro delle 12:16"
     },
     "cbs": {
      "status": "locked",
@@ -524,12 +525,12 @@
     "pickdawgz": {
      "status": "error",
      "count": 0,
-     "note": "Pagina elenco NFL disponibile solo in copia del 13/12; articolo Steelers-Jaguars non trovato"
+     "note": "Pagina elenco NFL rifiutata da WebFetch; articolo Steelers-Jaguars non trovato"
     },
     "pickswise": {
      "status": "ok",
      "count": 2,
-     "note": "Pickswise NFL mostra livelli di fiducia (Max/High/Medium/Fair) invece delle stelle"
+     "note": "Pagina Steelers-Jaguars riletta: pick confermati; fiducia (High/Medium) invece delle stelle"
     },
     "cbs": {
      "status": "ok",
