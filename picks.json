@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-14T13:15:36Z",
+ "updatedAt": "2026-12-14T14:14:48Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 8,
-     "note": "pagina elenco NBA rifiutata da WebFetch in questo giro; pick dai giri precedenti"
+     "status": "ok",
+     "count": 11,
+     "note": "pagina elenco NBA letta (11 partite del 14/12); nuovi articoli Warriors-Grizzlies, Timberwolves-Jazz, Pelicans-Lakers"
     },
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "best bet del 14/12 e pagine partita; fiducia Medium invece delle stelle"
+     "note": "best bet NBA del 14/12 (Raptors, Mavericks, Rockets) confermati; fiducia Medium invece delle stelle"
     },
     "cbs": {
      "status": "locked",
@@ -297,6 +297,23 @@
      "consensus": "Accordo sui Mavericks con lo spread (-7.5 PickDawgz, -6.5 Pickswise): linee diverse di un punto."
     },
     {
+     "start": "2026-12-15T01:00:00Z",
+     "comp": "NBA",
+     "home": "Memphis Grizzlies",
+     "away": "Golden State Warriors",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Grizzlies +1.5",
+       "odds": 1.87,
+       "stars": null,
+       "reason": "Grizzlies 17-9 ATS e già 2-0 sui Warriors in stagione; Golden State 2-8 nelle ultime 10 in trasferta e con acciacchi.",
+       "url": "https://pickdawgz.com/nba-picks/warriors-vs-grizzlies-prediction-12-14-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Grizzlies +1.5); Pickswise cita la partita senza pronostico."
+    },
+    {
      "start": "2026-12-15T01:30:00Z",
      "comp": "NBA",
      "home": "Houston Rockets",
@@ -353,6 +370,40 @@
       }
      ],
      "consensus": "Disaccordo netto: PickDawgz sugli Hawks +2.5, Pickswise sui Suns -2.5 (i bookmaker indicati nella pagina danno però Suns -1.5/-2: linea da verificare)."
+    },
+    {
+     "start": "2026-12-15T02:00:00Z",
+     "comp": "NBA",
+     "home": "Utah Jazz",
+     "away": "Minnesota Timberwolves",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Timberwolves -4.5",
+       "odds": 1.89,
+       "stars": null,
+       "reason": "Timberwolves 18-8 ATS, la miglior squadra della lega contro lo spread; i rientri dei Jazz pesano poco su questa partita.",
+       "url": "https://pickdawgz.com/nba-picks/timberwolves-vs-jazz-prediction-12-14-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Timberwolves -4.5); nessun pronostico Pickswise trovato."
+    },
+    {
+     "start": "2026-12-15T03:00:00Z",
+     "comp": "NBA",
+     "home": "Los Angeles Lakers",
+     "away": "New Orleans Pelicans",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Pelicans +6.5",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Lakers senza Luka Doncic; Pelicans spesso a segno contro lo spread nel secondo match di back-to-back, con Porter Jr. in più in attacco.",
+       "url": "https://pickdawgz.com/nba-picks/pelicans-vs-lakers-prediction-12-14-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Pelicans +6.5); Pickswise cita la partita senza pronostico."
     }
    ]
   },
@@ -361,12 +412,12 @@
     "pickdawgz": {
      "status": "ok",
      "count": 2,
-     "note": "articoli Mammoth-Avalanche e Canucks-Sharks del 14/12"
+     "note": "pagina elenco NHL rifiutata da WebFetch in questo giro; pick dai giri precedenti (Mammoth-Avalanche, Canucks-Sharks)"
     },
     "pickswise": {
      "status": "error",
      "count": 1,
-     "note": "pagina elenco NHL servita solo in copia vecchia (ottobre); pick dai giri precedenti"
+     "note": "pagine NHL servite solo in copia vecchia (ottobre); pick dai giri precedenti"
     },
     "cbs": {
      "status": "locked",
@@ -542,8 +593,8 @@
     },
     "cbs": {
      "status": "ok",
-     "count": 1,
-     "note": "solo modello SportsLine (Over 37.5); pagina /nfl/picks/experts/ rifiutata da WebFetch"
+     "count": 2,
+     "note": "pagina esperti Week 14 (5 su 7 Steelers +6.5) e modello SportsLine (Over 37.5)"
     }
    },
    "games": [
@@ -1133,9 +1184,17 @@
        "stars": null,
        "reason": "Il modello SportsLine indica gratis l'Over (articolo aggiornato il 14/12, Jaguars -6, totale 37.5); lato dello spread a pagamento.",
        "url": "https://www.sportsline.com/insiders/steelers-vs-jaguars-odds-line-time-proven-computer-model-reveals-picks-for-2026-nfl-week-14-monday-night-football-matchup/"
+      },
+      {
+       "src": "cbs",
+       "pick": "5 su 7 esperti: Steelers +6.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Maggioranza degli esperti CBS (pagina Week 14) con gli Steelers contro lo spread; 2 su 7 con Jaguars -6.5.",
+       "url": "https://www.cbssports.com/nfl/picks/experts/"
       }
      ],
-     "consensus": "Disaccordo sul totale: Pickswise Under 39.5 per pioggia e vento (ma nella stessa pagina il mercato è a 37.5), modello SportsLine Over 37.5. Pickswise su Jaguars -6.5; maggioranza esperti CBS non disponibile. Record del modello (71-56) non verificabile."
+     "consensus": "Disaccordo sullo spread: Pickswise Jaguars -6.5, 5 esperti CBS su 7 Steelers +6.5. Disaccordo anche sul totale: Pickswise Under 39.5 (pioggia e vento), modello SportsLine Over 37.5. Record del modello (71-56) non verificabile."
     }
    ]
   }
