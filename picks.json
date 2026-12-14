@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T18:14:44Z",
+ "updatedAt": "2026-12-14T19:09:03Z",
  "sports": {
   "nba": {
    "sources": {
@@ -480,8 +480,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 4,
-     "note": "pagina pick NHL del 14/12 letta; 3-Way Moneyline solo tempi regolamentari"
+     "count": 5,
+     "note": "pagina pick NHL del 14/12 riletta: 5 pick con stelle; 3-Way Moneyline solo tempi regolamentari"
     },
     "cbs": {
      "status": "locked",
@@ -599,7 +599,7 @@
       {
        "src": "pickswise",
        "pick": "Senators vincente (3-Way, solo tempi regolamentari)",
-       "odds": 1.91,
+       "odds": 2.05,
        "stars": 4,
        "reason": "Ottawa prima nell'Atlantic, Ullmark in forma; attesa reazione in casa dopo lo shutout subito.",
        "url": "https://www.pickswise.com/nhl/games/ottawa-senators-buffalo-sabres-nhl-2026-12-14-1400/picks/"
@@ -624,7 +624,7 @@
       {
        "src": "pickswise",
        "pick": "Panthers vincente",
-       "odds": 1.74,
+       "odds": 1.8,
        "stars": 4,
        "reason": "Florida 3 vittorie di fila e 8-2-0 nelle ultime 10, Markstrom 8 vittorie consecutive.",
        "url": "https://www.pickswise.com/nhl/games/philadelphia-flyers-florida-panthers-nhl-2026-12-14-1900/picks/"
@@ -649,7 +649,7 @@
       {
        "src": "pickswise",
        "pick": "Canadiens vincente",
-       "odds": 1.91,
+       "odds": 1.87,
        "stars": 3,
        "reason": "Edmonton forse stanca a fine lungo viaggio; Montreal vince largo in casa.",
        "url": "https://www.pickswise.com/nhl/games/montr-al-canadiens-edmonton-oilers-nhl-2026-12-14-1930/picks/"
@@ -670,9 +670,17 @@
        "stars": null,
        "reason": "Colorado 10-2-2 in casa e in cerca di riscatto dopo due sconfitte; Utah debole in trasferta.",
        "url": "https://pickdawgz.com/nhl-picks/mammoth-vs-avalanche-prediction-12-14-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 6.5",
+       "odds": 1.72,
+       "stars": 3,
+       "reason": "Colorado ha segnato solo quattro gol nelle ultime tre partite: si punta su una gara con pochi gol.",
+       "url": "https://www.pickswise.com/nhl/games/colorado-avalanche-utah-mammoth-nhl-2026-12-14-2100/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (moneyline). Quota incoerente nell'articolo: -148 in tabella, -145 nel testo."
+     "consensus": "Fonti non sovrapponibili: PickDawgz sceglie l'Avalanche vincente, Pickswise l'Under 6.5 (3 stelle); compatibili se Colorado vince in una gara chiusa."
     },
     {
      "start": "2026-12-15T03:00:00Z",
