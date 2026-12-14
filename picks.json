@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T21:09:22Z",
+ "updatedAt": "2026-12-14T22:14:23Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 14,
-     "note": "pagina pick NBA del 14/12 riletta: 11 pick con stelle + 3 best bet; pagine delle singole partite non leggibili"
+     "note": "pagina pick NBA del 14/12 riletta alle 23:15 (quote aggiornate); alcune linee differiscono tra titolo e tabella della pagina"
     },
     "cbs": {
      "status": "locked",
@@ -220,7 +220,7 @@
       {
        "src": "pickswise",
        "pick": "Under 212.5",
-       "odds": 1.95,
+       "odds": 1.93,
        "stars": 2,
        "reason": "Entrambe in back-to-back e Detroit concede il minor numero di triple della lega.",
        "url": "https://www.pickswise.com/nba/games/detroit-pistons-brooklyn-nets-nba-2026-12-14-1900/picks/"
@@ -245,7 +245,7 @@
       {
        "src": "pickswise",
        "pick": "76ers -2.5",
-       "odds": 1.96,
+       "odds": 1.98,
        "stars": 5,
        "reason": "Franz Wagner out per la caviglia e Orlando 1-7 in casa.",
        "url": "https://www.pickswise.com/nba/games/orlando-magic-philadelphia-76ers-nba-2026-12-14-1900/picks/"
@@ -269,8 +269,8 @@
       },
       {
        "src": "pickswise",
-       "pick": "Under 214.5",
-       "odds": 1.95,
+       "pick": "Under 213.5",
+       "odds": 1.92,
        "stars": 2,
        "reason": "Boston alla terza gara in quattro sere; Kyshawn George in dubbio per Washington.",
        "url": "https://www.pickswise.com/nba/games/boston-celtics-washington-wizards-nba-2026-12-14-1930/picks/"
@@ -295,7 +295,7 @@
       {
        "src": "pickswise",
        "pick": "Heat -7.5",
-       "odds": 1.97,
+       "odds": 1.95,
        "stars": 3,
        "reason": "Bulls reduci dalla vittoria a sorpresa sui Rockets della sera prima, possibile calo.",
        "url": "https://www.pickswise.com/nba/games/chicago-bulls-miami-heat-nba-2026-12-14-2000/picks/"
@@ -411,7 +411,7 @@
       {
        "src": "pickswise",
        "pick": "Suns -1.5",
-       "odds": 1.91,
+       "odds": 1.93,
        "stars": 3,
        "reason": "Atlanta senza Jalen Johnson e forse senza Lu Dort.",
        "url": "https://www.pickswise.com/nba/games/phoenix-suns-atlanta-hawks-nba-2026-12-14-2100/picks/"
@@ -461,7 +461,7 @@
       {
        "src": "pickswise",
        "pick": "Under 226.5",
-       "odds": 1.95,
+       "odds": 1.93,
        "stars": 3,
        "reason": "Pick dalla pagina elenco Pickswise; la pagina della partita non era leggibile, motivazione non disponibile.",
        "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-new-orleans-pelicans-nba-2026-12-14-2200/picks/"
