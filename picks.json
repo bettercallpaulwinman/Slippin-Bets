@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T16:10:29Z",
+ "updatedAt": "2026-12-14T18:14:44Z",
  "sports": {
   "nba": {
    "sources": {
@@ -10,8 +10,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 11,
-     "note": "pagina pick NBA e best bets del 14/12 lette (8 pick con stelle + 3 best bet)"
+     "count": 14,
+     "note": "pagina pick NBA del 14/12 riletta: 11 pick con stelle + 3 best bet; pagine delle singole partite non leggibili"
     },
     "cbs": {
      "status": "locked",
@@ -349,9 +349,17 @@
        "stars": null,
        "reason": "Grizzlies 17-9 ATS e già 2-0 sui Warriors in stagione; Golden State 2-8 nelle ultime 10 in trasferta e con acciacchi.",
        "url": "https://pickdawgz.com/nba-picks/warriors-vs-grizzlies-prediction-12-14-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 224.5",
+       "odds": 1.95,
+       "stars": 4,
+       "reason": "Pick dalla pagina elenco Pickswise; la pagina della partita non era leggibile, motivazione non disponibile.",
+       "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-golden-state-warriors-nba-2026-12-14-2000/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (Grizzlies +1.5); Pickswise cita la partita senza pronostico."
+     "consensus": "Mercati diversi: PickDawgz Grizzlies +1.5, Pickswise Under 224.5 (4 stelle); compatibili, nessun conflitto diretto."
     },
     {
      "start": "2026-12-15T01:30:00Z",
@@ -424,9 +432,17 @@
        "stars": null,
        "reason": "Timberwolves 18-8 ATS, la miglior squadra della lega contro lo spread; i rientri dei Jazz pesano poco su questa partita.",
        "url": "https://pickdawgz.com/nba-picks/timberwolves-vs-jazz-prediction-12-14-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 225.5",
+       "odds": 1.96,
+       "stars": 3,
+       "reason": "Pick dalla pagina elenco Pickswise; la pagina della partita non era leggibile, motivazione non disponibile.",
+       "url": "https://www.pickswise.com/nba/games/utah-jazz-minnesota-timberwolves-nba-2026-12-14-2100/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (Timberwolves -4.5); nessun pronostico Pickswise trovato."
+     "consensus": "Mercati diversi: PickDawgz Timberwolves -4.5, Pickswise Over 225.5 (3 stelle); nessun conflitto diretto."
     },
     {
      "start": "2026-12-15T03:00:00Z",
@@ -441,9 +457,17 @@
        "stars": null,
        "reason": "Lakers senza Luka Doncic; Pelicans spesso a segno contro lo spread nel secondo match di back-to-back, con Porter Jr. in più in attacco.",
        "url": "https://pickdawgz.com/nba-picks/pelicans-vs-lakers-prediction-12-14-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 226.5",
+       "odds": 1.95,
+       "stars": 3,
+       "reason": "Pick dalla pagina elenco Pickswise; la pagina della partita non era leggibile, motivazione non disponibile.",
+       "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-new-orleans-pelicans-nba-2026-12-14-2200/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (Pelicans +6.5); Pickswise cita la partita senza pronostico."
+     "consensus": "Mercati diversi: PickDawgz Pelicans +6.5, Pickswise Under 226.5 (3 stelle; la pagina mostra sia 226.5 sia 227.5 come linea)."
     }
    ]
   },
