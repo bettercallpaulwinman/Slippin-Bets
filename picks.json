@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T19:09:03Z",
+ "updatedAt": "2026-12-14T21:09:22Z",
  "sports": {
   "nba": {
    "sources": {
@@ -16,7 +16,7 @@
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per oggi"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 14/12 (ricontrollato)"
     }
    },
    "games": [
@@ -486,7 +486,7 @@
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per oggi"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 14/12 (ricontrollato)"
     }
    },
    "games": [
@@ -599,13 +599,13 @@
       {
        "src": "pickswise",
        "pick": "Senators vincente (3-Way, solo tempi regolamentari)",
-       "odds": 2.05,
+       "odds": null,
        "stars": 4,
        "reason": "Ottawa prima nell'Atlantic, Ullmark in forma; attesa reazione in casa dopo lo shutout subito.",
        "url": "https://www.pickswise.com/nhl/games/ottawa-senators-buffalo-sabres-nhl-2026-12-14-1400/picks/"
       }
      ],
-     "consensus": "Solo Pickswise. Il 3-Way Moneyline vale solo nei tempi regolamentari. Quota cambiata nei vari giri (ora -110)."
+     "consensus": "Solo Pickswise: Senators vincenti nei tempi regolamentari (3-Way Moneyline, il pareggio dopo 60' perde). Quote incoerenti sulla pagina: -195 (DraftKings) nella scheda, -116 (Bet365) in tabella."
     },
     {
      "start": "2026-12-15T00:00:00Z",
@@ -649,7 +649,7 @@
       {
        "src": "pickswise",
        "pick": "Canadiens vincente",
-       "odds": 1.87,
+       "odds": 1.91,
        "stars": 3,
        "reason": "Edmonton forse stanca a fine lungo viaggio; Montreal vince largo in casa.",
        "url": "https://www.pickswise.com/nhl/games/montr-al-canadiens-edmonton-oilers-nhl-2026-12-14-1930/picks/"
