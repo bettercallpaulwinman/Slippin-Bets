@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-15T21:09:48Z",
+ "updatedAt": "2026-12-15T22:14:18Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "error",
      "count": 2,
-     "note": "pagina elenco non disponibile; nessun nuovo articolo del 15/12 trovato via ricerca alle 21:09 UTC; mantenuti i 2 pick già presenti"
+     "note": "nessun articolo NBA del 15/12 trovato (pagina elenco e ricerca, 22:15 UTC); mantenuti i 2 pick già presenti"
     },
     "pickswise": {
      "status": "ok",
      "count": 2,
-     "note": "letta la pagina elenco alle 21:09 UTC: 2 pick del 15/12, invariati"
+     "note": "letta la pagina elenco alle 22:15 UTC: 2 pick del 15/12 (quota Nuggets aggiornata)"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 21:09 UTC)"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 22:15 UTC)"
     }
    },
    "games": [
@@ -361,7 +361,7 @@
       {
        "src": "pickswise",
        "pick": "Nuggets vincente",
-       "odds": 1.78,
+       "odds": 1.79,
        "stars": 3,
        "reason": "Denver in crescita (2 vittorie nelle ultime 3), Portland con 3 sconfitte di fila e attacco in difficoltà.",
        "url": "https://www.pickswise.com/nba/games/portland-trail-blazers-denver-nuggets-nba-2026-12-15-2300/picks/"
@@ -376,17 +376,17 @@
     "pickdawgz": {
      "status": "error",
      "count": 9,
-     "note": "pagina elenco non disponibile; nessun nuovo articolo del 15/12 trovato via ricerca alle 21:09 UTC; mantenuti i 9 pick già presenti"
+     "note": "nessun nuovo articolo NHL del 15/12 trovato (22:15 UTC); mantenuti i 9 pick già presenti"
     },
     "pickswise": {
      "status": "ok",
      "count": 11,
-     "note": "letta la pagina elenco alle 21:09 UTC: 11 pick del 15/12 (quote aggiornate, aggiunto Islanders-Mammoth)"
+     "note": "alle 22:15 UTC WebFetch ha restituito solo una copia vecchia della pagina elenco; mantenuti gli 11 pick del 15/12 letti alle 21:09 UTC"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 21:09 UTC)"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 22:15 UTC)"
     }
    },
    "games": [
