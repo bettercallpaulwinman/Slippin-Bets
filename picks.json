@@ -1,50 +1,25 @@
 {
- "updatedAt": "2026-12-15T13:09:50Z",
+ "updatedAt": "2026-12-15T14:14:07Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "articoli del 15/12 (2 partite NBA in programma); nessun aggiornamento alle 13:15 UTC"
+     "note": "pagina rifiutata da WebFetch alle 14:14 UTC; restano i pick del 15/12 letti in precedenza"
     },
     "pickswise": {
      "status": "ok",
      "count": 2,
-     "note": "pagina elenco del 15/12 letta alle 13:15 UTC: 2 partite, pick invariati"
+     "note": "pagina elenco del 15/12 letta alle 14:14 UTC: 2 partite, pick invariati (Cavaliers +162, Nuggets -124)"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 13:15 UTC)"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 14:14 UTC)"
     }
    },
    "games": [
-    {
-     "start": "2026-12-14T02:00:00Z",
-     "comp": "NBA",
-     "home": "Sacramento Kings",
-     "away": "New Orleans Pelicans",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Pelicans -4.5",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Pelicans 5 vinte (e coperte) nelle ultime 6 sfide; l'autore non vuole puntare sui Kings.",
-       "url": "https://pickdawgz.com/nba-picks/pelicans-vs-kings-prediction-12-13-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Pelicans -4.5",
-       "odds": 1.91,
-       "stars": 2,
-       "reason": "Kings tra le peggiori difese per punti concessi; Porter Jr. in gran forma.",
-       "url": "https://www.pickswise.com/nba/games/sacramento-kings-new-orleans-pelicans-nba-2026-12-13-2100/picks/"
-      }
-     ],
-     "consensus": "Accordo pieno: entrambe su Pelicans -4.5, ma con convinzione moderata (Pickswise 2 stelle, PickDawgz 'Pelicans o niente')."
-    },
     {
      "start": "2026-12-15T00:00:00Z",
      "comp": "NBA",
@@ -399,19 +374,19 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 8,
-     "note": "8 articoli del 15/12; nessun articolo trovato su Flames-Sabres e Maple Leafs-Wild; pagina elenco servita in copia del 14/12 (ricontrollato alle 13:15 UTC)"
+     "note": "pagina rifiutata da WebFetch alle 14:14 UTC; restano gli 8 pick del 15/12 letti in precedenza"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 8,
-     "note": "7 pick dalla pagina elenco del 15/12 + Bruins dall'articolo best bets del 15/12 (letti alle 13:15 UTC)"
+     "note": "alle 14:14 UTC WebFetch ha servito una copia vecchia (26/10) della pagina elenco; restano gli 8 pick del 15/12 letti in precedenza"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 13:15 UTC)"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 14:14 UTC)"
     }
    },
    "games": [
@@ -771,55 +746,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-14T01:20:00Z",
-     "comp": "NFL – Week 14",
-     "home": "Green Bay Packers",
-     "away": "Buffalo Bills",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Bills -2.5",
-       "odds": 1.88,
-       "stars": null,
-       "reason": "Buffalo superiore; Green Bay ha concesso 26+ punti in 3 delle ultime 4.",
-       "url": "https://pickdawgz.com/nfl-picks/bills-vs-packers-prediction-12-13-2026-todays-nfl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 49.5",
-       "odds": 1.91,
-       "stars": null,
-       "reason": "Difesa sulle corse dei Packers debole contro l'attacco Bills, meteo asciutto e senza vento. (fiducia Pickswise: Max)",
-       "url": "https://www.pickswise.com/nfl/games/green-bay-packers-buffalo-bills-nfl-2026-12-13-2020/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Bills -2.5",
-       "odds": 1.89,
-       "stars": null,
-       "reason": "Bills favoriti per l'attacco completo contro la difesa Packers. (fiducia Pickswise: High)",
-       "url": "https://www.pickswise.com/nfl/games/green-bay-packers-buffalo-bills-nfl-2026-12-13-2020/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "4 su 7 esperti: Packers +2.5",
-       "odds": null,
-       "stars": null,
-       "reason": "Maggioranza dei 7 esperti CBS Sports contro lo spread (tabella settimana 14).",
-       "url": "https://www.cbssports.com/nfl/news/nfl-week-14-expert-picks-odds-best-bets-teasers-survivor-picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Over 49.5 (R.J. White, SportsLine)",
-       "odds": 1.88,
-       "stars": null,
-       "reason": "L'Over è uscito in 4 delle 6 trasferte dei Bills; il pick sullo spread è a pagamento.",
-       "url": "https://www.cbssports.com/betting/news/sunday-night-football-prediction-odds-time-packers-bills-picks/"
-      }
-     ],
-     "consensus": "Accordo sull'Over 49.5 (Pickswise best bet e R.J. White) e sui Bills -2.5 (PickDawgz e Pickswise); la maggioranza CBS (4 su 7) va invece sui Packers +2.5. Il totale di mercato è salito a 51.5."
-    },
     {
      "start": "2026-12-15T01:15:00Z",
      "comp": "NFL – Week 14",
