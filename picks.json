@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-15T19:14:11Z",
+ "updatedAt": "2026-12-15T20:14:10Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "error",
      "count": 2,
-     "note": "pagina elenco rifiutata da WebFetch alle 19:15 UTC; nessun nuovo articolo trovato via ricerca; mantenuti i 2 pick del 15/12"
+     "note": "pagina elenco rifiutata da WebFetch alle 20:20 UTC; nessun nuovo articolo del 15/12 trovato via ricerca; mantenuti i 2 pick già presenti"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "pagina elenco del 15/12 letta alle 19:15 UTC: 2 partite, pick invariati; quota Cavaliers aggiornata a +188"
+     "note": "pagina elenco rifiutata da WebFetch alle 20:20 UTC; mantenuti i 2 pick letti alle 19:15 UTC"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 19:15 UTC)"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 20:20 UTC)"
     }
    },
    "games": [
@@ -376,17 +376,17 @@
     "pickdawgz": {
      "status": "error",
      "count": 9,
-     "note": "pagina elenco rifiutata da WebFetch alle 19:15 UTC; nessun nuovo articolo trovato via ricerca (Flames-Sabres, Leafs-Wild); mantenuti i 9 pick del 15/12"
+     "note": "pagina elenco rifiutata da WebFetch alle 20:20 UTC; nessun nuovo articolo del 15/12 trovato via ricerca; mantenuti i 9 pick già presenti"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 10,
-     "note": "pagina elenco del 15/12 letta alle 19:15 UTC: 10 partite, aggiunti Kraken-Predators e Jets-Blues"
+     "note": "pagina elenco rifiutata da WebFetch alle 20:20 UTC; mantenuti i 10 pick letti alle 19:15 UTC"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 19:15 UTC)"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 20:20 UTC)"
     }
    },
    "games": [
