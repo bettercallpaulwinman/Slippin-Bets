@@ -1,50 +1,25 @@
 {
- "updatedAt": "2026-12-15T11:16:57Z",
+ "updatedAt": "2026-12-15T12:09:08Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 2,
-     "note": "articoli del 15/12 (2 partite NBA in programma)"
+     "note": "articoli del 15/12 (2 partite NBA in programma); ricontrollato alle 12:08 UTC: nessun aggiornamento"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "pagina pick NBA del 15/12; quota Nuggets incoerente tra testo e tabella"
+     "note": "alle 12:08 UTC WebFetch ha restituito solo una copia di ottobre; restano i pick del 15/12 letti alle 11:17 UTC"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12; ricontrollato alle 12:08 UTC: nessun aggiornamento"
     }
    },
    "games": [
-    {
-     "start": "2026-12-14T00:00:00Z",
-     "comp": "NBA",
-     "home": "San Antonio Spurs",
-     "away": "Los Angeles Clippers",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Clippers +6.5",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Spurs in calo dopo la finale di NBA Cup, 10-16 contro lo spread e acciaccati; Clippers più sani.",
-       "url": "https://pickdawgz.com/nba-picks/clippers-vs-spurs-prediction-12-13-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Clippers +7.5",
-       "odds": 1.96,
-       "stars": 2,
-       "reason": "Spurs senza Fox e con Wembanyama in dubbio.",
-       "url": "https://www.pickswise.com/nba/games/san-antonio-spurs-los-angeles-clippers-nba-2026-12-13-1900/picks/"
-      }
-     ],
-     "consensus": "Accordo: entrambe sui Clippers con i punti (+6.5 / +7.5); Pickswise però con fiducia bassa (2 stelle)."
-    },
     {
      "start": "2026-12-14T02:00:00Z",
      "comp": "NBA",
@@ -426,45 +401,20 @@
     "pickdawgz": {
      "status": "ok",
      "count": 8,
-     "note": "8 articoli del 15/12; nessun articolo su Flames-Sabres; pagina elenco servita in copia del 14/12"
+     "note": "8 articoli del 15/12; nessun articolo su Flames-Sabres; pagina elenco servita in copia del 14/12; ricontrollato alle 12:08 UTC: nessun aggiornamento"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 5,
-     "note": "pagina pick NHL del 15/12: 5 pick con stelle; 3-Way Moneyline solo tempi regolamentari"
+     "note": "alle 12:08 UTC WebFetch ha restituito solo una copia di ottobre; restano i pick del 15/12 letti alle 11:17 UTC"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12; ricontrollato alle 12:08 UTC: nessun aggiornamento"
     }
    },
    "games": [
-    {
-     "start": "2026-12-14T00:00:00Z",
-     "comp": "NHL",
-     "home": "Toronto Maple Leafs",
-     "away": "Anaheim Ducks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Ducks vincente",
-       "odds": 2.1,
-       "stars": null,
-       "reason": "Toronto debole in casa e in astinenza di gol, Bobrovsky ko nelle ultime 9; Ducks con il miglior power play.",
-       "url": "https://pickdawgz.com/nhl-picks/ducks-vs-maple-leafs-prediction-12-13-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 6.5",
-       "odds": 1.87,
-       "stars": 4,
-       "reason": "Difese e portieri deboli da entrambe le parti e power play efficaci: attese molte occasioni anche con un totale alto.",
-       "url": "https://www.pickswise.com/nhl/games/toronto-maple-leafs-anaheim-ducks-nhl-2026-12-13-1900/picks/"
-      }
-     ],
-     "consensus": "Mercati diversi ma compatibili: PickDawgz Ducks vincente (cita il power play di Anaheim), Pickswise Over 6.5. Quota Pickswise incoerente (-140 nell'articolo, -116 nell'elenco)."
-    },
     {
      "start": "2026-12-14T01:00:00Z",
      "comp": "NHL",
@@ -799,7 +749,7 @@
     "pickdawgz": {
      "status": "ok",
      "count": 0,
-     "note": "nessuna partita NFL fino a domani alle 12; Week 15 inizia giovedì 17/12. Restano i pick di Week 14 ancora recenti"
+     "note": "nessuna partita NFL fino a domani alle 12; Week 15 inizia giovedì 17/12. Restano i pick di Week 14 ancora recenti; ricontrollato alle 12:08 UTC: nessun aggiornamento"
     },
     "pickswise": {
      "status": "ok",
@@ -809,7 +759,7 @@
     "cbs": {
      "status": "ok",
      "count": 0,
-     "note": "nessuna partita NFL fino a domani alle 12; restano i pick di Week 14 ancora recenti"
+     "note": "nessuna partita NFL fino a domani alle 12; restano i pick di Week 14 ancora recenti; ricontrollato alle 12:08 UTC: nessun aggiornamento"
     }
    },
    "games": [
