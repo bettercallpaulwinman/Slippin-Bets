@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-15T16:14:16Z",
+ "updatedAt": "2026-12-15T17:13:59Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "error",
      "count": 2,
-     "note": "pagina elenco rifiutata da WebFetch alle 16:14 UTC; mantenuti i 2 pick del 15/12 letti alle 15:15 UTC"
+     "note": "pagina elenco rifiutata da WebFetch alle 17:13 UTC; mantenuti i 2 pick del 15/12 letti alle 15:15 UTC"
     },
     "pickswise": {
      "status": "ok",
      "count": 2,
-     "note": "pagina elenco del 15/12 letta alle 16:14 UTC: 2 partite, pick invariati (Cavaliers +164, Nuggets -124)"
+     "note": "pagina elenco del 15/12 letta alle 17:13 UTC: 2 partite, pick invariati; quote aggiornate (Cavaliers +165, Nuggets -122)"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 16:14 UTC)"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 17:13 UTC)"
     }
    },
    "games": [
@@ -336,7 +336,7 @@
       {
        "src": "pickswise",
        "pick": "Cavaliers vincente",
-       "odds": 2.62,
+       "odds": 2.65,
        "stars": 3,
        "reason": "Cleveland domina i precedenti recenti con San Antonio: underdog di valore intorno a +160 nonostante il record 10-15.",
        "url": "https://www.pickswise.com/nba/games/cleveland-cavaliers-san-antonio-spurs-nba-2026-12-15-2000/"
@@ -361,7 +361,7 @@
       {
        "src": "pickswise",
        "pick": "Nuggets vincente",
-       "odds": 1.81,
+       "odds": 1.82,
        "stars": 3,
        "reason": "Denver in crescita (2 vittorie nelle ultime 3), Portland con 3 sconfitte di fila e attacco in difficoltà.",
        "url": "https://www.pickswise.com/nba/games/portland-trail-blazers-denver-nuggets-nba-2026-12-15-2300/picks/"
@@ -376,17 +376,17 @@
     "pickdawgz": {
      "status": "error",
      "count": 9,
-     "note": "pagina elenco rifiutata da WebFetch alle 16:14 UTC; nessun nuovo articolo trovato via ricerca (Flames-Sabres, Leafs-Wild); mantenuti i 9 pick del 15/12"
+     "note": "pagina elenco rifiutata da WebFetch alle 17:13 UTC; nessun nuovo articolo trovato via ricerca (Flames-Sabres, Leafs-Wild); mantenuti i 9 pick del 15/12"
     },
     "pickswise": {
      "status": "ok",
      "count": 8,
-     "note": "pagina elenco del 15/12 letta alle 16:14 UTC: 8 partite, pick invariati"
+     "note": "pagina elenco del 15/12 letta alle 17:13 UTC: 8 partite, pick invariati; quote aggiornate"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 16:14 UTC)"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 17:13 UTC)"
     }
    },
    "games": [
@@ -524,7 +524,7 @@
       {
        "src": "pickswise",
        "pick": "Panthers vincente (3-Way, solo tempi regolamentari)",
-       "odds": 2.55,
+       "odds": 2.45,
        "stars": 4,
        "reason": "Florida in forma da quando ha recuperato gli infortunati, mentre Boston deve fare a meno di giocatori chiave.",
        "url": "https://www.pickswise.com/nhl/games/boston-bruins-florida-panthers-nhl-2026-12-15-1900/"
@@ -566,7 +566,7 @@
       {
        "src": "pickswise",
        "pick": "Hurricanes vincente (3-Way, solo tempi regolamentari)",
-       "odds": 1.65,
+       "odds": 1.67,
        "stars": 3,
        "reason": "Carolina campione in carica e più forte; Columbus 29ª per gol segnati (2.52 a partita).",
        "url": "https://www.pickswise.com/nhl/games/columbus-blue-jackets-carolina-hurricanes-nhl-2026-12-15-1900/picks/"
@@ -591,7 +591,7 @@
       {
        "src": "pickswise",
        "pick": "Devils vincente (3-Way, solo tempi regolamentari)",
-       "odds": 1.74,
+       "odds": 1.71,
        "stars": 3,
        "reason": "I Devils hanno battuto 9-2 i Rangers al MSG una settimana fa e dovrebbero ripetersi in casa.",
        "url": "https://www.pickswise.com/nhl/games/new-jersey-devils-new-york-rangers-nhl-2026-12-15-1900/picks/"
@@ -641,7 +641,7 @@
       {
        "src": "pickswise",
        "pick": "Kings vincente",
-       "odds": 1.83,
+       "odds": 1.8,
        "stars": 3,
        "reason": "Kings 7-5-2 in trasferta; Detroit 5-10-3 in casa e 7 sconfitte consecutive.",
        "url": "https://www.pickswise.com/nhl/games/detroit-red-wings-los-angeles-kings-nhl-2026-12-15-1930/picks/"
