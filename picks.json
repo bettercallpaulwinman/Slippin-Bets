@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-15T15:15:09Z",
+ "updatedAt": "2026-12-15T16:14:16Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "pagina elenco letta alle 15:15 UTC: 2 articoli del 15/12 (Spurs-Cavaliers, Nuggets-Trail Blazers), pick invariati"
+     "note": "pagina elenco rifiutata da WebFetch alle 16:14 UTC; mantenuti i 2 pick del 15/12 letti alle 15:15 UTC"
     },
     "pickswise": {
      "status": "ok",
      "count": 2,
-     "note": "pagina elenco del 15/12 letta alle 15:15 UTC: 2 partite, pick invariati (Cavaliers +162, Nuggets -124)"
+     "note": "pagina elenco del 15/12 letta alle 16:14 UTC: 2 partite, pick invariati (Cavaliers +164, Nuggets -124)"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 15:15 UTC)"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 16:14 UTC)"
     }
    },
    "games": [
@@ -374,19 +374,19 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 9,
-     "note": "articoli del 15/12 letti alle 15:15 UTC (aggiunto Islanders-Mammoth); la pagina elenco servita era una copia vecchia del 14/12"
+     "note": "pagina elenco rifiutata da WebFetch alle 16:14 UTC; nessun nuovo articolo trovato via ricerca (Flames-Sabres, Leafs-Wild); mantenuti i 9 pick del 15/12"
     },
     "pickswise": {
      "status": "ok",
      "count": 8,
-     "note": "pagina elenco del 15/12 letta alle 15:15 UTC: 8 partite; Panthers-Bruins ora Panthers 3-Way (4 stelle)"
+     "note": "pagina elenco del 15/12 letta alle 16:14 UTC: 8 partite, pick invariati"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 15:15 UTC)"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 16:14 UTC)"
     }
    },
    "games": [
