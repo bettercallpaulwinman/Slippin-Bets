@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-15T12:09:08Z",
+ "updatedAt": "2026-12-15T13:09:50Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 2,
-     "note": "articoli del 15/12 (2 partite NBA in programma); ricontrollato alle 12:08 UTC: nessun aggiornamento"
+     "note": "articoli del 15/12 (2 partite NBA in programma); nessun aggiornamento alle 13:15 UTC"
     },
     "pickswise": {
-     "status": "error",
+     "status": "ok",
      "count": 2,
-     "note": "alle 12:08 UTC WebFetch ha restituito solo una copia di ottobre; restano i pick del 15/12 letti alle 11:17 UTC"
+     "note": "pagina elenco del 15/12 letta alle 13:15 UTC: 2 partite, pick invariati"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12; ricontrollato alle 12:08 UTC: nessun aggiornamento"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 13:15 UTC)"
     }
    },
    "games": [
@@ -386,13 +386,13 @@
       {
        "src": "pickswise",
        "pick": "Nuggets vincente",
-       "odds": 1.83,
+       "odds": 1.81,
        "stars": 3,
        "reason": "Denver in crescita (2 vittorie nelle ultime 3), Portland con 3 sconfitte di fila e attacco in difficoltà.",
        "url": "https://www.pickswise.com/nba/games/portland-trail-blazers-denver-nuggets-nba-2026-12-15-2300/picks/"
       }
      ],
-     "consensus": "Fonti opposte: PickDawgz Blazers +1.5, Pickswise Nuggets vincenti (3 stelle). Quota Pickswise incoerente: +102 nel testo, -121 nella tabella."
+     "consensus": "Fonti opposte: PickDawgz Blazers +1.5, Pickswise Nuggets vincenti (3 stelle, ora -124). Nelle letture precedenti la quota Pickswise era incoerente (+102 nel testo, -121 in tabella)."
     }
    ]
   },
@@ -401,45 +401,20 @@
     "pickdawgz": {
      "status": "ok",
      "count": 8,
-     "note": "8 articoli del 15/12; nessun articolo su Flames-Sabres; pagina elenco servita in copia del 14/12; ricontrollato alle 12:08 UTC: nessun aggiornamento"
+     "note": "8 articoli del 15/12; nessun articolo trovato su Flames-Sabres e Maple Leafs-Wild; pagina elenco servita in copia del 14/12 (ricontrollato alle 13:15 UTC)"
     },
     "pickswise": {
-     "status": "error",
-     "count": 5,
-     "note": "alle 12:08 UTC WebFetch ha restituito solo una copia di ottobre; restano i pick del 15/12 letti alle 11:17 UTC"
+     "status": "ok",
+     "count": 8,
+     "note": "7 pick dalla pagina elenco del 15/12 + Bruins dall'articolo best bets del 15/12 (letti alle 13:15 UTC)"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12; ricontrollato alle 12:08 UTC: nessun aggiornamento"
+     "note": "pick degli esperti a pagamento; nessun articolo gratuito del modello SportsLine per le partite del 15/12 (ricontrollato alle 13:15 UTC)"
     }
    },
    "games": [
-    {
-     "start": "2026-12-14T01:00:00Z",
-     "comp": "NHL",
-     "home": "St. Louis Blues",
-     "away": "Tampa Bay Lightning",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Blues vincente",
-       "odds": 2.05,
-       "stars": null,
-       "reason": "Tampa fredda (1 vittoria nelle ultime 5, 6 gol) e in back-to-back; Blues forti in casa.",
-       "url": "https://pickdawgz.com/nhl-picks/lightning-vs-blues-prediction-12-13-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Blues vincente",
-       "odds": 2.1,
-       "stars": 3,
-       "reason": "Tampa in back-to-back senza Hagel, Kucherov e Cirelli, probabile Hildeby in porta; Blues solidi in casa.",
-       "url": "https://www.pickswise.com/nhl/games/st-louis-blues-tampa-bay-lightning-nhl-2026-12-13-2000/picks/"
-      }
-     ],
-     "consensus": "Accordo: entrambe le fonti sui Blues vincenti (moneyline, non 3-Way), stessi motivi (back-to-back e assenze di Tampa). Quote: PickDawgz +105, Pickswise +100 nell'articolo, +110 nell'elenco."
-    },
     {
      "start": "2026-12-14T19:00:00Z",
      "comp": "NHL",
@@ -566,13 +541,13 @@
       {
        "src": "pickswise",
        "pick": "Sabres vincente",
-       "odds": 1.61,
+       "odds": 1.63,
        "stars": 4,
        "reason": "Buffalo con due vittorie di fila e trasferta breve; Calgary -36 di differenza reti e molti gol subiti.",
-       "url": "https://www.pickswise.com/nhl/games/buffalo-sabres-calgary-flames-nhl-2026-12-15-1900/picks/"
+       "url": "https://www.pickswise.com/nhl/games/buffalo-sabres-calgary-flames-nhl-2026-12-15-1930/"
       }
      ],
-     "consensus": "Solo Pickswise (4 stelle) sui Sabres; nessun articolo PickDawgz trovato per questa partita."
+     "consensus": "Solo Pickswise (4 stelle, -160) sui Sabres; nessun articolo PickDawgz trovato per questa partita."
     },
     {
      "start": "2026-12-16T00:00:00Z",
@@ -622,7 +597,7 @@
        "url": "https://www.pickswise.com/nhl/games/columbus-blue-jackets-carolina-hurricanes-nhl-2026-12-15-1900/picks/"
       }
      ],
-     "consensus": "Accordo sugli Hurricanes con mercati diversi: PickDawgz -1.5, Pickswise 3-Way (solo tempi regolamentari)."
+     "consensus": "Accordo sugli Hurricanes con mercati diversi: PickDawgz -1.5, Pickswise 3-Way (solo tempi regolamentari). Pickswise incoerente: -130 nell'articolo, -150/-165 nella scheda."
     },
     {
      "start": "2026-12-16T00:00:00Z",
@@ -662,9 +637,17 @@
        "stars": null,
        "reason": "Florida nel suo momento più costante e con buon bilancio contro Boston, la cui difesa traballa.",
        "url": "https://pickdawgz.com/nhl-picks/panthers-vs-bruins-prediction-12-15-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Bruins vincente",
+       "odds": 1.83,
+       "stars": null,
+       "reason": "Florida al secondo match in due notti e senza Tkachuk; Boston 11-8 in casa. Best bet dell'articolo del giorno, senza stelle.",
+       "url": "https://www.pickswise.com/nhl/news/nhl-best-bets-today-december-15-picks-predictions-including-panthers-vs-bruins/"
       }
      ],
-     "consensus": "Solo PickDawgz sui Panthers; il mercato non è indicato esplicitamente (quota moneyline -105 dalla tabella)."
+     "consensus": "Fonti in disaccordo: PickDawgz Panthers vincenti, Pickswise Bruins vincenti (best bet dell'articolo, puntando sul back-to-back di Florida)."
     },
     {
      "start": "2026-12-16T00:30:00Z",
@@ -726,6 +709,23 @@
      "consensus": "Solo PickDawgz sui Blues (quota dalla tabella, il box non la indica)."
     },
     {
+     "start": "2026-12-16T01:00:00Z",
+     "comp": "NHL",
+     "home": "Minnesota Wild",
+     "away": "Toronto Maple Leafs",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Under 6.5",
+       "odds": 1.74,
+       "stars": 4,
+       "reason": "Minnesota concede 2.51 gol a partita e Wallstedt ha 2.29 di media gol subiti e .911 di parate.",
+       "url": "https://www.pickswise.com/nhl/games/minnesota-wild-toronto-maple-leafs-nhl-2026-12-15-2000/"
+      }
+     ],
+     "consensus": "Solo Pickswise (4 stelle) sull'Under 6.5; nessun articolo PickDawgz trovato per questa partita."
+    },
+    {
      "start": "2026-12-16T02:30:00Z",
      "comp": "NHL",
      "home": "Dallas Stars",
@@ -738,9 +738,17 @@
        "stars": null,
        "reason": "Dallas superiore in casa per profondità e portiere, nonostante la buona forma di Washington.",
        "url": "https://pickdawgz.com/nhl-picks/capitals-vs-stars-prediction-12-15-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 6.5",
+       "odds": 1.8,
+       "stars": 4,
+       "reason": "Dallas seconda per tiri concessi (23.9) e terza per gol subiti (2.52 a partita).",
+       "url": "https://www.pickswise.com/nhl/games/dallas-stars-washington-capitals-nhl-2026-12-15-2130/"
       }
      ],
-     "consensus": "Solo PickDawgz sugli Stars (-125 nel box, -122 in tabella)."
+     "consensus": "Mercati diversi ma compatibili: PickDawgz Stars vincenti (-125 nel box, -122 in tabella), Pickswise Under 6.5 (4 stelle) per la difesa di Dallas."
     }
    ]
   },
