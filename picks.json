@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T15:11:19Z",
+ "updatedAt": "2026-12-16T16:14:39Z",
  "sports": {
   "nba": {
    "sources": {
@@ -10,8 +10,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 9,
-     "note": "9 pick del 16/12 dalla pagina elenco"
+     "count": 11,
+     "note": "11 pick del 16/12 dalla pagina elenco (nessun pick per Spurs-Raptors e Jazz-Bulls)"
     },
     "cbs": {
      "status": "locked",
@@ -208,9 +208,17 @@
        "stars": null,
        "reason": "Dallas in forma costante e già vincente nettamente sui Nets in stagione; Brooklyn con problemi di infortuni.",
        "url": "https://pickdawgz.com/nba-picks/mavericks-vs-nets-prediction-12-16-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 224.5",
+       "odds": 1.95,
+       "stars": 3,
+       "reason": "Dallas gioca a ritmo alto e dovrebbe ritrovare Kyrie Irving; i Nets rinnovati con Trey Murphy dovrebbero segnare di più.",
+       "url": "https://www.pickswise.com/nba/games/brooklyn-nets-dallas-mavericks-nba-2026-12-16-1930/"
       }
      ],
-     "consensus": "Solo PickDawgz: Mavericks -3.5."
+     "consensus": "Mercati diversi ma compatibili: PickDawgz vede i Mavericks coprire -3.5, Pickswise punta sull'Over 224.5 (3 stelle); entrambi si aspettano un buon attacco di Dallas."
     },
     {
      "start": "2026-12-17T00:30:00Z",
@@ -259,9 +267,17 @@
        "stars": null,
        "reason": "Heat squadra più calda dell'Est; Grizzlies acciaccati e con 3-6 nelle ultime 9 in casa.",
        "url": "https://pickdawgz.com/nba-picks/heat-vs-grizzlies-prediction-12-16-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Grizzlies +1.5",
+       "odds": 1.96,
+       "stars": 3,
+       "reason": "Miami è tra le peggiori a difendere il tiro da tre e Memphis ha vinto 7 delle ultime 8 senza Ty Jerome.",
+       "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-miami-heat-nba-2026-12-16-2000/"
       }
      ],
-     "consensus": "Solo PickDawgz: Heat -1.5."
+     "consensus": "Disaccordo netto: PickDawgz sceglie Heat -1.5, Pickswise Grizzlies +1.5 (3 stelle; la linea sulla pagina oscilla tra +1.5 e +2.5)."
     },
     {
      "start": "2026-12-17T01:00:00Z",
@@ -368,14 +384,14 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "2 articoli del 16/12 (nessuno per Islanders-Avalanche)"
+     "note": "pagina elenco rifiutata da WebFetch in questo giro; mantenuti i 2 pick del 16/12 già letti (nessun articolo trovato per Islanders-Avalanche)"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 3,
-     "note": "3 pick del 16/12 dalla pagina elenco"
+     "note": "pagina elenco rifiutata da WebFetch in questo giro; mantenuti i 3 pick del 16/12 già letti"
     },
     "cbs": {
      "status": "locked",
