@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-16T14:13:55Z",
+ "updatedAt": "2026-12-16T15:11:19Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 7,
-     "note": "WebFetch ha bloccato la pagina in questo giro; mantenuti i 7 pick del 16/12 già presenti (Wizards-Celtics, Warriors-Pacers, Bucks-Rockets non coperte)"
+     "status": "ok",
+     "count": 13,
+     "note": "13 articoli del 16/12 letti"
     },
     "pickswise": {
-     "status": "error",
-     "count": 6,
-     "note": "WebFetch ha bloccato la pagina in questo giro; mantenuti i 6 pick del 16/12 già presenti"
+     "status": "ok",
+     "count": 9,
+     "note": "9 pick del 16/12 dalla pagina elenco"
     },
     "cbs": {
      "status": "locked",
@@ -20,31 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-15T03:00:00Z",
-     "comp": "NBA",
-     "home": "Los Angeles Lakers",
-     "away": "New Orleans Pelicans",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Pelicans +6.5",
-       "odds": 1.91,
-       "stars": null,
-       "reason": "Lakers senza Luka Doncic; Pelicans spesso a segno contro lo spread nel secondo match di back-to-back, con Porter Jr. in più in attacco.",
-       "url": "https://pickdawgz.com/nba-picks/pelicans-vs-lakers-prediction-12-14-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 226.5",
-       "odds": 1.93,
-       "stars": 3,
-       "reason": "Pick dalla pagina elenco Pickswise; la pagina della partita non era leggibile, motivazione non disponibile.",
-       "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-new-orleans-pelicans-nba-2026-12-14-2200/picks/"
-      }
-     ],
-     "consensus": "Mercati diversi: PickDawgz Pelicans +6.5, Pickswise Under 226.5 (3 stelle; la pagina mostra sia 226.5 sia 227.5 come linea)."
-    },
     {
      "start": "2026-12-16T01:00:00Z",
      "comp": "NBA",
@@ -102,15 +77,23 @@
      "away": "Washington Wizards",
      "picks": [
       {
+       "src": "pickdawgz",
+       "pick": "Celtics -11.5",
+       "odds": 1.86,
+       "stars": null,
+       "reason": "Boston ha travolto Washington lunedì ed è in serie positiva; Wizards 2-6 nelle ultime 8 e con assenze (Sarr in dubbio).",
+       "url": "https://pickdawgz.com/nba-picks/wizards-vs-celtics-prediction-12-16-2026-nba-picks-today/"
+      },
+      {
        "src": "pickswise",
        "pick": "Wizards +11.5",
-       "odds": 1.99,
+       "odds": 1.95,
        "stars": 3,
-       "reason": "Valore sul margine ampio: Boston favorita netta ma la linea a doppia cifra lascia spazio ai Wizards per coprire.",
-       "url": "https://www.pickswise.com/nba/games/boston-celtics-washington-wizards-nba-2026-12-16-1900/picks/"
+       "reason": "Valore sui Wizards: la linea si è mossa di 4 punti dopo la netta vittoria di Boston di due giorni fa.",
+       "url": "https://www.pickswise.com/nba/games/boston-celtics-washington-wizards-nba-2026-12-16-1900/"
       }
      ],
-     "consensus": "Solo Pickswise (Wizards +11.5, 3 stelle); attenzione: la stessa pagina indica anche +12.5 nella tabella riepilogativa."
+     "consensus": "Disaccordo netto: PickDawgz prende Celtics -11.5, Pickswise gli stessi 11.5 punti dalla parte dei Wizards."
     },
     {
      "start": "2026-12-17T00:00:00Z",
@@ -123,19 +106,19 @@
        "pick": "Clippers +2.5",
        "odds": null,
        "stars": null,
-       "reason": "Entrambe in difficoltà, ma i Clippers dominano lo scontro diretto da anni: l'autore punta su un mezzo upset.",
+       "reason": "Clippers storicamente dominanti nel confronto e competitivi nell'ultima gara: lieve preferenza per la sorpresa.",
        "url": "https://pickdawgz.com/nba-picks/clippers-vs-hornets-prediction-12-16-2026-nba-picks-today/"
       },
       {
        "src": "pickswise",
        "pick": "Clippers vincente",
-       "odds": 2.3,
+       "odds": 2.36,
        "stars": 3,
-       "reason": "Pickswise vede i Clippers sottovalutati da sfavoriti e li prende secchi.",
-       "url": "https://www.pickswise.com/nba/games/charlotte-hornets-los-angeles-clippers-nba-2026-12-16-1900/picks/"
+       "reason": "Partita attesa equilibrata, quindi valore sui Clippers sfavoriti nonostante l'1-12 in trasferta.",
+       "url": "https://www.pickswise.com/nba/games/charlotte-hornets-los-angeles-clippers-nba-2026-12-16-1900/"
       }
      ],
-     "consensus": "Accordo sui Clippers (PickDawgz con handicap, Pickswise vincente secco). PickDawgz scrive +2.5 ma la sua tabella riporta +3.5 (-115); Pickswise cita +135 nel testo e +130 in quota."
+     "consensus": "Accordo sui Clippers (PickDawgz +2.5, Pickswise vincente). PickDawgz indica +2.5 ma la sua tabella riporta +3.5, senza quota."
     },
     {
      "start": "2026-12-17T00:00:00Z",
@@ -148,19 +131,19 @@
        "pick": "Pistons -4.5",
        "odds": null,
        "stars": null,
-       "reason": "Detroit in casa nonostante gli infortuni dovrebbe coprire di poco contro dei Suns in calo.",
+       "reason": "Suns in crisi e con assenze, ma anche i Pistons sono decimati: atteso un successo casalingo di misura.",
        "url": "https://pickdawgz.com/nba-picks/suns-vs-pistons-prediction-12-16-2026-nba-picks-today/"
       },
       {
        "src": "pickswise",
        "pick": "Suns +4.5",
-       "odds": 1.98,
+       "odds": 2.0,
        "stars": 3,
-       "reason": "Detroit senza Cade Cunningham e con altre assenze: Pickswise prende i punti con Phoenix.",
+       "reason": "Detroit senza Cade Cunningham e in difficoltà per gli infortuni: si puntano i Suns con i punti.",
        "url": "https://www.pickswise.com/nba/games/detroit-pistons-phoenix-suns-nba-2026-12-16-1900/"
       }
      ],
-     "consensus": "Disaccordo: PickDawgz Pistons -4.5, Pickswise Suns +4.5 (3 stelle). Il pick di PickDawgz (-4.5) non coincide con la linea della sua tabella (Pistons -5.5 a -103)."
+     "consensus": "Disaccordo: PickDawgz Pistons -4.5, Pickswise Suns +4.5. Nota: PickDawgz indica -4.5 ma la sua tabella quote riporta -5.5, quota del pick non indicata."
     },
     {
      "start": "2026-12-17T00:00:00Z",
@@ -169,15 +152,23 @@
      "away": "Golden State Warriors",
      "picks": [
       {
+       "src": "pickdawgz",
+       "pick": "Warriors +1.5",
+       "odds": 1.88,
+       "stars": null,
+       "reason": "Warriors più costanti in stagione e Curry in forma: difficile rinunciare a loro da sfavoriti.",
+       "url": "https://pickdawgz.com/nba-picks/warriors-vs-pacers-prediction-12-16-2026-nba-picks-today/"
+      },
+      {
        "src": "pickswise",
-       "pick": "Pacers -1.5",
-       "odds": 1.94,
+       "pick": "Pacers -3.5",
+       "odds": 1.91,
        "stars": 4,
-       "reason": "Indiana ha vinto 4 degli ultimi 5 confronti diretti; Warriors 4-9 in trasferta.",
+       "reason": "Leggero vantaggio a Indiana: Golden State ha un record esterno di 4-9.",
        "url": "https://www.pickswise.com/nba/games/indiana-pacers-golden-state-warriors-nba-2026-12-16-1900/"
       }
      ],
-     "consensus": "Solo Pickswise (Pacers -1.5, 4 stelle)."
+     "consensus": "Disaccordo: PickDawgz Warriors +1.5, Pickswise (4 stelle) Pacers -3.5; le due linee differiscono di 2 punti."
     },
     {
      "start": "2026-12-17T00:00:00Z",
@@ -190,19 +181,19 @@
        "pick": "Magic -2.5",
        "odds": null,
        "stars": null,
-       "reason": "Cavs in crisi e senza riposo dopo la sconfitta con gli Spurs; Orlando in buona forma malgrado le assenze.",
+       "reason": "Cavaliers in lunga crisi e senza riposo dopo la sconfitta con gli Spurs; Magic in striscia positiva.",
        "url": "https://pickdawgz.com/nba-picks/cavaliers-vs-magic-prediction-12-16-2026-nba-picks-today/"
       },
       {
        "src": "pickswise",
-       "pick": "Magic -3.5",
-       "odds": 1.95,
+       "pick": "Magic -4.5",
+       "odds": 2.0,
        "stars": 3,
-       "reason": "Cleveland 2-9 nelle ultime 11: Orlando favorita anche senza Franz Wagner.",
+       "reason": "Cleveland in pessima forma; Orlando favorita in casa nonostante l'assenza di Franz Wagner.",
        "url": "https://www.pickswise.com/nba/games/orlando-magic-cleveland-cavaliers-nba-2026-12-16-1900/"
       }
      ],
-     "consensus": "Accordo sui Magic con handicap: PickDawgz -2.5 (la sua tabella però indica -3.5 a -104), Pickswise -3.5 (3 stelle)."
+     "consensus": "Accordo sui Magic con lo spread (PickDawgz -2.5, Pickswise -4.5). Linee incoerenti: PickDawgz scrive -2.5 ma la sua tabella dà -3.5, senza quota."
     },
     {
      "start": "2026-12-17T00:30:00Z",
@@ -215,11 +206,45 @@
        "pick": "Mavericks -3.5",
        "odds": 1.91,
        "stars": null,
-       "reason": "Dallas in forma (7 vinte nelle ultime 10) e già larga vincitrice sui Nets; Brooklyn con assenze pesanti. Irving in dubbio.",
+       "reason": "Dallas in forma costante e già vincente nettamente sui Nets in stagione; Brooklyn con problemi di infortuni.",
        "url": "https://pickdawgz.com/nba-picks/mavericks-vs-nets-prediction-12-16-2026-nba-picks-today/"
       }
      ],
-     "consensus": "Solo PickDawgz (Mavericks -3.5)."
+     "consensus": "Solo PickDawgz: Mavericks -3.5."
+    },
+    {
+     "start": "2026-12-17T00:30:00Z",
+     "comp": "NBA",
+     "home": "Toronto Raptors",
+     "away": "San Antonio Spurs",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Spurs -1.5",
+       "odds": 1.92,
+       "stars": null,
+       "reason": "Difesa dei Raptors debole e rendimento incostante: il prezzo su Toronto non convince, meglio gli Spurs.",
+       "url": "https://pickdawgz.com/nba-picks/spurs-vs-raptors-prediction-12-16-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Spurs -1.5."
+    },
+    {
+     "start": "2026-12-17T01:00:00Z",
+     "comp": "NBA",
+     "home": "Chicago Bulls",
+     "away": "Utah Jazz",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Bulls -1.5",
+       "odds": 1.88,
+       "stars": null,
+       "reason": "Jazz in crescita ma linea troppo corta: preferiti i Bulls, costanti in casa sia vincenti sia contro lo spread.",
+       "url": "https://pickdawgz.com/nba-picks/jazz-vs-bulls-prediction-12-16-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Bulls -1.5."
     },
     {
      "start": "2026-12-17T01:00:00Z",
@@ -232,11 +257,11 @@
        "pick": "Heat -1.5",
        "odds": 1.94,
        "stars": null,
-       "reason": "Heat squadra più calda dell'Est e linea corta: si concede meno di un canestro contro dei Grizzlies acciaccati.",
+       "reason": "Heat squadra più calda dell'Est; Grizzlies acciaccati e con 3-6 nelle ultime 9 in casa.",
        "url": "https://pickdawgz.com/nba-picks/heat-vs-grizzlies-prediction-12-16-2026-nba-picks-today/"
       }
      ],
-     "consensus": "Solo PickDawgz (Heat -1.5); l'articolo cita trend ATS dei Grizzlies e 'alta fiducia', non verificabili."
+     "consensus": "Solo PickDawgz: Heat -1.5."
     },
     {
      "start": "2026-12-17T01:00:00Z",
@@ -249,11 +274,44 @@
        "pick": "Pelicans +6.5",
        "odds": 1.85,
        "stars": null,
-       "reason": "Linea dei Knicks gonfiata: lunga trasferta e attacco poco brillante, mentre i Pelicans hanno coperto 6 delle ultime 8.",
+       "reason": "Knicks sopravvalutati: attacco debole e quarta trasferta di fila; Pelicans spesso a segno contro lo spread di recente.",
        "url": "https://pickdawgz.com/nba-picks/knicks-vs-pelicans-prediction-12-16-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 222.5",
+       "odds": 1.94,
+       "stars": 4,
+       "reason": "Pelicans attesi su ritmi alti dopo una gara con pochi punti in contropiede.",
+       "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-new-york-knicks-nba-2026-12-16-2000/"
       }
      ],
-     "consensus": "Solo PickDawgz (Pelicans +6.5)."
+     "consensus": "Mercati diversi, compatibili: PickDawgz Pelicans +6.5, Pickswise Over 222.5 (una gara aperta può favorire la copertura dei Pelicans)."
+    },
+    {
+     "start": "2026-12-17T01:00:00Z",
+     "comp": "NBA",
+     "home": "Oklahoma City Thunder",
+     "away": "Sacramento Kings",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Kings +14.5",
+       "odds": 1.86,
+       "stars": null,
+       "reason": "Thunder prezzati come in passato nonostante infortuni e 2-8 contro lo spread nelle ultime 10: si prendono i punti.",
+       "url": "https://pickdawgz.com/nba-picks/kings-vs-thunder-prediction-12-16-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 224.5",
+       "odds": 1.95,
+       "stars": 4,
+       "reason": "La difesa dei Thunder contro l'attacco meno efficiente della lega dovrebbe tenere basso il punteggio.",
+       "url": "https://www.pickswise.com/nba/games/oklahoma-city-thunder-sacramento-kings-nba-2026-12-16-2000/"
+      }
+     ],
+     "consensus": "Mercati diversi ma coerenti: PickDawgz Kings +14.5 e Pickswise Under 224.5 puntano entrambi su una gara poco esplosiva per OKC."
     },
     {
      "start": "2026-12-17T01:30:00Z",
@@ -262,15 +320,23 @@
      "away": "Milwaukee Bucks",
      "picks": [
       {
+       "src": "pickdawgz",
+       "pick": "Rockets -14.5",
+       "odds": 1.87,
+       "stars": null,
+       "reason": "Bucks scarsi in attacco e difesa e con 4 sconfitte di fila; Rockets motivati dopo due ko.",
+       "url": "https://pickdawgz.com/nba-picks/bucks-vs-rockets-prediction-12-16-2026-nba-picks-today/"
+      },
+      {
        "src": "pickswise",
        "pick": "Rockets -14.5",
        "odds": 1.91,
        "stars": 2,
-       "reason": "Houston attacco più efficiente della lega; Bucks battuti nelle ultime 4 con 21.5 punti di scarto medio. Sengun in dubbio.",
+       "reason": "Attacco efficiente di Houston contro la difesa debole dei Bucks; da monitorare la malattia di Sengun.",
        "url": "https://www.pickswise.com/nba/games/houston-rockets-milwaukee-bucks-nba-2026-12-16-2030/"
       }
      ],
-     "consensus": "Solo Pickswise (Rockets -14.5, solo 2 stelle); linea molto ampia e Sengun in dubbio per malattia."
+     "consensus": "Pieno accordo: entrambe Rockets -14.5 (Pickswise solo 2 stelle; occhio a Sengun)."
     },
     {
      "start": "2026-12-17T02:30:00Z",
@@ -283,25 +349,33 @@
        "pick": "Timberwolves -2.5",
        "odds": 1.87,
        "stars": null,
-       "reason": "Minnesota in serie positiva contro lo spread e solida in casa contro i Lakers.",
+       "reason": "Timberwolves con la miglior percentuale di copertura della lega e forti in casa contro i Lakers.",
        "url": "https://pickdawgz.com/nba-picks/lakers-vs-timberwolves-prediction-12-16-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 224.5",
+       "odds": 1.93,
+       "stars": 4,
+       "reason": "Due difese solide: attesa una gara ordinata e a punteggio contenuto.",
+       "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-los-angeles-lakers-nba-2026-12-16-2130/"
       }
      ],
-     "consensus": "Solo PickDawgz (Timberwolves -2.5); si basa su trend ATS stagionali (18-9, 66.6%) non verificati."
+     "consensus": "Mercati diversi: PickDawgz Timberwolves -2.5, Pickswise Under 224.5 (la scheda indica anche 225.5: linea non univoca)."
     }
    ]
   },
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
+     "status": "ok",
      "count": 2,
-     "note": "WebFetch ha bloccato la pagina in questo giro; mantenuti i 2 pick del 16/12 già presenti"
+     "note": "2 articoli del 16/12 (nessuno per Islanders-Avalanche)"
     },
     "pickswise": {
-     "status": "error",
-     "count": 1,
-     "note": "WebFetch ha bloccato la pagina in questo giro; mantenuto il pick del 16/12 già presente (Canucks-Ducks)"
+     "status": "ok",
+     "count": 3,
+     "note": "3 pick del 16/12 dalla pagina elenco"
     },
     "cbs": {
      "status": "locked",
@@ -310,31 +384,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-15T03:00:00Z",
-     "comp": "NHL",
-     "home": "San Jose Sharks",
-     "away": "Vancouver Canucks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Sharks vincente (solo tempi regolamentari)",
-       "odds": null,
-       "stars": null,
-       "reason": "Canucks 1 vittoria nelle ultime 9 e 4.37 gol subiti a partita; Sharks più completi e più sani.",
-       "url": "https://pickdawgz.com/nhl-picks/canucks-vs-sharks-prediction-12-14-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Sharks -1.5",
-       "odds": 2.1,
-       "stars": 3,
-       "reason": "Vancouver concede più gol di tutti (circa 4.37 a partita); Celebrini 48 punti.",
-       "url": "https://www.pickswise.com/nhl/games/san-jose-sharks-vancouver-canucks-nhl-2026-12-14-2200/picks/"
-      }
-     ],
-     "consensus": "Accordo sugli Sharks: PickDawgz vittoria nei tempi regolamentari, Pickswise -1.5 (3 stelle). Quota +110 sul -1.5 da verificare (non mostrata nella scheda)."
-    },
     {
      "start": "2026-12-16T00:00:00Z",
      "comp": "NHL",
@@ -605,7 +654,7 @@
        "pick": "Ducks -1.5 (puck line)",
        "odds": 1.87,
        "stars": null,
-       "reason": "Canucks con la peggior difesa e il peggior penalty kill della lega; Ducks con il miglior power play.",
+       "reason": "Vancouver ha la peggior difesa e il peggior penalty kill della lega; Anaheim il miglior power play.",
        "url": "https://pickdawgz.com/nhl-picks/canucks-vs-ducks-prediction-12-16-2026-todays-nhl-picks/"
       },
       {
@@ -613,11 +662,28 @@
        "pick": "Ducks -1.5 (puck line)",
        "odds": 1.83,
        "stars": 5,
-       "reason": "Pick 'Max' di Pickswise: Vancouver concede 4.39 gol a partita, Anaheim attesa vincente con almeno due gol di scarto.",
-       "url": "https://www.pickswise.com/nhl/games/anaheim-ducks-vancouver-canucks-nhl-2026-12-16-2100/picks/"
+       "reason": "Vancouver concede 4.39 gol a partita e i talenti offensivi dei Ducks dovrebbero creare molte occasioni.",
+       "url": "https://www.pickswise.com/nhl/games/anaheim-ducks-vancouver-canucks-nhl-2026-12-16-2100/"
       }
      ],
-     "consensus": "Pieno accordo: Ducks -1.5 per entrambe (Pickswise 5 stelle). Quote leggermente diverse (-115 vs -120); PickDawgz indica il moneyline Ducks sia -265 sia -255."
+     "consensus": "Pieno accordo: Ducks -1.5 per entrambe (Best Bet 5 stelle per Pickswise). PickDawgz riporta la moneyline Ducks sia -265 sia -255."
+    },
+    {
+     "start": "2026-12-17T02:00:00Z",
+     "comp": "NHL",
+     "home": "Colorado Avalanche",
+     "away": "New York Islanders",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Avalanche -1.5 (puck line)",
+       "odds": 1.95,
+       "stars": 3,
+       "reason": "Islanders al secondo match in due sere dopo Utah; Colorado fortissima in casa (10-2-3).",
+       "url": "https://www.pickswise.com/nhl/games/colorado-avalanche-new-york-islanders-nhl-2026-12-16-2100/"
+      }
+     ],
+     "consensus": "Solo Pickswise: Avalanche -1.5."
     },
     {
      "start": "2026-12-17T03:00:00Z",
@@ -630,30 +696,38 @@
        "pick": "Golden Knights vincente (solo tempi regolamentari)",
        "odds": null,
        "stars": null,
-       "reason": "Vegas superiore e forte in casa (10-4-3); 11-1 nelle ultime 12 contro San Jose, Sharks 0-6 a T-Mobile Arena.",
+       "reason": "Vegas ha vinto 11 degli ultimi 12 contro San Jose; Sharks 0-6 nelle ultime sei alla T-Mobile Arena.",
        "url": "https://pickdawgz.com/nhl-picks/sharks-vs-golden-knights-prediction-12-16-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 6.5",
+       "odds": 2.0,
+       "stars": 3,
+       "reason": "Sharks oltre la linea in quattro gare di fila e anche le partite di Vegas tendono all'Over.",
+       "url": "https://www.pickswise.com/nhl/games/vegas-golden-knights-san-jose-sharks-nhl-2026-12-16-2200/"
       }
      ],
-     "consensus": "Solo PickDawgz: scommessa 3-Way (vale solo nei 60' regolamentari), quota non indicata."
+     "consensus": "Mercati diversi, compatibili: PickDawgz Vegas vincente nei regolamentari (quota non indicata), Pickswise Over 6.5."
     }
    ]
   },
   "nfl": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
+     "status": "ok",
      "count": 0,
-     "note": "WebFetch ha bloccato la pagina in questo giro; nessuna partita NFL fino a domani 12:00"
+     "note": "nessuna partita NFL fino a domani 12:00; prossima Chargers-49ers giovedì sera"
     },
     "pickswise": {
-     "status": "error",
+     "status": "ok",
      "count": 0,
-     "note": "WebFetch ha bloccato la pagina in questo giro; nessuna partita NFL fino a domani 12:00"
+     "note": "nessuna partita NFL fino a domani 12:00; prossima Chargers-49ers giovedì sera"
     },
     "cbs": {
-     "status": "error",
+     "status": "ok",
      "count": 0,
-     "note": "WebFetch ha bloccato la pagina in questo giro; nessuna partita NFL fino a domani 12:00"
+     "note": "nessuna partita NFL fino a domani 12:00"
     }
    },
    "games": []
