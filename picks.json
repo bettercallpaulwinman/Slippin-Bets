@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T17:14:22Z",
+ "updatedAt": "2026-12-16T18:09:53Z",
  "sports": {
   "nba": {
    "sources": {
@@ -10,8 +10,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 11,
-     "note": "11 pick del 16/12 dalla pagina elenco (nessun pick per Spurs-Raptors e Jazz-Bulls)"
+     "count": 13,
+     "note": "13 pick del 16/12 dalla pagina elenco"
     },
     "cbs": {
      "status": "locked",
@@ -136,14 +136,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Suns +4.5",
-       "odds": 2.0,
+       "pick": "Suns +5",
+       "odds": 1.91,
        "stars": 3,
        "reason": "Detroit senza Cade Cunningham e in difficoltà per gli infortuni: si puntano i Suns con i punti.",
        "url": "https://www.pickswise.com/nba/games/detroit-pistons-phoenix-suns-nba-2026-12-16-1900/"
       }
      ],
-     "consensus": "Disaccordo: PickDawgz Pistons -4.5, Pickswise Suns +4.5. Nota: PickDawgz indica -4.5 ma la sua tabella quote riporta -5.5, quota del pick non indicata."
+     "consensus": "Fonti opposte: PickDawgz Pistons -4.5, Pickswise Suns +5 (3 stelle; la scheda indica +4.5). Pesa l'assenza di Cade Cunningham."
     },
     {
      "start": "2026-12-17T00:00:00Z",
@@ -161,14 +161,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Pacers -3.5",
+       "pick": "Pacers -4.5",
        "odds": 1.91,
        "stars": 4,
        "reason": "Leggero vantaggio a Indiana: Golden State ha un record esterno di 4-9.",
        "url": "https://www.pickswise.com/nba/games/indiana-pacers-golden-state-warriors-nba-2026-12-16-1900/"
       }
      ],
-     "consensus": "Disaccordo: PickDawgz Warriors +1.5, Pickswise (4 stelle) Pacers -3.5; le due linee differiscono di 2 punti."
+     "consensus": "Fonti opposte: PickDawgz Warriors +1.5, Pickswise Pacers (4 stelle). Linea Pickswise incoerente: -4.5 in tabella, -1.5 nella scheda."
     },
     {
      "start": "2026-12-17T00:00:00Z",
@@ -211,8 +211,8 @@
       },
       {
        "src": "pickswise",
-       "pick": "Over 224.5",
-       "odds": 1.95,
+       "pick": "Over 225.5",
+       "odds": 1.91,
        "stars": 3,
        "reason": "Dallas gioca a ritmo alto e dovrebbe ritrovare Kyrie Irving; i Nets rinnovati con Trey Murphy dovrebbero segnare di più.",
        "url": "https://www.pickswise.com/nba/games/brooklyn-nets-dallas-mavericks-nba-2026-12-16-1930/"
@@ -233,9 +233,17 @@
        "stars": null,
        "reason": "Difesa dei Raptors debole e rendimento incostante: il prezzo su Toronto non convince, meglio gli Spurs.",
        "url": "https://pickdawgz.com/nba-picks/spurs-vs-raptors-prediction-12-16-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 218.5",
+       "odds": 1.87,
+       "stars": 3,
+       "reason": "Totale ritenuto troppo alto: San Antonio dovrebbe puntare sulla difesa e rallentare il ritmo.",
+       "url": "https://www.pickswise.com/nba/games/toronto-raptors-san-antonio-spurs-nba-2026-12-16-1930/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz: Spurs -1.5."
+     "consensus": "Nessun contrasto diretto: PickDawgz Spurs -1.5, Pickswise Under 218.5 (3 stelle); compatibili con una vittoria di San Antonio in una gara a basso punteggio."
     },
     {
      "start": "2026-12-17T01:00:00Z",
@@ -250,9 +258,17 @@
        "stars": null,
        "reason": "Jazz in crescita ma linea troppo corta: preferiti i Bulls, costanti in casa sia vincenti sia contro lo spread.",
        "url": "https://pickdawgz.com/nba-picks/jazz-vs-bulls-prediction-12-16-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Jazz +1.5",
+       "odds": 1.87,
+       "stars": 4,
+       "reason": "Momento da \"buy-low\" per Utah, più in salute dei Bulls, con Markkanen contro la sua ex squadra.",
+       "url": "https://www.pickswise.com/nba/games/chicago-bulls-utah-jazz-nba-2026-12-16-2000/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz: Bulls -1.5."
+     "consensus": "Fonti opposte sullo spread: PickDawgz Bulls -1.5, Pickswise Jazz +1.5 (4 stelle)."
     },
     {
      "start": "2026-12-17T01:00:00Z",
@@ -295,14 +311,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Over 222.5",
-       "odds": 1.94,
+       "pick": "Over 223.5",
+       "odds": 1.87,
        "stars": 4,
        "reason": "Pelicans attesi su ritmi alti dopo una gara con pochi punti in contropiede.",
        "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-new-york-knicks-nba-2026-12-16-2000/"
       }
      ],
-     "consensus": "Mercati diversi, compatibili: PickDawgz Pelicans +6.5, Pickswise Over 222.5 (una gara aperta può favorire la copertura dei Pelicans)."
+     "consensus": "Mercati diversi, compatibili: PickDawgz Pelicans +6.5, Pickswise Over 222.5 (una gara aperta può favorire la copertura dei Pelicans). Pickswise mostra linee diverse tra scheda (222.5) e tabella (223.5)."
     },
     {
      "start": "2026-12-17T01:00:00Z",
@@ -386,12 +402,12 @@
     "pickdawgz": {
      "status": "error",
      "count": 2,
-     "note": "pagina elenco rifiutata da WebFetch in questo giro; mantenuti i 2 pick del 16/12 già letti (nessun articolo trovato per Islanders-Avalanche)"
+     "note": "nessun articolo del 16/12 raggiungibile per Islanders-Avalanche e Rangers-Flyers; mantenuti i 2 pick già letti"
     },
     "pickswise": {
      "status": "ok",
-     "count": 3,
-     "note": "3 pick del 16/12 dalla pagina elenco"
+     "count": 4,
+     "note": "4 pick del 16/12 dalla pagina elenco"
     },
     "cbs": {
      "status": "locked",
@@ -660,6 +676,23 @@
      "consensus": "Mercati diversi ma compatibili: PickDawgz Stars vincenti (-125 nel box, -122 in tabella), Pickswise Under 6.5 (4 stelle) per la difesa di Dallas."
     },
     {
+     "start": "2026-12-17T00:30:00Z",
+     "comp": "NHL",
+     "home": "Philadelphia Flyers",
+     "away": "New York Rangers",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Under 6",
+       "odds": 1.79,
+       "stars": 3,
+       "reason": "Due delle squadre che segnano meno in tutta la lega: atteso un match chiuso.",
+       "url": "https://www.pickswise.com/nhl/games/philadelphia-flyers-new-york-rangers-nhl-2026-12-16-1930/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise: Under 6 (3 stelle). Nessun articolo PickDawgz trovato per questa partita."
+    },
+    {
      "start": "2026-12-17T02:00:00Z",
      "comp": "NHL",
      "home": "Anaheim Ducks",
@@ -718,7 +751,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6.5",
-       "odds": 1.99,
+       "odds": 2.0,
        "stars": 3,
        "reason": "Sharks oltre la linea in quattro gare di fila e anche le partite di Vegas tendono all'Over.",
        "url": "https://www.pickswise.com/nhl/games/vegas-golden-knights-san-jose-sharks-nhl-2026-12-16-2200/"
