@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-16T12:14:40Z",
+ "updatedAt": "2026-12-16T13:13:59Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "error",
      "count": 7,
-     "note": "pagina rifiutata da WebFetch in questo giro; mantenuti i 7 pick del 16/12 già presenti (Wizards-Celtics non coperta)"
+     "note": "pagina rifiutata da WebFetch in questo giro; mantenuti i 7 pick del 16/12 già presenti (Wizards-Celtics, Warriors-Pacers, Bucks-Rockets non coperte)"
     },
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "6 pick pubblicati per il 16/12"
+     "note": "6 pick pubblicati per il 16/12; quote aggiornate"
     },
     "cbs": {
      "status": "locked",
@@ -20,114 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-15T00:30:00Z",
-     "comp": "NBA",
-     "home": "Boston Celtics",
-     "away": "Washington Wizards",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Celtics -11.5",
-       "odds": 1.98,
-       "stars": null,
-       "reason": "Boston ha vinto di 31 due giorni fa e la linea si è spostata di 4 punti: Pickswise vede valore sui Wizards.",
-       "url": "https://pickdawgz.com/nba-picks/wizards-vs-celtics-prediction-12-14-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 213.5",
-       "odds": 1.92,
-       "stars": 2,
-       "reason": "Boston alla terza gara in quattro sere; Kyshawn George in dubbio per Washington.",
-       "url": "https://www.pickswise.com/nba/games/boston-celtics-washington-wizards-nba-2026-12-14-1930/picks/"
-      }
-     ],
-     "consensus": "Solo Pickswise (Wizards +11.5, 3 stelle, 'Value Pick'); attenzione: la stessa pagina indica anche +12.5 nella tabella riepilogativa. Articolo PickDawgz non trovato."
-    },
-    {
-     "start": "2026-12-15T01:00:00Z",
-     "comp": "NBA",
-     "home": "Chicago Bulls",
-     "away": "Miami Heat",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Bulls +7.5",
-       "odds": 1.93,
-       "stars": null,
-       "reason": "Miami favorita per vincere, ma Chicago, reduce dalla vittoria sui Rockets, può restare entro i 7.5 punti.",
-       "url": "https://pickdawgz.com/nba-picks/heat-vs-bulls-prediction-12-14-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Heat -7.5",
-       "odds": 1.95,
-       "stars": 3,
-       "reason": "Bulls reduci dalla vittoria a sorpresa sui Rockets della sera prima, possibile calo.",
-       "url": "https://www.pickswise.com/nba/games/chicago-bulls-miami-heat-nba-2026-12-14-2000/picks/"
-      }
-     ],
-     "consensus": "Disaccordo sullo spread: PickDawgz Bulls +7.5, Pickswise Heat -7.5 (la pagina mostra anche -8.5)."
-    },
-    {
-     "start": "2026-12-15T01:00:00Z",
-     "comp": "NBA",
-     "home": "Dallas Mavericks",
-     "away": "Milwaukee Bucks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Mavericks -7.5",
-       "odds": 1.93,
-       "stars": null,
-       "reason": "Bucks 1-17 nelle ultime 18 trasferte e fermi a 109 punti o meno in 4 delle ultime 8.",
-       "url": "https://pickdawgz.com/nba-picks/bucks-vs-mavericks-prediction-12-14-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Mavericks -6.5",
-       "odds": 1.88,
-       "stars": null,
-       "reason": "Bucks 5-21, 1-11 in trasferta e tre sconfitte di fila.",
-       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-14-picks-predictions/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 231.5",
-       "odds": 1.91,
-       "stars": 2,
-       "reason": "Kyrie Irving atteso out per Dallas; Milwaukee ha la difesa meno efficiente della lega.",
-       "url": "https://www.pickswise.com/nba/games/dallas-mavericks-milwaukee-bucks-nba-2026-12-14-2000/picks/"
-      }
-     ],
-     "consensus": "Accordo sui Mavericks con lo spread (-7.5 PickDawgz, -6.5 Pickswise); Pickswise aggiunge Under 231.5."
-    },
-    {
-     "start": "2026-12-15T01:00:00Z",
-     "comp": "NBA",
-     "home": "Memphis Grizzlies",
-     "away": "Golden State Warriors",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Grizzlies +1.5",
-       "odds": 1.87,
-       "stars": null,
-       "reason": "Grizzlies 17-9 ATS e già 2-0 sui Warriors in stagione; Golden State 2-8 nelle ultime 10 in trasferta e con acciacchi.",
-       "url": "https://pickdawgz.com/nba-picks/warriors-vs-grizzlies-prediction-12-14-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 224.5",
-       "odds": 1.95,
-       "stars": 4,
-       "reason": "Pick dalla pagina elenco Pickswise; la pagina della partita non era leggibile, motivazione non disponibile.",
-       "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-golden-state-warriors-nba-2026-12-14-2000/picks/"
-      }
-     ],
-     "consensus": "Mercati diversi: PickDawgz Grizzlies +1.5, Pickswise Under 224.5 (4 stelle); compatibili, nessun conflitto diretto."
-    },
     {
      "start": "2026-12-15T01:30:00Z",
      "comp": "NBA",
@@ -295,7 +187,7 @@
       {
        "src": "pickswise",
        "pick": "Wizards +11.5",
-       "odds": 1.97,
+       "odds": 1.99,
        "stars": 3,
        "reason": "Valore sul margine ampio: Boston favorita netta ma la linea a doppia cifra lascia spazio ai Wizards per coprire.",
        "url": "https://www.pickswise.com/nba/games/boston-celtics-washington-wizards-nba-2026-12-16-1900/picks/"
@@ -362,7 +254,7 @@
       {
        "src": "pickswise",
        "pick": "Pacers -1.5",
-       "odds": 1.95,
+       "odds": 1.94,
        "stars": 4,
        "reason": "Indiana ha vinto 4 degli ultimi 5 confronti diretti; Warriors 4-9 in trasferta.",
        "url": "https://www.pickswise.com/nba/games/indiana-pacers-golden-state-warriors-nba-2026-12-16-1900/"
@@ -455,7 +347,7 @@
       {
        "src": "pickswise",
        "pick": "Rockets -14.5",
-       "odds": 1.89,
+       "odds": 1.91,
        "stars": 2,
        "reason": "Houston attacco più efficiente della lega; Bucks battuti nelle ultime 4 con 21.5 punti di scarto medio. Sengun in dubbio.",
        "url": "https://www.pickswise.com/nba/games/houston-rockets-milwaukee-bucks-nba-2026-12-16-2030/"
@@ -490,9 +382,9 @@
      "note": "pagina rifiutata da WebFetch in questo giro; mantenuti i 2 pick del 16/12 già presenti"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 1,
-     "note": "1 pick pubblicato per il 16/12 (Canucks-Ducks)"
+     "note": "WebFetch ha restituito una copia vecchia (26/10) della pagina; mantenuto il pick del 16/12 già presente (Canucks-Ducks)"
     },
     "cbs": {
      "status": "locked",
@@ -501,31 +393,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-15T00:30:00Z",
-     "comp": "NHL",
-     "home": "Montreal Canadiens",
-     "away": "Edmonton Oilers",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Oilers vincente",
-       "odds": 2.05,
-       "stars": null,
-       "reason": "Difesa degli Oilers migliorata e gioco più equilibrato contro un Montreal incostante in attacco e in difesa.",
-       "url": "https://pickdawgz.com/nhl-picks/oilers-vs-canadiens-prediction-12-14-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Canadiens vincente",
-       "odds": 1.91,
-       "stars": 3,
-       "reason": "Edmonton forse stanca a fine lungo viaggio; Montreal vince largo in casa.",
-       "url": "https://www.pickswise.com/nhl/games/montr-al-canadiens-edmonton-oilers-nhl-2026-12-14-1930/picks/"
-      }
-     ],
-     "consensus": "Disaccordo: PickDawgz Oilers vincente, Pickswise Canadiens vincente (3 stelle). Quota PickDawgz incoerente (+105 vs -105)."
-    },
     {
      "start": "2026-12-15T02:00:00Z",
      "comp": "NHL",
