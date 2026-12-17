@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T16:14:21Z",
+ "updatedAt": "2026-12-17T17:10:01Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 3,
-     "note": "pagina picks NBA del 17/12 (3 partite, letta alle 17:20 ora italiana)"
+     "note": "pagina picks NBA del 17/12 (3 partite, riletta alle 18:15 ora italiana)"
     },
     "cbs": {
      "status": "locked",
@@ -387,7 +387,7 @@
       {
        "src": "pickswise",
        "pick": "Under 225.5",
-       "odds": 1.94,
+       "odds": 1.95,
        "stars": 4,
        "reason": "L'attacco dei 76ers si è raffreddato dopo l'avvio brillante: totale considerato troppo alto.",
        "url": "https://www.pickswise.com/nba/games/philadelphia-76ers-dallas-mavericks-nba-2026-12-17-1900/picks/"
@@ -412,7 +412,7 @@
       {
        "src": "pickswise",
        "pick": "Over 233.5",
-       "odds": 1.93,
+       "odds": 1.95,
        "stars": 3,
        "reason": "Denver ha ceduto Aaron Gordon e ha poche rotazioni; entrambe le squadre dovrebbero segnare con efficienza sopra il totale.",
        "url": "https://www.pickswise.com/nba/games/denver-nuggets-atlanta-hawks-nba-2026-12-17-2100/picks/"
@@ -431,8 +431,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 4,
-     "note": "articolo best bets del 17/12 (3 pick) + pick già letti"
+     "count": 8,
+     "note": "pagina picks NHL del 17/12 (6 pick) + articolo best bets e pick Utah già letti"
     },
     "cbs": {
      "status": "locked",
@@ -538,9 +538,17 @@
        "stars": null,
        "reason": "Bruins migliori in gol fatti/subiti e special teams, 12-8-0 in casa; Blues reduci da quattro sconfitte di fila in trasferta.",
        "url": "https://pickdawgz.com/nhl-picks/blues-vs-bruins-prediction-12-17-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Bruins vincente",
+       "odds": 1.74,
+       "stars": 3,
+       "reason": "Il portiere dei Blues Hofer ha perso le ultime 3 partenze (.888) e Boston segna 3.6 gol a partita in casa.",
+       "url": "https://www.pickswise.com/nhl/games/boston-bruins-st-louis-blues-nhl-2026-12-17-1900/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz: Bruins vincenti. Quota incoerente nell'articolo (tabella -130, testo -120): verificare la linea."
+     "consensus": "Fonti d'accordo: PickDawgz e Pickswise (3 stelle) danno i Bruins vincenti. Quota incoerente nell'articolo PickDawgz (tabella -130, testo -120)."
     },
     {
      "start": "2026-12-18T00:00:00Z",
@@ -580,9 +588,17 @@
        "stars": null,
        "reason": "Pittsburgh una sola sconfitta nelle ultime 5 e massimo 2 gol subiti nelle ultime 3; Kings con 3 ko di fila.",
        "url": "https://pickdawgz.com/nhl-picks/kings-vs-penguins-prediction-12-17-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Penguins vincente",
+       "odds": 1.8,
+       "stars": 3,
+       "reason": "Kings con 3 sconfitte di fila e senza segnali di ripresa; Penguins reduci da 2 vittorie.",
+       "url": "https://www.pickswise.com/nhl/games/pittsburgh-penguins-los-angeles-kings-nhl-2026-12-17-1900/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (Penguins vincente). Quota leggermente incoerente nell'articolo: -122 in tabella, -120 nel testo."
+     "consensus": "Fonti d'accordo: Penguins vincenti per PickDawgz e Pickswise (3 stelle). Quota leggermente incoerente nell'articolo PickDawgz (-122 in tabella, -120 nel testo)."
     },
     {
      "start": "2026-12-18T00:00:00Z",
@@ -597,9 +613,17 @@
        "stars": null,
        "reason": "Lightning troppo cari a -238: attacco in crisi (max 2 gol in 9 delle ultime 10) e infortuni. Giocata di valore, l'autore la definisce 'Flames o niente'.",
        "url": "https://pickdawgz.com/nhl-picks/flames-vs-lightning-prediction-12-17-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Lightning vincente (3-Way Moneyline, solo tempi regolamentari)",
+       "odds": 1.71,
+       "stars": 4,
+       "reason": "Tampa Bay continua a vincere nonostante gli infortuni e la striscia dovrebbe proseguire.",
+       "url": "https://www.pickswise.com/nhl/games/tampa-bay-lightning-calgary-flames-nhl-2026-12-17-1900/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz, pick di valore sullo sfavorito Flames (mercato moneyline non dichiarato esplicitamente, dedotto dalla quota)."
+     "consensus": "Fonti in disaccordo: PickDawgz punta sui Flames sfavoriti (valore), Pickswise (4 stelle) sui Lightning nella 3-Way Moneyline, valida solo nei tempi regolamentari."
     },
     {
      "start": "2026-12-18T00:00:00Z",
@@ -622,9 +646,17 @@
        "stars": null,
        "reason": "Washington con 5 vittorie di fila e Logan Thompson in forma; Detroit segna appena 2.5 gol a partita.",
        "url": "https://www.pickswise.com/nhl/news/nhl-best-bets-today-december-17-picks-predictions/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 6",
+       "odds": 2.0,
+       "stars": 5,
+       "reason": "Washington ha segnato 25 gol nelle ultime 5 e affronta un portiere esordiente; Detroit ha segnato 11 gol nelle ultime 3.",
+       "url": "https://www.pickswise.com/nhl/games/washington-capitals-detroit-red-wings-nhl-2026-12-17-1900/picks/"
       }
      ],
-     "consensus": "Fonti d'accordo sui Capitals: PickDawgz vincente (quota incoerente: -205 nel box, -198 in tabella), Pickswise con margine (-1.5, +125)."
+     "consensus": "Fonti d'accordo sui Capitals: PickDawgz vincente, Pickswise puck line -1.5 (articolo best bets); in più la scheda Pickswise indica Over 6 come Best Bet a 5 stelle, compatibile con una vittoria larga di Washington."
     },
     {
      "start": "2026-12-18T00:30:00Z",
@@ -643,13 +675,13 @@
       {
        "src": "pickswise",
        "pick": "Devils vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 1.69,
+       "odds": 1.77,
        "stars": 3,
-       "reason": "Devils tra gli attacchi migliori (oltre 4 gol a partita) con Hellebuyck in porta; Toronto reduce da due sconfitte.",
+       "reason": "Previsto Bobrovsky titolare per Toronto; i Devils sono motivati dopo la fine della striscia di 10 vittorie martedì.",
        "url": "https://www.pickswise.com/nhl/games/new-jersey-devils-toronto-maple-leafs-nhl-2026-12-17-1930/picks/"
       }
      ],
-     "consensus": "Fonti d'accordo sui Devils con mercati diversi: PickDawgz puck line -1.5 (+114), Pickswise 3-Way Moneyline (vale solo nei tempi regolamentari) ora a -145 su FanDuel, contro -120 indicato in precedenza."
+     "consensus": "Fonti d'accordo sui Devils con mercati diversi: PickDawgz puck line -1.5 (+114), Pickswise 3-Way Moneyline (vale solo nei tempi regolamentari) a -130 su DraftKings, quote in movimento tra i book (fino a -150)."
     },
     {
      "start": "2026-12-18T02:00:00Z",
