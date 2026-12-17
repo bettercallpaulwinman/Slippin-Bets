@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-16T18:09:53Z",
+ "updatedAt": "2026-12-17T11:16:12Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 13,
-     "note": "13 articoli del 16/12 letti"
+     "count": 3,
+     "note": "3 articoli del 17/12 letti"
     },
     "pickswise": {
      "status": "ok",
-     "count": 13,
-     "note": "13 pick del 16/12 dalla pagina elenco"
+     "count": 3,
+     "note": "pagina elenco ferma in cache (26/10); pick dall'articolo best bets del 17/12 e dalle pagine predictions"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick esperti a pagamento; nessun articolo gratuito del modello SportsLine trovato per il 16/12"
+     "note": "pick esperti a pagamento; nessun articolo gratuito del modello SportsLine trovato per il 17/12"
     }
    },
    "games": [
@@ -394,25 +394,100 @@
       }
      ],
      "consensus": "Mercati diversi: PickDawgz Timberwolves -2.5, Pickswise Under 224.5 (la scheda indica anche 225.5: linea non univoca)."
+    },
+    {
+     "start": "2026-12-18T00:00:00Z",
+     "comp": "NBA",
+     "home": "Indiana Pacers",
+     "away": "Portland Trail Blazers",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Pacers +1.5",
+       "odds": 1.86,
+       "stars": null,
+       "reason": "Indiana in forma (5 vittorie nelle ultime 6) e underdog in casa di valore, Portland con diverse assenze.",
+       "url": "https://pickdawgz.com/nba-picks/trailblazers-vs-pacers-prediction-12-17-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Pacers +1.5",
+       "odds": 1.98,
+       "stars": 3,
+       "reason": "Indiana 5-1 nelle ultime 6 nonostante il back-to-back e Haliburton acciaccato; Portland 4 ko di fila e Holiday in dubbio.",
+       "url": "https://www.pickswise.com/nba/games/indiana-pacers-portland-trail-blazers-nba-2026-12-17-1900/picks/"
+      }
+     ],
+     "consensus": "Fonti d'accordo: Pacers +1.5 per entrambe (Pickswise 3 stelle; nell'articolo best bet Pickswise indica anche Pacers vincente a +116)."
+    },
+    {
+     "start": "2026-12-18T00:00:00Z",
+     "comp": "NBA",
+     "home": "Philadelphia 76ers",
+     "away": "Dallas Mavericks",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Mavericks +7.5",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "76ers favoriti molto giocati dal pubblico e con 4 sconfitte di fila; Dallas 7-3 ATS nelle ultime 10, 7.5 punti sono troppi.",
+       "url": "https://pickdawgz.com/nba-picks/mavericks-vs-76ers-prediction-12-17-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Mavericks +7.5",
+       "odds": 1.94,
+       "stars": null,
+       "reason": "Philadelphia in crisi (4 ko di fila, net rating recente scarso) e senza Jaylen Brown; Dallas con 3 vittorie di fila e buon contropiede.",
+       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-17-picks-predictions/"
+      }
+     ],
+     "consensus": "Fonti d'accordo: entrambe Mavericks +7.5 (quote simili, -107 e -106). Nessuna valutazione in stelle da Pickswise per questa partita."
+    },
+    {
+     "start": "2026-12-18T02:00:00Z",
+     "comp": "NBA",
+     "home": "Denver Nuggets",
+     "away": "Atlanta Hawks",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Nuggets -4.5",
+       "odds": 1.85,
+       "stars": null,
+       "reason": "Preferenza tiepida per Denver in casa: rientra da una buona trasferta, è più in salute e Atlanta ha appena perso a Phoenix.",
+       "url": "https://pickdawgz.com/nba-picks/hawks-vs-nuggets-prediction-12-17-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 234.5",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Atlanta senza due marcatori chiave e in calo offensivo; Denver va spesso sotto e l'ultimo precedente è stato a punteggio basso.",
+       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-17-picks-predictions/"
+      }
+     ],
+     "consensus": "Mercati diversi, nessun conflitto diretto: PickDawgz Nuggets -4.5, Pickswise Under 234.5 (linea del totale 233.5 su PickDawgz). Entrambe vedono Atlanta in difficoltà offensiva."
     }
    ]
   },
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 2,
-     "note": "nessun articolo del 16/12 raggiungibile per Islanders-Avalanche e Rangers-Flyers; mantenuti i 2 pick già letti"
+     "status": "ok",
+     "count": 4,
+     "note": "4 articoli del 17/12 letti"
     },
     "pickswise": {
      "status": "ok",
-     "count": 4,
-     "note": "4 pick del 16/12 dalla pagina elenco"
+     "count": 2,
+     "note": "2 pick del 17/12 dalla pagina elenco"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick esperti a pagamento; nessun articolo gratuito del modello SportsLine trovato per il 16/12"
+     "note": "pick esperti a pagamento; nessun articolo gratuito del modello SportsLine trovato per il 17/12"
     }
    },
    "games": [
@@ -758,6 +833,90 @@
       }
      ],
      "consensus": "Mercati diversi, compatibili: PickDawgz Vegas vincente nei regolamentari (quota non indicata), Pickswise Over 6.5."
+    },
+    {
+     "start": "2026-12-18T00:00:00Z",
+     "comp": "NHL",
+     "home": "Columbus Blue Jackets",
+     "away": "Seattle Kraken",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Blue Jackets vincente",
+       "odds": 1.54,
+       "stars": null,
+       "reason": "Prezzo su Columbus giudicato di valore: attacco dei difensori efficace e difesa di Seattle traballante.",
+       "url": "https://pickdawgz.com/nhl-picks/kraken-vs-blue-jackets-prediction-12-17-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 6.5",
+       "odds": 2.0,
+       "stars": 3,
+       "reason": "Seattle reduce da 8 gol contro una difesa mediocre, mentre la sua difesa concede: partita da molti gol prevista.",
+       "url": "https://www.pickswise.com/nhl/games/columbus-blue-jackets-seattle-kraken-nhl-2026-12-17-1900/picks/"
+      }
+     ],
+     "consensus": "Mercati diversi e compatibili: PickDawgz Columbus vincente, Pickswise Over 6.5 (3 stelle); entrambe criticano la difesa di Seattle. Quota PickDawgz incoerente: -185 nel box, -170 in tabella."
+    },
+    {
+     "start": "2026-12-18T00:00:00Z",
+     "comp": "NHL",
+     "home": "Pittsburgh Penguins",
+     "away": "Los Angeles Kings",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Penguins vincente",
+       "odds": 1.82,
+       "stars": null,
+       "reason": "Pittsburgh una sola sconfitta nelle ultime 5 e massimo 2 gol subiti nelle ultime 3; Kings con 3 ko di fila.",
+       "url": "https://pickdawgz.com/nhl-picks/kings-vs-penguins-prediction-12-17-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Penguins vincente). Quota leggermente incoerente nell'articolo: -122 in tabella, -120 nel testo."
+    },
+    {
+     "start": "2026-12-18T00:00:00Z",
+     "comp": "NHL",
+     "home": "Washington Capitals",
+     "away": "Detroit Red Wings",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Capitals vincente",
+       "odds": 1.49,
+       "stars": null,
+       "reason": "Difesa e portiere di Washington più affidabili; la vittoria di Detroit sui Kings non basta a indicare una svolta.",
+       "url": "https://pickdawgz.com/nhl-picks/red-wings-vs-capitals-prediction-12-17-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Capitals vincente). Quota incoerente nell'articolo: -205 nel box, -198 in tabella."
+    },
+    {
+     "start": "2026-12-18T00:30:00Z",
+     "comp": "NHL",
+     "home": "New Jersey Devils",
+     "away": "Toronto Maple Leafs",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Devils -1.5 (puck line)",
+       "odds": 2.14,
+       "stars": null,
+       "reason": "Devils 14-4-0 in casa e 4 vittorie nelle ultime 5; Toronto 0-4 nelle ultime 4 in trasferta.",
+       "url": "https://pickdawgz.com/nhl-picks/maple-leafs-vs-devils-prediction-12-17-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Devils vincente (3-Way Moneyline, solo tempi regolamentari)",
+       "odds": 1.71,
+       "stars": 3,
+       "reason": "Toronto dovrebbe affidarsi a Bobrovsky e i Devils arrivano da una lunga striscia vincente: serata difficile prevista per i Leafs.",
+       "url": "https://www.pickswise.com/nhl/games/new-jersey-devils-toronto-maple-leafs-nhl-2026-12-17-1930/picks/"
+      }
+     ],
+     "consensus": "Fonti d'accordo sui Devils con mercati diversi: PickDawgz puck line -1.5 (quota +114 senza segno in tabella), Pickswise 3-Way vincente valido solo nei tempi regolamentari."
     }
    ]
   },
@@ -765,21 +924,63 @@
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 0,
-     "note": "nessuna partita NFL fino a domani 12:00; prossima Chargers-49ers giovedì sera"
+     "count": 1,
+     "note": "articolo 49ers-Chargers letto"
     },
     "pickswise": {
      "status": "ok",
-     "count": 0,
-     "note": "nessuna partita NFL fino a domani 12:00; prossima Chargers-49ers giovedì sera"
+     "count": 2,
+     "note": "spread e totale dalla pagina della partita"
     },
     "cbs": {
      "status": "ok",
-     "count": 0,
-     "note": "nessuna partita NFL fino a domani 12:00"
+     "count": 1,
+     "note": "modello SportsLine (testo gratuito); pagina esperti contro lo spread Week 15 non leggibile (mostrava Week 14 o errore)"
     }
    },
-   "games": []
+   "games": [
+    {
+     "start": "2026-12-18T01:15:00Z",
+     "comp": "NFL – Week 15",
+     "home": "Los Angeles Chargers",
+     "away": "San Francisco 49ers",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Chargers +10.5",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Chargers migliori del loro 2-11; 49ers favoriti in trasferta con settimana corta, meglio prendere i punti oltre il 10.",
+       "url": "https://pickdawgz.com/nfl-picks/49ers-vs-chargers-prediction-12-17-2026-todays-nfl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "49ers -11.5",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Poche ragioni per credere in una sconfitta dei 49ers; giocabile fino a -12.5 (fiducia 'High', nessuna stella indicata).",
+       "url": "https://www.pickswise.com/nfl/games/los-angeles-chargers-san-francisco-49ers-nfl-2026-12-17-2015/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 49.5",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Totale aperto a 47.5 e salito; giocabile fino a 50.5 (fiducia 'High').",
+       "url": "https://www.pickswise.com/nfl/games/los-angeles-chargers-san-francisco-49ers-nfl-2026-12-17-2015/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Under 50.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Il modello SportsLine (simulazioni) indica l'Under; il lato dello spread è riservato agli abbonati.",
+       "url": "https://www.sportsline.com/insiders/49ers-vs-chargers-odds-line-time-proven-computer-model-reveals-picks-for-2026-nfl-week-15-thursday-night-football-matchup/"
+      }
+     ],
+     "consensus": "Disaccordo totale: sullo spread PickDawgz Chargers +10.5 contro Pickswise 49ers -11.5; sul totale Pickswise Over 49.5 contro modello SportsLine Under 50.5. Il record del modello SportsLine (73-57) non è verificabile."
+    }
+   ]
   }
  }
 }
