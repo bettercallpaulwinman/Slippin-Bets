@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T18:09:24Z",
+ "updatedAt": "2026-12-17T19:09:25Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 3,
-     "note": "pagina picks del 17/12, quote aggiornate alle 19:10 ora italiana"
+     "note": "pagina picks del 17/12 (lettura delle 19:10; alle 20:10 WebFetch ha restituito una copia vecchia del 26/10, pick mantenuti)"
     },
     "cbs": {
      "status": "locked",
@@ -432,7 +432,7 @@
     "pickswise": {
      "status": "ok",
      "count": 8,
-     "note": "pagina picks del 17/12, quote aggiornate alle 19:10 ora italiana"
+     "note": "pagina picks del 17/12 riletta alle 20:10 ora italiana (quote aggiornate, aggiunto Stars-Oilers)"
     },
     "cbs": {
      "status": "locked",
@@ -542,7 +542,7 @@
       {
        "src": "pickswise",
        "pick": "Bruins vincente",
-       "odds": 1.69,
+       "odds": 1.63,
        "stars": 3,
        "reason": "Il portiere dei Blues Hofer ha perso le ultime 3 partenze (.888) e Boston segna 3.6 gol a partita in casa.",
        "url": "https://www.pickswise.com/nhl/games/boston-bruins-st-louis-blues-nhl-2026-12-17-1900/picks/"
@@ -592,7 +592,7 @@
       {
        "src": "pickswise",
        "pick": "Penguins vincente",
-       "odds": 1.77,
+       "odds": 1.83,
        "stars": 3,
        "reason": "Kings con 3 sconfitte di fila e senza segnali di ripresa; Penguins reduci da 2 vittorie.",
        "url": "https://www.pickswise.com/nhl/games/pittsburgh-penguins-los-angeles-kings-nhl-2026-12-17-1900/picks/"
@@ -617,7 +617,7 @@
       {
        "src": "pickswise",
        "pick": "Lightning vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 1.68,
+       "odds": 1.71,
        "stars": 4,
        "reason": "Tampa Bay continua a vincere nonostante gli infortuni e la striscia dovrebbe proseguire.",
        "url": "https://www.pickswise.com/nhl/games/tampa-bay-lightning-calgary-flames-nhl-2026-12-17-1900/picks/"
@@ -675,13 +675,30 @@
       {
        "src": "pickswise",
        "pick": "Devils vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 1.71,
+       "odds": 1.77,
        "stars": 3,
        "reason": "Previsto Bobrovsky titolare per Toronto; i Devils sono motivati dopo la fine della striscia di 10 vittorie martedì.",
        "url": "https://www.pickswise.com/nhl/games/new-jersey-devils-toronto-maple-leafs-nhl-2026-12-17-1930/picks/"
       }
      ],
      "consensus": "Fonti d'accordo sui Devils con mercati diversi: PickDawgz puck line -1.5 (+114), Pickswise 3-Way Moneyline (vale solo nei tempi regolamentari) a -130 su DraftKings, quote in movimento tra i book (fino a -150)."
+    },
+    {
+     "start": "2026-12-18T01:00:00Z",
+     "comp": "NHL",
+     "home": "Edmonton Oilers",
+     "away": "Dallas Stars",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Stars vincente",
+       "odds": 1.83,
+       "stars": 3,
+       "reason": "Vantaggio in porta: Oettinger preferito ai portieri a disposizione degli Oilers.",
+       "url": "https://www.pickswise.com/nhl/games/edmonton-oilers-dallas-stars-nhl-2026-12-17-2000/"
+      }
+     ],
+     "consensus": "Solo Pickswise (Stars vincenti, moneyline che include overtime); nessun pick PickDawgz trovato per questa partita."
     },
     {
      "start": "2026-12-18T02:00:00Z",
@@ -691,14 +708,14 @@
      "picks": [
       {
        "src": "pickswise",
-       "pick": "Over 6.5",
-       "odds": 1.87,
-       "stars": null,
-       "reason": "Carolina è l'attacco più prolifico della lega e Utah concede oltre 3 gol a partita con un penalty kill debole.",
+       "pick": "Hurricanes vincente (3-Way Moneyline, solo tempi regolamentari)",
+       "odds": 1.77,
+       "stars": 4,
+       "reason": "Carolina in gran forma; Utah reduce dal ko all'overtime con gli Islanders dopo il colpo a Colorado.",
        "url": "https://www.pickswise.com/nhl/games/utah-mammoth-carolina-hurricanes-nhl-2026-12-17-2100/"
       }
      ],
-     "consensus": "Solo Pickswise (Over 6.5); orario d'inizio dedotto dall'URL della partita (21:00 ET)."
+     "consensus": "Solo Pickswise: Hurricanes vincenti nei tempi regolamentari (3-Way Moneyline: pareggio dopo 60' = perdente); nessun pick PickDawgz trovato."
     }
    ]
   },
