@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T11:16:12Z",
+ "updatedAt": "2026-12-17T12:14:27Z",
  "sports": {
   "nba": {
    "sources": {
@@ -9,9 +9,9 @@
      "note": "3 articoli del 17/12 letti"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 3,
-     "note": "pagina elenco ferma in cache (26/10); pick dall'articolo best bets del 17/12 e dalle pagine predictions"
+     "note": "pagina rifiutata da WebFetch in questo giro; mantenuti i pick letti alle 11:16 UTC"
     },
     "cbs": {
      "status": "locked",
@@ -476,13 +476,13 @@
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 4,
-     "note": "4 articoli del 17/12 letti"
+     "count": 6,
+     "note": "6 articoli del 17/12 (aggiunti Blues-Bruins e Flames-Lightning)"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "2 pick del 17/12 dalla pagina elenco"
+     "note": "pagina rifiutata da WebFetch in questo giro; mantenuti i pick letti alle 11:16 UTC"
     },
     "cbs": {
      "status": "locked",
@@ -491,123 +491,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-16T00:00:00Z",
-     "comp": "NHL",
-     "home": "Boston Bruins",
-     "away": "Florida Panthers",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Panthers vincente",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Florida nel suo momento più costante e con buon bilancio contro Boston, la cui difesa traballa.",
-       "url": "https://pickdawgz.com/nhl-picks/panthers-vs-bruins-prediction-12-15-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Panthers vincente (3-Way, solo tempi regolamentari)",
-       "odds": 2.4,
-       "stars": 4,
-       "reason": "Florida in forma da quando ha recuperato gli infortunati, mentre Boston deve fare a meno di giocatori chiave.",
-       "url": "https://www.pickswise.com/nhl/games/boston-bruins-florida-panthers-nhl-2026-12-15-1900/"
-      }
-     ],
-     "consensus": "Accordo sui Panthers: PickDawgz Panthers vincente, Pickswise Panthers 3-Way (solo tempi regolamentari, 4 stelle, +140). L'articolo best bets di Pickswise del giorno indicava invece i Bruins; vale la scheda partita più recente."
-    },
-    {
-     "start": "2026-12-16T00:00:00Z",
-     "comp": "NHL",
-     "home": "Buffalo Sabres",
-     "away": "Calgary Flames",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Sabres vincente",
-       "odds": 1.61,
-       "stars": 4,
-       "reason": "Buffalo con due vittorie di fila e trasferta breve; Calgary -36 di differenza reti e molti gol subiti.",
-       "url": "https://www.pickswise.com/nhl/games/buffalo-sabres-calgary-flames-nhl-2026-12-15-1900/"
-      }
-     ],
-     "consensus": "Solo Pickswise (4 stelle, -165) sui Sabres; nessun articolo PickDawgz trovato per questa partita."
-    },
-    {
-     "start": "2026-12-16T00:00:00Z",
-     "comp": "NHL",
-     "home": "Columbus Blue Jackets",
-     "away": "Carolina Hurricanes",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Hurricanes -1.5",
-       "odds": 2.02,
-       "stars": null,
-       "reason": "Carolina la squadra più in forma e spesso vincente con margine da favorita in trasferta; Columbus perde in casa.",
-       "url": "https://pickdawgz.com/nhl-picks/hurricanes-vs-blue-jackets-prediction-12-15-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Hurricanes vincente (3-Way, solo tempi regolamentari)",
-       "odds": 1.65,
-       "stars": 3,
-       "reason": "Carolina campione in carica e più forte; Columbus 29ª per gol segnati (2.52 a partita).",
-       "url": "https://www.pickswise.com/nhl/games/columbus-blue-jackets-carolina-hurricanes-nhl-2026-12-15-1900/picks/"
-      }
-     ],
-     "consensus": "Accordo sugli Hurricanes con mercati diversi: PickDawgz -1.5, Pickswise 3-Way (solo tempi regolamentari, ora -155). Quote Pickswise oscillanti tra articolo (-130) e scheda (-150/-170)."
-    },
-    {
-     "start": "2026-12-16T00:00:00Z",
-     "comp": "NHL",
-     "home": "New Jersey Devils",
-     "away": "New York Rangers",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Devils vincente",
-       "odds": 1.47,
-       "stars": null,
-       "reason": "New Jersey domina i Rangers in stagione ed è in lunga serie positiva; portiere dei Rangers punto debole.",
-       "url": "https://pickdawgz.com/nhl-picks/rangers-vs-devils-prediction-12-15-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Devils vincente (3-Way, solo tempi regolamentari)",
-       "odds": 1.71,
-       "stars": 3,
-       "reason": "I Devils hanno battuto 9-2 i Rangers al MSG una settimana fa e dovrebbero ripetersi in casa.",
-       "url": "https://www.pickswise.com/nhl/games/new-jersey-devils-new-york-rangers-nhl-2026-12-15-1900/picks/"
-      }
-     ],
-     "consensus": "Accordo sui Devils: PickDawgz moneyline (-215 nel box, -225 in tabella), Pickswise 3-Way valido solo nei tempi regolamentari."
-    },
-    {
-     "start": "2026-12-16T00:00:00Z",
-     "comp": "NHL",
-     "home": "Pittsburgh Penguins",
-     "away": "Tampa Bay Lightning",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Lightning vincente",
-       "odds": 1.69,
-       "stars": null,
-       "reason": "Attacco di Tampa ripartito con una partita da 7 gol; dubbi sul portiere di Pittsburgh.",
-       "url": "https://pickdawgz.com/nhl-picks/lightning-vs-penguins-prediction-12-15-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 6.5",
-       "odds": 1.8,
-       "stars": 4,
-       "reason": "Sabato 2-1 ai rigori per Pittsburgh; Tampa ha segnato 2 gol o meno in 9 delle ultime 10.",
-       "url": "https://www.pickswise.com/nhl/games/pittsburgh-penguins-tampa-bay-lightning-nhl-2026-12-15-1900/picks/"
-      }
-     ],
-     "consensus": "Mercati diversi e letture in tensione: PickDawgz vede l'attacco di Tampa in ripresa, Pickswise (4 stelle) punta sull'Under per il suo attacco spento. Quota PickDawgz incoerente (-145 nel box, -130 in tabella)."
-    },
     {
      "start": "2026-12-16T00:30:00Z",
      "comp": "NHL",
@@ -894,6 +777,40 @@
      "consensus": "Solo PickDawgz (Capitals vincente). Quota incoerente nell'articolo: -205 nel box, -198 in tabella."
     },
     {
+     "start": "2026-12-18T00:00:00Z",
+     "comp": "NHL",
+     "home": "Boston Bruins",
+     "away": "St. Louis Blues",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Bruins vincente",
+       "odds": 1.77,
+       "stars": null,
+       "reason": "Bruins migliori in gol fatti/subiti e special teams, 12-8-0 in casa; Blues reduci da quattro sconfitte di fila in trasferta.",
+       "url": "https://pickdawgz.com/nhl-picks/blues-vs-bruins-prediction-12-17-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Bruins vincenti. Quota incoerente nell'articolo (tabella -130, testo -120): verificare la linea."
+    },
+    {
+     "start": "2026-12-18T00:00:00Z",
+     "comp": "NHL",
+     "home": "Tampa Bay Lightning",
+     "away": "Calgary Flames",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Flames vincente",
+       "odds": 2.95,
+       "stars": null,
+       "reason": "Lightning troppo cari a -238: attacco in crisi (max 2 gol in 9 delle ultime 10) e infortuni. Giocata di valore, l'autore la definisce 'Flames o niente'.",
+       "url": "https://pickdawgz.com/nhl-picks/flames-vs-lightning-prediction-12-17-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz, pick di valore sullo sfavorito Flames (mercato moneyline non dichiarato esplicitamente, dedotto dalla quota)."
+    },
+    {
      "start": "2026-12-18T00:30:00Z",
      "comp": "NHL",
      "home": "New Jersey Devils",
@@ -928,14 +845,14 @@
      "note": "articolo 49ers-Chargers letto"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "spread e totale dalla pagina della partita"
+     "note": "pagina rifiutata da WebFetch in questo giro; mantenuti i pick letti alle 11:16 UTC"
     },
     "cbs": {
      "status": "ok",
      "count": 1,
-     "note": "modello SportsLine (testo gratuito); pagina esperti contro lo spread Week 15 non leggibile (mostrava Week 14 o errore)"
+     "note": "modello SportsLine (testo gratuito, letto alle 11:16 UTC); pagina esperti contro lo spread mostra ancora Week 14 o viene rifiutata"
     }
    },
    "games": [
