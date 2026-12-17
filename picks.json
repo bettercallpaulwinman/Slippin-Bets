@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T17:10:01Z",
+ "updatedAt": "2026-12-17T18:09:24Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 3,
-     "note": "pagina picks NBA del 17/12 (3 partite, riletta alle 18:15 ora italiana)"
+     "note": "pagina picks del 17/12, quote aggiornate alle 19:10 ora italiana"
     },
     "cbs": {
      "status": "locked",
@@ -362,7 +362,7 @@
       {
        "src": "pickswise",
        "pick": "Pacers +2.5",
-       "odds": 1.88,
+       "odds": 1.91,
        "stars": 3,
        "reason": "Indiana 5-1 nelle ultime 6 nonostante il turno ravvicinato; Portland con 4 sconfitte di fila e Holiday in dubbio.",
        "url": "https://www.pickswise.com/nba/games/indiana-pacers-portland-trail-blazers-nba-2026-12-17-1900/picks/"
@@ -387,7 +387,7 @@
       {
        "src": "pickswise",
        "pick": "Under 225.5",
-       "odds": 1.95,
+       "odds": 1.9,
        "stars": 4,
        "reason": "L'attacco dei 76ers si è raffreddato dopo l'avvio brillante: totale considerato troppo alto.",
        "url": "https://www.pickswise.com/nba/games/philadelphia-76ers-dallas-mavericks-nba-2026-12-17-1900/picks/"
@@ -412,7 +412,7 @@
       {
        "src": "pickswise",
        "pick": "Over 233.5",
-       "odds": 1.95,
+       "odds": 1.9,
        "stars": 3,
        "reason": "Denver ha ceduto Aaron Gordon e ha poche rotazioni; entrambe le squadre dovrebbero segnare con efficienza sopra il totale.",
        "url": "https://www.pickswise.com/nba/games/denver-nuggets-atlanta-hawks-nba-2026-12-17-2100/picks/"
@@ -432,7 +432,7 @@
     "pickswise": {
      "status": "ok",
      "count": 8,
-     "note": "pagina picks NHL del 17/12 (6 pick) + articolo best bets e pick Utah già letti"
+     "note": "pagina picks del 17/12, quote aggiornate alle 19:10 ora italiana"
     },
     "cbs": {
      "status": "locked",
@@ -542,7 +542,7 @@
       {
        "src": "pickswise",
        "pick": "Bruins vincente",
-       "odds": 1.74,
+       "odds": 1.69,
        "stars": 3,
        "reason": "Il portiere dei Blues Hofer ha perso le ultime 3 partenze (.888) e Boston segna 3.6 gol a partita in casa.",
        "url": "https://www.pickswise.com/nhl/games/boston-bruins-st-louis-blues-nhl-2026-12-17-1900/picks/"
@@ -592,7 +592,7 @@
       {
        "src": "pickswise",
        "pick": "Penguins vincente",
-       "odds": 1.8,
+       "odds": 1.77,
        "stars": 3,
        "reason": "Kings con 3 sconfitte di fila e senza segnali di ripresa; Penguins reduci da 2 vittorie.",
        "url": "https://www.pickswise.com/nhl/games/pittsburgh-penguins-los-angeles-kings-nhl-2026-12-17-1900/picks/"
@@ -617,7 +617,7 @@
       {
        "src": "pickswise",
        "pick": "Lightning vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 1.71,
+       "odds": 1.68,
        "stars": 4,
        "reason": "Tampa Bay continua a vincere nonostante gli infortuni e la striscia dovrebbe proseguire.",
        "url": "https://www.pickswise.com/nhl/games/tampa-bay-lightning-calgary-flames-nhl-2026-12-17-1900/picks/"
@@ -650,7 +650,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6",
-       "odds": 2.0,
+       "odds": 2.04,
        "stars": 5,
        "reason": "Washington ha segnato 25 gol nelle ultime 5 e affronta un portiere esordiente; Detroit ha segnato 11 gol nelle ultime 3.",
        "url": "https://www.pickswise.com/nhl/games/washington-capitals-detroit-red-wings-nhl-2026-12-17-1900/picks/"
@@ -675,7 +675,7 @@
       {
        "src": "pickswise",
        "pick": "Devils vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 1.77,
+       "odds": 1.71,
        "stars": 3,
        "reason": "Previsto Bobrovsky titolare per Toronto; i Devils sono motivati dopo la fine della striscia di 10 vittorie martedì.",
        "url": "https://www.pickswise.com/nhl/games/new-jersey-devils-toronto-maple-leafs-nhl-2026-12-17-1930/picks/"
@@ -716,8 +716,8 @@
     },
     "cbs": {
      "status": "ok",
-     "count": 2,
-     "note": "modello SportsLine + esperti testa a testa Week 15; pagina contro lo spread non leggibile"
+     "count": 3,
+     "note": "modello SportsLine + esperti Week 15 (testa a testa e contro lo spread)"
     }
    },
    "games": [
@@ -764,11 +764,19 @@
        "pick": "5 su 5 esperti: 49ers vincente (testa a testa)",
        "odds": null,
        "stars": null,
-       "reason": "Tutti gli esperti CBS della Week 15 scelgono i 49ers come vincenti; la pagina contro lo spread non è stata leggibile.",
+       "reason": "Tutti gli esperti CBS della Week 15 scelgono i 49ers come vincenti secco.",
        "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/"
+      },
+      {
+       "src": "cbs",
+       "pick": "3 su 5 esperti: Chargers +10.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Maggioranza risicata degli esperti CBS (Week 15) sui Chargers con i punti; 2 su 5 scelgono 49ers -10.5. Conteggio da tabella letta solo in parte.",
+       "url": "https://www.cbssports.com/nfl/expert-picks"
       }
      ],
-     "consensus": "Disaccordo: sullo spread PickDawgz Chargers +10.5 contro Pickswise 49ers -10.5 (gli esperti CBS danno tutti i 49ers vincenti, senza spread); sul totale Pickswise Over 49.5 contro modello SportsLine Under 50.5. Quote Pickswise incoerenti (scheda -10.5/-106, testo -11.5/-107). Il record dichiarato del modello SportsLine non è verificabile."
+     "consensus": "Disaccordo sullo spread: PickDawgz e la maggioranza degli esperti CBS (3 su 5) sui Chargers +10.5, Pickswise su 49ers -10.5; tutti però vedono i 49ers vincenti. Sul totale Pickswise Over 49.5 contro modello SportsLine Under 50.5. Quote Pickswise incoerenti (scheda -10.5/-106, testo -11.5/-107); record del modello SportsLine non verificabile."
     }
    ]
   }
