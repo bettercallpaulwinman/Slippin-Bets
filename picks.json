@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T20:13:56Z",
+ "updatedAt": "2026-12-17T21:13:50Z",
  "sports": {
   "nba": {
    "sources": {
@@ -427,7 +427,7 @@
     "pickdawgz": {
      "status": "ok",
      "count": 6,
-     "note": "6 partite del 17/12 lette in precedenza; alle 21:10 la pagina elenco non si è aperta (WebFetch), pick mantenuti"
+     "note": "6 partite del 17/12 lette in precedenza; alle 22:15 la pagina elenco è stata rifiutata da WebFetch (Stars-Oilers e Hurricanes-Mammoth non lette), pick mantenuti"
     },
     "pickswise": {
      "status": "ok",
