@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-18T15:14:49Z",
+ "updatedAt": "2026-12-18T16:14:28Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 12,
-     "note": "12 articoli del 18/12 in elenco; 3 riletti in questo giro, gli altri già letti mantenuti"
+     "note": "12 articoli del 18/12; pick mantenuti dai giri precedenti"
     },
     "pickswise": {
      "status": "ok",
      "count": 7,
-     "note": "pagina picks rifiutata da WebFetch (permesso non concesso) in questo giro; mantenuti i pick del 18/12 già letti"
+     "note": "pagine picks servite solo come copie di ottobre in questo giro; mantenuti i pick del 18/12 già letti"
     },
     "cbs": {
      "status": "locked",
@@ -361,13 +361,13 @@
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 3,
-     "note": "3 articoli del 18/12 (Kraken-Penguins, Ducks-Wild, Islanders-Golden Knights); la pagina elenco letta è una copia del 17/12, nessun altro articolo trovato"
+     "count": 7,
+     "note": "7 articoli del 18/12 in elenco; 5 letti in questo giro, Ducks-Wild e Islanders-Golden Knights mantenuti dal giro precedente"
     },
     "pickswise": {
      "status": "ok",
      "count": 2,
-     "note": "pagina picks NHL rifiutata da WebFetch (permesso non concesso); mantenuti i 2 pick del 18/12 letti in precedenza (senza stelle né quote)"
+     "note": "pagine picks servite solo come copie di ottobre in questo giro; mantenuti i pick del 18/12 già letti"
     },
     "cbs": {
      "status": "locked",
@@ -581,9 +581,17 @@
        "stars": null,
        "reason": "Ottawa solidissima in difesa e Ullmark in gran forma (17-3-1, 1.66 GAA); fiducia 'High', quota non mostrata.",
        "url": "https://www.pickswise.com/nhl/games/ottawa-senators-chicago-blackhawks-nhl-2026-12-18-1300/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Senators vincente",
+       "odds": 1.28,
+       "stars": null,
+       "reason": "Ottawa più completa, difesa solida e Ullmark in porta; Chicago senza profondità offensiva. Il titolo indica però Ottawa -1.5.",
+       "url": "https://pickdawgz.com/nhl-picks/blackhawks-vs-senators-prediction-12-18-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Solo Pickswise (fiducia alta, nessuna stella né quota indicata in home page); nessun confronto possibile con altre fonti."
+     "consensus": "Entrambe le fonti puntano su Ottawa (Pickswise puck line -1.5, PickDawgz moneyline a quota molto bassa); nell'articolo PickDawgz titolo (-1.5) e testo (moneyline) non coincidono. Partita su campo neutro a Düsseldorf."
     },
     {
      "start": "2026-12-19T00:00:00Z",
@@ -615,9 +623,51 @@
        "stars": null,
        "reason": "Entrambe le squadre arrivano con fiducia e buon momento offensivo; fiducia 'Medium', quota non mostrata.",
        "url": "https://www.pickswise.com/nhl/games/philadelphia-flyers-detroit-red-wings-nhl-2026-12-18-1900/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Flyers vincente",
+       "odds": 1.61,
+       "stars": null,
+       "reason": "Detroit al secondo match in due sere; Philadelphia in serie di vittorie casalinghe e in cerca di rivincita dopo una sconfitta di un gol.",
+       "url": "https://pickdawgz.com/nhl-picks/red-wings-vs-flyers-prediction-12-18-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Solo Pickswise (Over 5.5, fiducia media); PickDawgz non ha pubblicato un articolo su questa partita."
+     "consensus": "Mercati diversi e non in conflitto: Pickswise Over 5.5, PickDawgz Flyers vincente. PickDawgz cita un 'sistema' con record 40-19 non verificabile."
+    },
+    {
+     "start": "2026-12-19T00:00:00Z",
+     "comp": "NHL",
+     "home": "New York Rangers",
+     "away": "Nashville Predators",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Predators vincente",
+       "odds": 1.87,
+       "stars": null,
+       "reason": "Nashville dovrebbe reagire dopo l'8-2 subito da favorita; quota giudicata conveniente.",
+       "url": "https://pickdawgz.com/nhl-picks/predators-vs-rangers-prediction-12-18-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Predators vincente); si appoggia a un 'sistema' 38-20 dal 2011 non verificabile."
+    },
+    {
+     "start": "2026-12-19T00:30:00Z",
+     "comp": "NHL",
+     "home": "Buffalo Sabres",
+     "away": "Montreal Canadiens",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Canadiens vincente",
+       "odds": 1.85,
+       "stars": null,
+       "reason": "Portiere e difesa di Montreal in crescita, 10-4-2 in trasferta e tre vittorie di fila contro Buffalo.",
+       "url": "https://pickdawgz.com/nhl-picks/canadiens-vs-sabres-prediction-12-18-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Canadiens vincente); quota incoerente nell'articolo (-115 nel titolo, -118 in tabella)."
     },
     {
      "start": "2026-12-19T01:00:00Z",
