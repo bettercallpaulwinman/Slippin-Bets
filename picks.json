@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-18T14:15:04Z",
+ "updatedAt": "2026-12-18T15:14:49Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 12,
-     "note": "articoli del 18/12 già letti mantenuti; elenco non leggibile da WebFetch in questo giro"
+     "note": "12 articoli del 18/12 in elenco; 3 riletti in questo giro, gli altri già letti mantenuti"
     },
     "pickswise": {
      "status": "ok",
      "count": 7,
-     "note": "pagina picks rifiutata da WebFetch in questo giro; home Pickswise del 18/12 conferma i pick già presenti"
+     "note": "pagina picks rifiutata da WebFetch (permesso non concesso) in questo giro; mantenuti i pick del 18/12 già letti"
     },
     "cbs": {
      "status": "locked",
@@ -20,31 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-17T02:30:00Z",
-     "comp": "NBA",
-     "home": "Minnesota Timberwolves",
-     "away": "Los Angeles Lakers",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Timberwolves -2.5",
-       "odds": 1.87,
-       "stars": null,
-       "reason": "Timberwolves con la miglior percentuale di copertura della lega e forti in casa contro i Lakers.",
-       "url": "https://pickdawgz.com/nba-picks/lakers-vs-timberwolves-prediction-12-16-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 224.5",
-       "odds": 1.93,
-       "stars": 4,
-       "reason": "Due difese solide: attesa una gara ordinata e a punteggio contenuto.",
-       "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-los-angeles-lakers-nba-2026-12-16-2130/"
-      }
-     ],
-     "consensus": "Mercati diversi: PickDawgz Timberwolves -2.5, Pickswise Under 224.5 (la scheda indica anche 225.5: linea non univoca)."
-    },
     {
      "start": "2026-12-18T00:00:00Z",
      "comp": "NBA",
@@ -173,7 +148,7 @@
        "pick": "Knicks -6.5",
        "odds": null,
        "stars": null,
-       "reason": "I Knicks hanno vinto gli ultimi 12 scontri diretti con i Wizards; linea ritenuta abbordabile.",
+       "reason": "Knicks più costanti e dominanti negli scontri diretti (12 vittorie di fila prima del successo dei Wizards del 5/12).",
        "url": "https://pickdawgz.com/nba-picks/knicks-vs-wizards-prediction-12-18-2026-nba-picks-today/"
       }
      ],
@@ -387,12 +362,12 @@
     "pickdawgz": {
      "status": "ok",
      "count": 3,
-     "note": "3 articoli del 18/12 (Kraken-Penguins, Ducks-Wild, Islanders-Golden Knights); nessun altro articolo NHL del 18/12 trovato"
+     "note": "3 articoli del 18/12 (Kraken-Penguins, Ducks-Wild, Islanders-Golden Knights); la pagina elenco letta è una copia del 17/12, nessun altro articolo trovato"
     },
     "pickswise": {
      "status": "ok",
      "count": 2,
-     "note": "pagina picks NHL rifiutata da WebFetch; 2 pick del 18/12 letti dalla home Pickswise (fiducia High/Medium, senza stelle né quote)"
+     "note": "pagina picks NHL rifiutata da WebFetch (permesso non concesso); mantenuti i 2 pick del 18/12 letti in precedenza (senza stelle né quote)"
     },
     "cbs": {
      "status": "locked",
@@ -401,31 +376,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-17T03:00:00Z",
-     "comp": "NHL",
-     "home": "Vegas Golden Knights",
-     "away": "San Jose Sharks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Golden Knights vincente (solo tempi regolamentari)",
-       "odds": null,
-       "stars": null,
-       "reason": "Vegas ha vinto 11 degli ultimi 12 contro San Jose; Sharks 0-6 nelle ultime sei alla T-Mobile Arena.",
-       "url": "https://pickdawgz.com/nhl-picks/sharks-vs-golden-knights-prediction-12-16-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 6.5",
-       "odds": 2.0,
-       "stars": 3,
-       "reason": "Sharks oltre la linea in quattro gare di fila e anche le partite di Vegas tendono all'Over.",
-       "url": "https://www.pickswise.com/nhl/games/vegas-golden-knights-san-jose-sharks-nhl-2026-12-16-2200/"
-      }
-     ],
-     "consensus": "Mercati diversi, compatibili: PickDawgz Vegas vincente nei regolamentari (quota non indicata), Pickswise Over 6.5."
-    },
     {
      "start": "2026-12-18T00:00:00Z",
      "comp": "NHL",
