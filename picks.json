@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T13:14:10Z",
+ "updatedAt": "2026-12-18T14:15:04Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 7,
-     "note": "pagina picks del 18/12 riletta alle 14:15 ora italiana: stesse 7 partite con pick"
+     "note": "pagina picks rifiutata da WebFetch in questo giro; home Pickswise del 18/12 conferma i pick già presenti"
     },
     "cbs": {
      "status": "locked",
@@ -20,31 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-17T01:30:00Z",
-     "comp": "NBA",
-     "home": "Houston Rockets",
-     "away": "Milwaukee Bucks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Rockets -14.5",
-       "odds": 1.87,
-       "stars": null,
-       "reason": "Bucks scarsi in attacco e difesa e con 4 sconfitte di fila; Rockets motivati dopo due ko.",
-       "url": "https://pickdawgz.com/nba-picks/bucks-vs-rockets-prediction-12-16-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Rockets -14.5",
-       "odds": 1.91,
-       "stars": 2,
-       "reason": "Attacco efficiente di Houston contro la difesa debole dei Bucks; da monitorare la malattia di Sengun.",
-       "url": "https://www.pickswise.com/nba/games/houston-rockets-milwaukee-bucks-nba-2026-12-16-2030/"
-      }
-     ],
-     "consensus": "Pieno accordo: entrambe Rockets -14.5 (Pickswise solo 2 stelle; occhio a Sengun)."
-    },
     {
      "start": "2026-12-17T02:30:00Z",
      "comp": "NBA",
@@ -412,12 +387,12 @@
     "pickdawgz": {
      "status": "ok",
      "count": 3,
-     "note": "3 articoli del 18/12 (Kraken-Penguins, Ducks-Wild, Islanders-Golden Knights); elenco non leggibile da WebFetch"
+     "note": "3 articoli del 18/12 (Kraken-Penguins, Ducks-Wild, Islanders-Golden Knights); nessun altro articolo NHL del 18/12 trovato"
     },
     "pickswise": {
-     "status": "error",
-     "count": 0,
-     "note": "pagina picks servita in copia vecchia (26/10), pick del 18/12 non trovati; pick precedenti mantenuti"
+     "status": "ok",
+     "count": 2,
+     "note": "pagina picks NHL rifiutata da WebFetch; 2 pick del 18/12 letti dalla home Pickswise (fiducia High/Medium, senza stelle né quote)"
     },
     "cbs": {
      "status": "locked",
@@ -426,48 +401,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-17T02:00:00Z",
-     "comp": "NHL",
-     "home": "Anaheim Ducks",
-     "away": "Vancouver Canucks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Ducks -1.5 (puck line)",
-       "odds": 1.87,
-       "stars": null,
-       "reason": "Vancouver ha la peggior difesa e il peggior penalty kill della lega; Anaheim il miglior power play.",
-       "url": "https://pickdawgz.com/nhl-picks/canucks-vs-ducks-prediction-12-16-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Ducks -1.5 (puck line)",
-       "odds": 1.83,
-       "stars": 5,
-       "reason": "Vancouver concede 4.39 gol a partita e i talenti offensivi dei Ducks dovrebbero creare molte occasioni.",
-       "url": "https://www.pickswise.com/nhl/games/anaheim-ducks-vancouver-canucks-nhl-2026-12-16-2100/"
-      }
-     ],
-     "consensus": "Pieno accordo: Ducks -1.5 per entrambe (Best Bet 5 stelle per Pickswise). PickDawgz riporta la moneyline Ducks sia -265 sia -255."
-    },
-    {
-     "start": "2026-12-17T02:00:00Z",
-     "comp": "NHL",
-     "home": "Colorado Avalanche",
-     "away": "New York Islanders",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Avalanche -1.5 (puck line)",
-       "odds": 1.95,
-       "stars": 3,
-       "reason": "Islanders al secondo match in due sere dopo Utah; Colorado fortissima in casa (10-2-3).",
-       "url": "https://www.pickswise.com/nhl/games/colorado-avalanche-new-york-islanders-nhl-2026-12-16-2100/"
-      }
-     ],
-     "consensus": "Solo Pickswise: Avalanche -1.5."
-    },
     {
      "start": "2026-12-17T03:00:00Z",
      "comp": "NHL",
@@ -686,6 +619,23 @@
      "consensus": "Solo Pickswise: Hurricanes vincenti nei tempi regolamentari (3-Way Moneyline: pareggio dopo 60' = perdente); nessun pick PickDawgz trovato."
     },
     {
+     "start": "2026-12-18T18:00:00Z",
+     "comp": "NHL",
+     "home": "Ottawa Senators",
+     "away": "Chicago Blackhawks",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Senators -1.5 (puck line)",
+       "odds": null,
+       "stars": null,
+       "reason": "Ottawa solidissima in difesa e Ullmark in gran forma (17-3-1, 1.66 GAA); fiducia 'High', quota non mostrata.",
+       "url": "https://www.pickswise.com/nhl/games/ottawa-senators-chicago-blackhawks-nhl-2026-12-18-1300/"
+      }
+     ],
+     "consensus": "Solo Pickswise (fiducia alta, nessuna stella né quota indicata in home page); nessun confronto possibile con altre fonti."
+    },
+    {
      "start": "2026-12-19T00:00:00Z",
      "comp": "NHL",
      "home": "Pittsburgh Penguins",
@@ -701,6 +651,23 @@
       }
      ],
      "consensus": "Solo PickDawgz: Penguins (mercato non specificato nell'articolo; moneyline in tabella -185). Pickswise non ha ancora pubblicato."
+    },
+    {
+     "start": "2026-12-19T00:00:00Z",
+     "comp": "NHL",
+     "home": "Philadelphia Flyers",
+     "away": "Detroit Red Wings",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Over 5.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Entrambe le squadre arrivano con fiducia e buon momento offensivo; fiducia 'Medium', quota non mostrata.",
+       "url": "https://www.pickswise.com/nhl/games/philadelphia-flyers-detroit-red-wings-nhl-2026-12-18-1900/"
+      }
+     ],
+     "consensus": "Solo Pickswise (Over 5.5, fiducia media); PickDawgz non ha pubblicato un articolo su questa partita."
     },
     {
      "start": "2026-12-19T01:00:00Z",
