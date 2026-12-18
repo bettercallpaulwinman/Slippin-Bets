@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T20:45:00Z",
+ "updatedAt": "2026-12-18T21:15:00Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 14,
-     "note": "12 partite del 18/12 (pagina picks letta alle 19:24); alle 21:45 l'elenco risultava in copia vecchia: pick confermati dalle pagine partita, aggiunti 2 best bet del giorno"
+     "note": "12 partite del 18/12 (14 pick); linee e quote aggiornate dalla pagina picks alle 22:10"
     },
     "cbs": {
      "status": "locked",
@@ -112,7 +112,7 @@
       {
        "src": "pickswise",
        "pick": "Hornets vincente",
-       "odds": 2.41,
+       "odds": 2.42,
        "stars": 4,
        "reason": "Difesa di Charlotte solida e Thunder con molte assenze: sorpresa possibile a quota alta.",
        "url": "https://www.pickswise.com/nba/games/charlotte-hornets-oklahoma-city-thunder-nba-2026-12-18-1900/picks/"
@@ -169,14 +169,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Knicks -6.5",
+       "pick": "Knicks -7.5",
        "odds": 1.98,
        "stars": 3,
        "reason": "Knicks in crescita, Wizards in calo.",
        "url": "https://www.pickswise.com/nba/games/washington-wizards-new-york-knicks-nba-2026-12-18-1900/picks/"
       }
      ],
-     "consensus": "Fonti d'accordo: Knicks -6.5 per entrambe (PickDawgz con linea già salita a -7.5 in tabella). Pickswise indica i Knicks in casa, PickDawgz la partita alla Capital One Arena."
+     "consensus": "Fonti d'accordo sui Knicks contro lo spread: PickDawgz Knicks -6.5 (linea poi salita a -7.5), Pickswise ora Knicks -7.5. Pickswise indica i Knicks in casa, PickDawgz la partita alla Capital One Arena."
     },
     {
      "start": "2026-12-19T00:30:00Z",
@@ -269,14 +269,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Under 221.5",
-       "odds": 1.93,
+       "pick": "Under 222.5",
+       "odds": 1.91,
        "stars": 3,
        "reason": "Partita fisica e a metà campo: totale ritenuto troppo alto.",
        "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-houston-rockets-nba-2026-12-18-2000/picks/"
       }
      ],
-     "consensus": "Mercati diversi: PickDawgz Grizzlies +4.5, Pickswise Under 221.5; compatibili con una partita lenta e combattuta."
+     "consensus": "Mercati diversi: PickDawgz Grizzlies +4.5, Pickswise Under 222.5; compatibili con una partita lenta e combattuta."
     },
     {
      "start": "2026-12-19T01:00:00Z",
@@ -344,8 +344,8 @@
       },
       {
        "src": "pickswise",
-       "pick": "Lakers +2.5",
-       "odds": 1.96,
+       "pick": "Lakers +1.5",
+       "odds": 1.91,
        "stars": 3,
        "reason": "Lakers più in salute e vincenti negli ultimi quattro confronti diretti.",
        "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-los-angeles-lakers-nba-2026-12-18-2000/picks/"
@@ -418,12 +418,12 @@
     "pickdawgz": {
      "status": "ok",
      "count": 7,
-     "note": "7 articoli del 18/12 (elenco NHL fermo al 17/12, articoli trovati via ricerca)"
+     "note": "7 articoli del 18/12 letti in giri precedenti; alle 22:10 pickdawgz.com rifiutato da WebFetch, pick mantenuti"
     },
     "pickswise": {
      "status": "ok",
      "count": 8,
-     "note": "8 partite del 18/12 dalla pagina picks (lettura delle 19:24); alle 21:45 la pagina elenco risultava in copia vecchia, pick mantenuti"
+     "note": "8 partite del 18/12; quote aggiornate dalla pagina picks alle 22:10"
     },
     "cbs": {
      "status": "locked",
@@ -666,7 +666,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6.5",
-       "odds": 2.11,
+       "odds": 2.06,
        "stars": 4,
        "reason": "Seattle oltre 6.5 gol in 7 delle ultime 8; entrambe al secondo match in due sere.",
        "url": "https://www.pickswise.com/nhl/games/pittsburgh-penguins-seattle-kraken-nhl-2026-12-18-1900/picks/"
@@ -716,7 +716,7 @@
       {
        "src": "pickswise",
        "pick": "Predators vincente",
-       "odds": 1.91,
+       "odds": 1.87,
        "stars": 3,
        "reason": "I migliori marcatori di Nashville sono in forma e l'attacco dei Rangers è debole.",
        "url": "https://www.pickswise.com/nhl/games/new-york-rangers-nashville-predators-nhl-2026-12-18-1900/picks/"
@@ -783,7 +783,7 @@
       {
        "src": "pickswise",
        "pick": "Under 6.5",
-       "odds": 1.73,
+       "odds": 1.72,
        "stars": 3,
        "reason": "Due squadre molto solide in difesa.",
        "url": "https://www.pickswise.com/nhl/games/colorado-avalanche-carolina-hurricanes-nhl-2026-12-18-2100/picks/"
