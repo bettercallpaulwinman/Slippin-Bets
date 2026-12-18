@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-18T12:15:50Z",
+ "updatedAt": "2026-12-18T13:14:10Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 12,
-     "note": "12 articoli del 18/12 letti"
+     "note": "articoli del 18/12 già letti mantenuti; elenco non leggibile da WebFetch in questo giro"
     },
     "pickswise": {
      "status": "ok",
      "count": 7,
-     "note": "pagina picks del 18/12 letta alle 13:30 ora italiana (7 partite con pick)"
+     "note": "pagina picks del 18/12 riletta alle 14:15 ora italiana: stesse 7 partite con pick"
     },
     "cbs": {
      "status": "locked",
@@ -20,156 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-17T00:30:00Z",
-     "comp": "NBA",
-     "home": "Brooklyn Nets",
-     "away": "Dallas Mavericks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Mavericks -3.5",
-       "odds": 1.91,
-       "stars": null,
-       "reason": "Dallas in forma costante e già vincente nettamente sui Nets in stagione; Brooklyn con problemi di infortuni.",
-       "url": "https://pickdawgz.com/nba-picks/mavericks-vs-nets-prediction-12-16-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 225.5",
-       "odds": 1.91,
-       "stars": 3,
-       "reason": "Dallas gioca a ritmo alto e dovrebbe ritrovare Kyrie Irving; i Nets rinnovati con Trey Murphy dovrebbero segnare di più.",
-       "url": "https://www.pickswise.com/nba/games/brooklyn-nets-dallas-mavericks-nba-2026-12-16-1930/"
-      }
-     ],
-     "consensus": "Mercati diversi ma compatibili: PickDawgz vede i Mavericks coprire -3.5, Pickswise punta sull'Over 224.5 (3 stelle); entrambi si aspettano un buon attacco di Dallas."
-    },
-    {
-     "start": "2026-12-17T00:30:00Z",
-     "comp": "NBA",
-     "home": "Toronto Raptors",
-     "away": "San Antonio Spurs",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Spurs -1.5",
-       "odds": 1.92,
-       "stars": null,
-       "reason": "Difesa dei Raptors debole e rendimento incostante: il prezzo su Toronto non convince, meglio gli Spurs.",
-       "url": "https://pickdawgz.com/nba-picks/spurs-vs-raptors-prediction-12-16-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 218.5",
-       "odds": 1.87,
-       "stars": 3,
-       "reason": "Totale ritenuto troppo alto: San Antonio dovrebbe puntare sulla difesa e rallentare il ritmo.",
-       "url": "https://www.pickswise.com/nba/games/toronto-raptors-san-antonio-spurs-nba-2026-12-16-1930/picks/"
-      }
-     ],
-     "consensus": "Nessun contrasto diretto: PickDawgz Spurs -1.5, Pickswise Under 218.5 (3 stelle); compatibili con una vittoria di San Antonio in una gara a basso punteggio."
-    },
-    {
-     "start": "2026-12-17T01:00:00Z",
-     "comp": "NBA",
-     "home": "Chicago Bulls",
-     "away": "Utah Jazz",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Bulls -1.5",
-       "odds": 1.88,
-       "stars": null,
-       "reason": "Jazz in crescita ma linea troppo corta: preferiti i Bulls, costanti in casa sia vincenti sia contro lo spread.",
-       "url": "https://pickdawgz.com/nba-picks/jazz-vs-bulls-prediction-12-16-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Jazz +1.5",
-       "odds": 1.87,
-       "stars": 4,
-       "reason": "Momento da \"buy-low\" per Utah, più in salute dei Bulls, con Markkanen contro la sua ex squadra.",
-       "url": "https://www.pickswise.com/nba/games/chicago-bulls-utah-jazz-nba-2026-12-16-2000/picks/"
-      }
-     ],
-     "consensus": "Fonti opposte sullo spread: PickDawgz Bulls -1.5, Pickswise Jazz +1.5 (4 stelle)."
-    },
-    {
-     "start": "2026-12-17T01:00:00Z",
-     "comp": "NBA",
-     "home": "Memphis Grizzlies",
-     "away": "Miami Heat",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Heat -1.5",
-       "odds": 1.94,
-       "stars": null,
-       "reason": "Heat squadra più calda dell'Est; Grizzlies acciaccati e con 3-6 nelle ultime 9 in casa.",
-       "url": "https://pickdawgz.com/nba-picks/heat-vs-grizzlies-prediction-12-16-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Grizzlies +1.5",
-       "odds": 1.96,
-       "stars": 3,
-       "reason": "Miami è tra le peggiori a difendere il tiro da tre e Memphis ha vinto 7 delle ultime 8 senza Ty Jerome.",
-       "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-miami-heat-nba-2026-12-16-2000/"
-      }
-     ],
-     "consensus": "Disaccordo netto: PickDawgz sceglie Heat -1.5, Pickswise Grizzlies +1.5 (3 stelle; la linea sulla pagina oscilla tra +1.5 e +2.5)."
-    },
-    {
-     "start": "2026-12-17T01:00:00Z",
-     "comp": "NBA",
-     "home": "New Orleans Pelicans",
-     "away": "New York Knicks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Pelicans +6.5",
-       "odds": 1.85,
-       "stars": null,
-       "reason": "Knicks sopravvalutati: attacco debole e quarta trasferta di fila; Pelicans spesso a segno contro lo spread di recente.",
-       "url": "https://pickdawgz.com/nba-picks/knicks-vs-pelicans-prediction-12-16-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 223.5",
-       "odds": 1.87,
-       "stars": 4,
-       "reason": "Pelicans attesi su ritmi alti dopo una gara con pochi punti in contropiede.",
-       "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-new-york-knicks-nba-2026-12-16-2000/"
-      }
-     ],
-     "consensus": "Mercati diversi, compatibili: PickDawgz Pelicans +6.5, Pickswise Over 222.5 (una gara aperta può favorire la copertura dei Pelicans). Pickswise mostra linee diverse tra scheda (222.5) e tabella (223.5)."
-    },
-    {
-     "start": "2026-12-17T01:00:00Z",
-     "comp": "NBA",
-     "home": "Oklahoma City Thunder",
-     "away": "Sacramento Kings",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Kings +14.5",
-       "odds": 1.86,
-       "stars": null,
-       "reason": "Thunder prezzati come in passato nonostante infortuni e 2-8 contro lo spread nelle ultime 10: si prendono i punti.",
-       "url": "https://pickdawgz.com/nba-picks/kings-vs-thunder-prediction-12-16-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 224.5",
-       "odds": 1.95,
-       "stars": 4,
-       "reason": "La difesa dei Thunder contro l'attacco meno efficiente della lega dovrebbe tenere basso il punteggio.",
-       "url": "https://www.pickswise.com/nba/games/oklahoma-city-thunder-sacramento-kings-nba-2026-12-16-2000/"
-      }
-     ],
-     "consensus": "Mercati diversi ma coerenti: PickDawgz Kings +14.5 e Pickswise Under 224.5 puntano entrambi su una gara poco esplosiva per OKC."
-    },
     {
      "start": "2026-12-17T01:30:00Z",
      "comp": "NBA",
@@ -562,12 +412,12 @@
     "pickdawgz": {
      "status": "ok",
      "count": 3,
-     "note": "3 articoli del 18/12 (elenco non leggibile in questo giro; pick già letti mantenuti)"
+     "note": "3 articoli del 18/12 (Kraken-Penguins, Ducks-Wild, Islanders-Golden Knights); elenco non leggibile da WebFetch"
     },
     "pickswise": {
-     "status": "pending",
+     "status": "error",
      "count": 0,
-     "note": "pagina letta alle 13:30: 'Coming Soon' per tutte le 8 partite del 18/12; pick del 17/12 mantenuti"
+     "note": "pagina picks servita in copia vecchia (26/10), pick del 18/12 non trovati; pick precedenti mantenuti"
     },
     "cbs": {
      "status": "locked",
@@ -576,23 +426,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-17T00:30:00Z",
-     "comp": "NHL",
-     "home": "Philadelphia Flyers",
-     "away": "New York Rangers",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Under 6",
-       "odds": 1.79,
-       "stars": 3,
-       "reason": "Due delle squadre che segnano meno in tutta la lega: atteso un match chiuso.",
-       "url": "https://www.pickswise.com/nhl/games/philadelphia-flyers-new-york-rangers-nhl-2026-12-16-1930/picks/"
-      }
-     ],
-     "consensus": "Solo Pickswise: Under 6 (3 stelle). Nessun articolo PickDawgz trovato per questa partita."
-    },
     {
      "start": "2026-12-17T02:00:00Z",
      "comp": "NHL",
