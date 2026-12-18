@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T18:15:45Z",
+ "updatedAt": "2026-12-18T20:45:00Z",
  "sports": {
   "nba": {
    "sources": {
@@ -10,8 +10,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 12,
-     "note": "pagina picks aggiornata al 18/12 (12 partite)"
+     "count": 14,
+     "note": "12 partite del 18/12 (pagina picks letta alle 19:24); alle 21:45 l'elenco risultava in copia vecchia: pick confermati dalle pagine partita, aggiunti 2 best bet del giorno"
     },
     "cbs": {
      "status": "locked",
@@ -141,9 +141,17 @@
        "stars": 4,
        "reason": "Raptors senza due dei loro migliori giocatori: valore sulla squadra in trasferta.",
        "url": "https://www.pickswise.com/nba/games/toronto-raptors-golden-state-warriors-nba-2026-12-18-1930/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Warriors vincente",
+       "odds": 1.98,
+       "stars": null,
+       "reason": "Best bet del giorno: Toronto 1-5 senza Scottie Barnes e con tre sconfitte di fila.",
+       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-18-picks-predictions/"
       }
      ],
-     "consensus": "Disaccordo: PickDawgz Raptors -1.5, Pickswise (4 stelle) Warriors, ora favoriti -2.5 dopo l'apertura a +1.5: la linea si è ribaltata."
+     "consensus": "Disaccordo: PickDawgz Raptors -1.5, Pickswise (4 stelle) Warriors, ora favoriti -2.5 dopo l'apertura a +1.5, e Warriors vincente tra i best bet: la linea si è ribaltata."
     },
     {
      "start": "2026-12-19T00:00:00Z",
@@ -341,9 +349,17 @@
        "stars": 3,
        "reason": "Lakers più in salute e vincenti negli ultimi quattro confronti diretti.",
        "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-los-angeles-lakers-nba-2026-12-18-2000/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Lakers vincente",
+       "odds": 2.22,
+       "stars": null,
+       "reason": "Best bet del giorno: Lakers 6-0 contro lo spread da sfavoriti, Minnesota non copre in 5 delle ultime 6.",
+       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-18-picks-predictions/"
       }
      ],
-     "consensus": "Disaccordo: PickDawgz Timberwolves -2.5, Pickswise Lakers +2.5 (in tabella +3.5)."
+     "consensus": "Disaccordo: PickDawgz Timberwolves -2.5, Pickswise sui Lakers sia +2.5 (in tabella +3.5) sia vincente secco (best bet, +122)."
     },
     {
      "start": "2026-12-19T01:00:00Z",
@@ -407,7 +423,7 @@
     "pickswise": {
      "status": "ok",
      "count": 8,
-     "note": "8 partite del 18/12 dalla pagina picks"
+     "note": "8 partite del 18/12 dalla pagina picks (lettura delle 19:24); alle 21:45 la pagina elenco risultava in copia vecchia, pick mantenuti"
     },
     "cbs": {
      "status": "locked",
