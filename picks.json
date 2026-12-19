@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-19T16:15:17Z",
+ "updatedAt": "2026-12-19T17:15:53Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
+     "status": "ok",
      "count": 4,
-     "note": "pagine elenco rifiutate da WebFetch anche in questo giro; mantenuti i pick letti in precedenza"
+     "note": "articoli del 19/12 trovati via ricerca (4 partite); pagina elenco non leggibile"
     },
     "pickswise": {
      "status": "ok",
      "count": 5,
-     "note": "pagina elenco servita in copia vecchia in questo giro; mantenuti i pick del 19/12 letti in precedenza"
+     "note": "pagina elenco del 19/12 (4 partite con stelle) + articolo best bets"
     },
     "cbs": {
      "status": "locked",
@@ -369,7 +369,7 @@
       {
        "src": "pickswise",
        "pick": "Trail Blazers -4.5",
-       "odds": 1.93,
+       "odds": 1.98,
        "stars": 3,
        "reason": "Charlotte al secondo match in due sere e forse senza Brandon Miller; Portland dovrebbe attaccare bene il ferro.",
        "url": "https://www.pickswise.com/nba/games/charlotte-hornets-portland-trail-blazers-nba-2026-12-19-1800/"
@@ -394,10 +394,10 @@
       {
        "src": "pickswise",
        "pick": "Hawks -4.5",
-       "odds": 1.88,
-       "stars": null,
-       "reason": "Atlanta ha coperto lo spread negli ultimi 5 confronti con Orlando, che ha giocatori infortunati.",
-       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-19-picks-predictions/"
+       "odds": 1.92,
+       "stars": 4,
+       "reason": "Atlanta guida la lega nelle palle rubate e può mettere sotto pressione il reparto guardie di Orlando, privo di titolari.",
+       "url": "https://www.pickswise.com/nba/games/atlanta-hawks-orlando-magic-nba-2026-12-19-1900/"
       }
      ],
      "consensus": "Accordo pieno: PickDawgz e Pickswise scelgono entrambi Hawks -4.5."
@@ -419,7 +419,7 @@
       {
        "src": "pickswise",
        "pick": "Bulls +6.5",
-       "odds": 1.91,
+       "odds": 1.95,
        "stars": 4,
        "reason": "Chicago ha vinto 4 delle ultime 5 tenendo gli avversari sotto 107 punti; Dallas senza Kyrie Irving e in back-to-back.",
        "url": "https://www.pickswise.com/nba/games/dallas-mavericks-chicago-bulls-nba-2026-12-19-2000/"
@@ -465,14 +465,14 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 4,
-     "note": "pagine elenco rifiutate da WebFetch anche in questo giro; mantenuti i pick letti in precedenza"
+     "status": "ok",
+     "count": 8,
+     "note": "8 articoli del 19/12 trovati via ricerca; pagina elenco servita in copia del 18/12"
     },
     "pickswise": {
      "status": "ok",
-     "count": 7,
-     "note": "pagina elenco del 19/12 riletta (5 partite con stelle) + articolo best bets"
+     "count": 9,
+     "note": "pagina elenco del 19/12 (7 partite con stelle) + articolo best bets"
     },
     "cbs": {
      "status": "locked",
@@ -705,6 +705,14 @@
      "away": "Calgary Flames",
      "picks": [
       {
+       "src": "pickdawgz",
+       "pick": "Panthers -1.5 (puck line)",
+       "odds": null,
+       "stars": null,
+       "reason": "Calgary in un lungo giro in trasferta e debole fuori casa; Florida forte in casa e in cerca di riscatto.",
+       "url": "https://pickdawgz.com/nhl-picks/flames-vs-panthers-prediction-12-19-2026-todays-nhl-picks/"
+      },
+      {
        "src": "pickswise",
        "pick": "Over 5.5",
        "odds": 1.77,
@@ -713,7 +721,7 @@
        "url": "https://www.pickswise.com/nhl/games/florida-panthers-calgary-flames-nhl-2026-12-19-1300/"
       }
      ],
-     "consensus": "Solo Pickswise (Over 5.5, 3 stelle): nessun confronto con altre fonti."
+     "consensus": "Compatibili: PickDawgz vede Florida vincente con 2+ gol di scarto (puck line -1.5, quota non indicata chiaramente), Pickswise (3 stelle) l'Over 5.5; uno scarto netto aiuta anche l'Over."
     },
     {
      "start": "2026-12-19T20:30:00Z",
@@ -757,7 +765,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6",
-       "odds": 2.06,
+       "odds": 1.99,
        "stars": 3,
        "reason": "Vasilevskiy infortunato: il confronto tra portieri promette molti gol.",
        "url": "https://www.pickswise.com/nhl/games/toronto-maple-leafs-tampa-bay-lightning-nhl-2026-12-19-1900/"
@@ -778,9 +786,17 @@
        "stars": null,
        "reason": "Columbus debole in entrambe le fasi; i Kings hanno vinto 7 degli ultimi 10 confronti.",
        "url": "https://pickdawgz.com/nhl-picks/kings-vs-blue-jackets-prediction-12-19-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Blue Jackets vincente",
+       "odds": 1.95,
+       "stars": 2,
+       "reason": "L'attacco dei Kings è sceso a circa 1.8 gol a partita; Columbus più costante, scelta valida se la linea resta vicina alla parità.",
+       "url": "https://www.pickswise.com/nhl/games/columbus-blue-jackets-los-angeles-kings-nhl-2026-12-19-1900/"
       }
      ],
-     "consensus": "Solo PickDawgz: Kings in una partita quasi alla pari (mercato non esplicito, quota del moneyline -105)."
+     "consensus": "Disaccordo: PickDawgz sceglie i Kings vincenti, Pickswise (solo 2 stelle) i Blue Jackets; partita considerata quasi alla pari da entrambi."
     },
     {
      "start": "2026-12-20T00:00:00Z",
@@ -808,11 +824,61 @@
      "consensus": "Accordo sui Capitals: PickDawgz con la puck line -1.5, Pickswise con il 3-Way Moneyline (vale solo nei tempi regolamentari)."
     },
     {
+     "start": "2026-12-20T00:00:00Z",
+     "comp": "NHL",
+     "home": "Minnesota Wild",
+     "away": "Montreal Canadiens",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Wild vincente",
+       "odds": 1.69,
+       "stars": null,
+       "reason": "Atteso in porta il titolare Wallstedt al posto del secondo portiere nella seconda gara in due sere per Minnesota.",
+       "url": "https://pickdawgz.com/nhl-picks/canadiens-vs-wild-prediction-12-19-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Wild vincenti): quota incoerente nell'articolo (-145 nel pronostico, -155 nella tabella)."
+    },
+    {
+     "start": "2026-12-20T00:00:00Z",
+     "comp": "NHL",
+     "home": "Winnipeg Jets",
+     "away": "Dallas Stars",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Stars vincente",
+       "odds": 1.7,
+       "stars": null,
+       "reason": "Dallas favorita dopo due sconfitte di fila: profilo che rientra nel sistema dell'autore.",
+       "url": "https://pickdawgz.com/nhl-picks/stars-vs-jets-prediction-12-19-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Stars vincente",
+       "odds": 1.69,
+       "stars": 3,
+       "reason": "Dallas favorita, ma Winnipeg ha vinto 8-3 l'ultimo confronto: pick con cautela.",
+       "url": "https://www.pickswise.com/nhl/games/winnipeg-jets-dallas-stars-nhl-2026-12-19-1900/"
+      }
+     ],
+     "consensus": "Accordo pieno sugli Stars vincenti (PickDawgz e Pickswise 3 stelle, quota ~-145); il record 63-34 del \"sistema\" PickDawgz non è verificabile e l'articolo cita per errore una gara di domenica."
+    },
+    {
      "start": "2026-12-20T03:00:00Z",
      "comp": "NHL",
      "home": "Vancouver Canucks",
      "away": "San Jose Sharks",
      "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Sharks vincente",
+       "odds": 1.63,
+       "stars": null,
+       "reason": "Vancouver molto debole in casa e in difesa; il giovane attacco di San Jose può rimontare anche se va sotto.",
+       "url": "https://pickdawgz.com/nhl-picks/sharks-vs-canucks-prediction-12-19-2026-todays-nhl-picks/"
+      },
       {
        "src": "pickswise",
        "pick": "Sharks -1.5 (puck line)",
@@ -822,7 +888,7 @@
        "url": "https://www.pickswise.com/nhl/news/nhl-best-bets-today-december-19-picks-predictions/"
       }
      ],
-     "consensus": "Solo Pickswise (Sharks -1.5): nessun confronto con altre fonti."
+     "consensus": "Accordo sugli Sharks: PickDawgz con il moneyline (-160; la tabella dell'articolo indica -162), Pickswise con la puck line -1.5 a quota più alta."
     }
    ]
   },
