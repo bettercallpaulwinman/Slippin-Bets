@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T20:14:57Z",
+ "updatedAt": "2026-12-19T21:09:35Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 5,
-     "note": "pagina elenco del 19/12 (4 partite con stelle); linea Blazers aggiornata a -3.5"
+     "note": "pagina elenco del 19/12 (4 partite serali con stelle); linea Nuggets aggiornata a -7.5"
     },
     "cbs": {
      "status": "locked",
@@ -394,7 +394,7 @@
       {
        "src": "pickswise",
        "pick": "Hawks -4.5",
-       "odds": 1.91,
+       "odds": 1.95,
        "stars": 4,
        "reason": "Atlanta guida la lega nelle palle rubate e può mettere sotto pressione il reparto guardie di Orlando, privo di titolari.",
        "url": "https://www.pickswise.com/nba/games/atlanta-hawks-orlando-magic-nba-2026-12-19-1900/"
@@ -419,7 +419,7 @@
       {
        "src": "pickswise",
        "pick": "Bulls +6.5",
-       "odds": 1.91,
+       "odds": 1.93,
        "stars": 4,
        "reason": "Chicago ha vinto 4 delle ultime 5 tenendo gli avversari sotto 107 punti; Dallas senza Kyrie Irving e in back-to-back.",
        "url": "https://www.pickswise.com/nba/games/dallas-mavericks-chicago-bulls-nba-2026-12-19-2000/"
@@ -451,14 +451,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Nuggets -5.5",
-       "odds": 1.93,
+       "pick": "Nuggets -7.5",
+       "odds": 1.97,
        "stars": 3,
        "reason": "Lakers in campo meno di 24 ore dopo la gara di Minnesota e forse senza Doncic; Denver più riposata.",
        "url": "https://www.pickswise.com/nba/games/denver-nuggets-los-angeles-lakers-nba-2026-12-19-2100/"
       }
      ],
-     "consensus": "Disaccordo: PickDawgz sceglie Lakers +4.5, Pickswise Nuggets -5.5 (3 stelle); la pagina Pickswise mostra per lo stesso pick sia -4.5 sia -5.5, linea incoerente."
+     "consensus": "Disaccordo: PickDawgz sceglie Lakers +4.5, Pickswise Nuggets -7.5 (3 stelle; linea salita da -5.5, e l'intestazione della pagina mostra ancora -4.5: dato incoerente)."
     }
    ]
   },
