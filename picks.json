@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T18:10:18Z",
+ "updatedAt": "2026-12-19T20:14:57Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 5,
-     "note": "pagina elenco del 19/12 (4 partite con stelle) + articolo best bets"
+     "note": "pagina elenco del 19/12 (4 partite con stelle); linea Blazers aggiornata a -3.5"
     },
     "cbs": {
      "status": "locked",
@@ -368,14 +368,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Trail Blazers -4.5",
-       "odds": 1.88,
+       "pick": "Trail Blazers -3.5",
+       "odds": 1.87,
        "stars": 3,
        "reason": "Charlotte al secondo match in due sere e forse senza Brandon Miller; Portland dovrebbe attaccare bene il ferro.",
        "url": "https://www.pickswise.com/nba/games/charlotte-hornets-portland-trail-blazers-nba-2026-12-19-1800/"
       }
      ],
-     "consensus": "Disaccordo: PickDawgz sta con i Hornets +5.5, Pickswise (3 stelle) con i Trail Blazers -4.5; linee diverse tra le fonti (5.5 contro 4.5)."
+     "consensus": "Disaccordo: PickDawgz sta con i Hornets +5.5, Pickswise (3 stelle) con i Trail Blazers -3.5 (la scheda di Pickswise mostra ancora -4.5); linee diverse tra le fonti."
     },
     {
      "start": "2026-12-20T00:00:00Z",
