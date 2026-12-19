@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T14:14:23Z",
+ "updatedAt": "2026-12-19T15:14:23Z",
  "sports": {
   "nba": {
    "sources": {
@@ -418,7 +418,7 @@
       },
       {
        "src": "pickswise",
-       "pick": "Bulls +5.5",
+       "pick": "Bulls +6.5",
        "odds": 1.91,
        "stars": 4,
        "reason": "Chicago ha vinto 4 delle ultime 5 tenendo gli avversari sotto 107 punti; Dallas senza Kyrie Irving e in back-to-back.",
@@ -433,7 +433,7 @@
        "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-19-picks-predictions/"
       }
      ],
-     "consensus": "Accordo sui Bulls: PickDawgz +6.5, Pickswise (4 stelle) ora +5.5 perché la linea è scesa; Pickswise aggiunge l'Over punti di Gafford."
+     "consensus": "Accordo sui Bulls: PickDawgz e Pickswise (4 stelle) entrambi con Bulls +6.5; Pickswise aggiunge l'Over punti di Gafford."
     },
     {
      "start": "2026-12-20T02:00:00Z",
@@ -799,7 +799,7 @@
       {
        "src": "pickswise",
        "pick": "Capitals vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 2.05,
+       "odds": 1.91,
        "stars": 2,
        "reason": "Attacco e power play di Washington forti; St. Louis 6-8-2 in trasferta e già battuta 4-1.",
        "url": "https://www.pickswise.com/nhl/games/washington-capitals-st-louis-blues-nhl-2026-12-19-1900/"
