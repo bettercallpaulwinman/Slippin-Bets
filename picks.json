@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-19T15:14:23Z",
+ "updatedAt": "2026-12-19T16:15:17Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "error",
      "count": 4,
-     "note": "pagina rifiutata da WebFetch in questo giro; mantenuti i pick letti in precedenza"
+     "note": "pagine elenco rifiutate da WebFetch anche in questo giro; mantenuti i pick letti in precedenza"
     },
     "pickswise": {
      "status": "ok",
      "count": 5,
-     "note": "pagina elenco del 19/12 con stelle (3 partite) + articolo best bets"
+     "note": "pagina elenco servita in copia vecchia in questo giro; mantenuti i pick del 19/12 letti in precedenza"
     },
     "cbs": {
      "status": "locked",
@@ -467,12 +467,12 @@
     "pickdawgz": {
      "status": "error",
      "count": 4,
-     "note": "pagina rifiutata da WebFetch in questo giro; mantenuti i pick letti in precedenza"
+     "note": "pagine elenco rifiutate da WebFetch anche in questo giro; mantenuti i pick letti in precedenza"
     },
     "pickswise": {
      "status": "ok",
      "count": 7,
-     "note": "pagina elenco del 19/12 con stelle (5 partite) + articolo best bets"
+     "note": "pagina elenco del 19/12 riletta (5 partite con stelle) + articolo best bets"
     },
     "cbs": {
      "status": "locked",
@@ -757,7 +757,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6",
-       "odds": 2.07,
+       "odds": 2.06,
        "stars": 3,
        "reason": "Vasilevskiy infortunato: il confronto tra portieri promette molti gol.",
        "url": "https://www.pickswise.com/nhl/games/toronto-maple-leafs-tampa-bay-lightning-nhl-2026-12-19-1900/"
@@ -799,7 +799,7 @@
       {
        "src": "pickswise",
        "pick": "Capitals vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 1.91,
+       "odds": 1.95,
        "stars": 2,
        "reason": "Attacco e power play di Washington forti; St. Louis 6-8-2 in trasferta e già battuta 4-1.",
        "url": "https://www.pickswise.com/nhl/games/washington-capitals-st-louis-blues-nhl-2026-12-19-1900/"
@@ -841,7 +841,7 @@
     "cbs": {
      "status": "ok",
      "count": 4,
-     "note": "straight-up Week 15 + articolo ATS con 2 esperti; pagina expert picks rifiutata da WebFetch"
+     "note": "maggioranza ATS Week 15 dalla pagina expert picks (conteggi da estratto della pagina) + articolo ATS con 2 esperti"
     }
    },
    "games": [
@@ -877,11 +877,11 @@
       },
       {
        "src": "cbs",
-       "pick": "7 su 7 esperti: Seahawks vincenti",
+       "pick": "6 su 7 esperti: Seahawks -11.5",
        "odds": null,
        "stars": null,
-       "reason": "Pick straight-up degli esperti CBS (Week 15); vista contro lo spread non leggibile.",
-       "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/"
+       "reason": "Scelta di maggioranza contro lo spread degli esperti CBS (Week 15): solo 1 su 7 prende Eagles +11.5.",
+       "url": "https://www.cbssports.com/nfl/expert-picks"
       },
       {
        "src": "cbs",
@@ -892,7 +892,7 @@
        "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-experts-bears-bills-chiefs-2026/"
       }
      ],
-     "consensus": "Accordo quasi totale sui Seahawks (Pickswise -11.5, esperti CBS vincenti e -11.5); solo PickDawgz va controcorrente con Eagles +11.5."
+     "consensus": "Larga maggioranza sui Seahawks: Pickswise -11.5 e 6 su 7 esperti CBS -11.5 (più 2 su 2 nell'articolo ATS); PickDawgz va controcorrente con Eagles +11.5, citando trend di 'sistema' non verificabili."
     },
     {
      "start": "2026-12-20T01:20:00Z",
@@ -926,11 +926,11 @@
       },
       {
        "src": "cbs",
-       "pick": "4 su 7 esperti: Bills vincenti",
+       "pick": "4 su 7 esperti: Bills -2.5",
        "odds": null,
        "stars": null,
-       "reason": "Pick straight-up degli esperti CBS (Week 15), divisi 4-3; vista contro lo spread non leggibile.",
-       "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/"
+       "reason": "Esperti CBS divisi contro lo spread (Week 15): 4 su 7 con Buffalo -2.5, 3 su 7 con Chicago +2.5.",
+       "url": "https://www.cbssports.com/nfl/expert-picks"
       },
       {
        "src": "cbs",
@@ -941,7 +941,7 @@
        "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-experts-bears-bills-chiefs-2026/"
       }
      ],
-     "consensus": "PickDawgz e Pickswise concordano sull'Over 56.5; sul lato disaccordo: Pickswise Bills -2.5, esperti CBS divisi (4 su 7 Bills vincenti, ATS 1 su 2 Bears +3)."
+     "consensus": "PickDawgz e Pickswise concordano sull'Over 56.5; sul lato lieve preferenza per Buffalo (Pickswise Bills -2.5, 4 su 7 esperti CBS Bills -2.5), ma l'articolo ATS CBS pende verso i Bears +3."
     }
    ]
   }
