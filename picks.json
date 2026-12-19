@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T21:09:35Z",
+ "updatedAt": "2026-12-19T22:09:38Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 5,
-     "note": "pagina elenco del 19/12 (4 partite serali con stelle); linea Nuggets aggiornata a -7.5"
+     "note": "pagina elenco del 19/12 (4 partite serali con stelle); linea Blazers aggiornata a -4.5, Nuggets -7.5"
     },
     "cbs": {
      "status": "locked",
@@ -368,14 +368,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Trail Blazers -3.5",
-       "odds": 1.87,
+       "pick": "Trail Blazers -4.5",
+       "odds": 1.98,
        "stars": 3,
        "reason": "Charlotte al secondo match in due sere e forse senza Brandon Miller; Portland dovrebbe attaccare bene il ferro.",
        "url": "https://www.pickswise.com/nba/games/charlotte-hornets-portland-trail-blazers-nba-2026-12-19-1800/"
       }
      ],
-     "consensus": "Disaccordo: PickDawgz sta con i Hornets +5.5, Pickswise (3 stelle) con i Trail Blazers -3.5 (la scheda di Pickswise mostra ancora -4.5); linee diverse tra le fonti."
+     "consensus": "Disaccordo: PickDawgz sta con gli Hornets +5.5, Pickswise (3 stelle) con i Trail Blazers -4.5 (la tabella riepilogo di Pickswise indica -4); linee diverse tra le fonti."
     },
     {
      "start": "2026-12-20T00:00:00Z",
@@ -394,7 +394,7 @@
       {
        "src": "pickswise",
        "pick": "Hawks -4.5",
-       "odds": 1.95,
+       "odds": 1.98,
        "stars": 4,
        "reason": "Atlanta guida la lega nelle palle rubate e può mettere sotto pressione il reparto guardie di Orlando, privo di titolari.",
        "url": "https://www.pickswise.com/nba/games/atlanta-hawks-orlando-magic-nba-2026-12-19-1900/"
@@ -419,7 +419,7 @@
       {
        "src": "pickswise",
        "pick": "Bulls +6.5",
-       "odds": 1.93,
+       "odds": 1.94,
        "stars": 4,
        "reason": "Chicago ha vinto 4 delle ultime 5 tenendo gli avversari sotto 107 punti; Dallas senza Kyrie Irving e in back-to-back.",
        "url": "https://www.pickswise.com/nba/games/dallas-mavericks-chicago-bulls-nba-2026-12-19-2000/"
