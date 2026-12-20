@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T17:14:27Z",
+ "updatedAt": "2026-12-20T18:10:02Z",
  "sports": {
   "nba": {
    "sources": {
@@ -405,8 +405,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 6,
-     "note": "pagina NHL picks riletta: 6 pronostici del 20/12 con stelle; nessun pick su Rangers-Islanders"
+     "count": 8,
+     "note": "pagina NHL picks riletta: 8 pronostici del 20/12 con stelle (aggiunti Rangers-Islanders e Stars-Jets; il pick Islanders compare due volte sulla pagina)"
     },
     "cbs": {
      "status": "locked",
@@ -682,7 +682,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6",
-       "odds": 1.89,
+       "odds": 1.88,
        "stars": 3,
        "reason": "Talento offensivo ma difese e portieri deboli in entrambe le squadre",
        "url": "https://www.pickswise.com/nhl/games/boston-bruins-philadelphia-flyers-nhl-2026-12-20-1300/"
@@ -707,13 +707,30 @@
       {
        "src": "pickswise",
        "pick": "Lightning vincente",
-       "odds": 1.8,
+       "odds": 1.83,
        "stars": 3,
        "reason": "Tampa ha vinto 3 delle ultime 4 e cerca rivincita dopo il 2-0 del 14/11",
        "url": "https://www.pickswise.com/nhl/games/detroit-red-wings-tampa-bay-lightning-nhl-2026-12-20-1700/"
       }
      ],
      "consensus": "Mercati diversi: PickDawgz Under 6.5, Pickswise Lightning vincente. Quote incoerenti sulla scheda Pickswise (-110 DraftKings contro -152 Bet365)."
+    },
+    {
+     "start": "2026-12-20T22:00:00Z",
+     "comp": "NHL",
+     "home": "Winnipeg Jets",
+     "away": "Dallas Stars",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Jets vincente",
+       "odds": 2.08,
+       "stars": 3,
+       "reason": "Jets con 4 vittorie nelle ultime 5; Stars in serie negativa di 3 e con assenze pesanti, tra cui Rantanen.",
+       "url": "https://www.pickswise.com/nhl/games/winnipeg-jets-dallas-stars-nhl-2026-12-20-1700/"
+      }
+     ],
+     "consensus": "Solo Pickswise (Jets vincente): seconda sfida consecutiva tra le due squadre a Winnipeg; nessun confronto disponibile."
     },
     {
      "start": "2026-12-20T23:00:00Z",
@@ -782,7 +799,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6",
-       "odds": 1.94,
+       "odds": 1.95,
        "stars": 3,
        "reason": "Devils tra i migliori attacchi nonostante il back-to-back; power play di Nashville efficace",
        "url": "https://www.pickswise.com/nhl/games/new-jersey-devils-nashville-predators-nhl-2026-12-20-1900/"
@@ -803,9 +820,17 @@
        "stars": null,
        "reason": "Islanders tra le migliori difese (2.6 gol subiti a partita, 2ª parata %) contro Rangers che hanno subito 4+ gol in due gare di fila.",
        "url": "https://pickdawgz.com/nhl-picks/rangers-vs-islanders-prediction-12-20-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Islanders vincente",
+       "odds": 1.77,
+       "stars": 3,
+       "reason": "Islanders in casa puntano sulla difesa nel derby di division; Rangers reduci da due sconfitte di fila.",
+       "url": "https://www.pickswise.com/nhl/games/new-york-islanders-new-york-rangers-nhl-2026-12-20-1900/"
       }
      ],
-     "consensus": "Solo PickDawgz (Islanders vincente): nessun confronto disponibile; il 'sistema' citato dall'articolo non è verificabile."
+     "consensus": "Accordo pieno: PickDawgz e Pickswise scelgono entrambi gli Islanders vincenti (moneyline). Il 'sistema' citato da PickDawgz non è verificabile."
     },
     {
      "start": "2026-12-21T01:00:00Z",
