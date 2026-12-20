@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T21:14:22Z",
+ "updatedAt": "2026-12-20T22:14:04Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 12,
-     "note": "pick del 20/12 raccolti nei giri precedenti; in questo giro la pagina NBA non si è aperta (richiesta non autorizzata da WebFetch)"
+     "note": "pick del 20/12 raccolti nei giri precedenti; alle 22 UTC la pagina NBA picks è stata di nuovo rifiutata da WebFetch"
     },
     "cbs": {
      "status": "locked",
@@ -406,7 +406,7 @@
     "pickswise": {
      "status": "ok",
      "count": 8,
-     "note": "pagina NHL picks riletta alle 21 UTC: 7 pronostici delle gare della sera del 20/12 confermati (quote aggiornate), più quelli già raccolti"
+     "note": "pick del 20/12 raccolti nei giri precedenti (ultima lettura 21 UTC); alle 22 UTC la pagina NHL picks è stata rifiutata da WebFetch"
     },
     "cbs": {
      "status": "locked",
@@ -874,7 +874,7 @@
     "cbs": {
      "status": "ok",
      "count": 12,
-     "note": "maggioranza ATS Week 15 dalla pagina expert picks (7 esperti); il pick del modello SportsLine per Lions-Vikings è riservato agli abbonati"
+     "note": "maggioranza ATS Week 15 dalla pagina expert picks (7 esperti); pick del modello SportsLine per Lions-Vikings riservato agli abbonati (gli articoli gratuiti trovati sono del 2025)"
     }
    },
    "games": [
