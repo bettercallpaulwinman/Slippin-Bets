@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T19:14:20Z",
+ "updatedAt": "2026-12-20T21:14:22Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 12,
-     "note": "pagina NBA picks riletta alle 19 UTC: 10 pronostici del 20/12 con stelle (linee/quote aggiornate, Wizards ora +1.5), più 2 prop già raccolte"
+     "note": "pick del 20/12 raccolti nei giri precedenti; in questo giro la pagina NBA non si è aperta (richiesta non autorizzata da WebFetch)"
     },
     "cbs": {
      "status": "locked",
@@ -401,12 +401,12 @@
     "pickdawgz": {
      "status": "ok",
      "count": 8,
-     "note": "pick del 20/12 raccolti nei giri precedenti; in questo giro non riletti"
+     "note": "pick del 20/12 raccolti nei giri precedenti; in questo giro la pagina NHL non si è aperta (richiesta non autorizzata da WebFetch)"
     },
     "pickswise": {
      "status": "ok",
      "count": 8,
-     "note": "pick del 20/12 raccolti nei giri precedenti; in questo giro la pagina NHL non si è aperta (richiesta non autorizzata da WebFetch)"
+     "note": "pagina NHL picks riletta alle 21 UTC: 7 pronostici delle gare della sera del 20/12 confermati (quote aggiornate), più quelli già raccolti"
     },
     "cbs": {
      "status": "locked",
@@ -707,7 +707,7 @@
       {
        "src": "pickswise",
        "pick": "Lightning vincente",
-       "odds": 1.83,
+       "odds": 1.85,
        "stars": 3,
        "reason": "Tampa ha vinto 3 delle ultime 4 e cerca rivincita dopo il 2-0 del 14/11",
        "url": "https://www.pickswise.com/nhl/games/detroit-red-wings-tampa-bay-lightning-nhl-2026-12-20-1700/"
@@ -724,7 +724,7 @@
       {
        "src": "pickswise",
        "pick": "Jets vincente",
-       "odds": 2.08,
+       "odds": 2.0,
        "stars": 3,
        "reason": "Jets con 4 vittorie nelle ultime 5; Stars in serie negativa di 3 e con assenze pesanti, tra cui Rantanen.",
        "url": "https://www.pickswise.com/nhl/games/winnipeg-jets-dallas-stars-nhl-2026-12-20-1700/"
@@ -749,7 +749,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6",
-       "odds": 1.94,
+       "odds": 1.93,
        "stars": 3,
        "reason": "Buffalo viene da quattro vittorie all'overtime; Kings in back-to-back senza Kuemper",
        "url": "https://www.pickswise.com/nhl/games/buffalo-sabres-los-angeles-kings-nhl-2026-12-20-1800/"
@@ -774,7 +774,7 @@
       {
        "src": "pickswise",
        "pick": "Oilers vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 2.1,
+       "odds": 2.08,
        "stars": 5,
        "reason": "Oilers 11-5-2 in casa; Anaheim segna molto ma ha un portiere sotto la media: vittoria nei 60 minuti.",
        "url": "https://www.pickswise.com/nhl/games/edmonton-oilers-anaheim-ducks-nhl-2026-12-20-1900/"
@@ -799,7 +799,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6",
-       "odds": 1.95,
+       "odds": 1.94,
        "stars": 3,
        "reason": "Devils tra i migliori attacchi nonostante il back-to-back; power play di Nashville efficace",
        "url": "https://www.pickswise.com/nhl/games/new-jersey-devils-nashville-predators-nhl-2026-12-20-1900/"
@@ -874,7 +874,7 @@
     "cbs": {
      "status": "ok",
      "count": 12,
-     "note": "maggioranza ATS Week 15 dalla pagina expert picks (7 esperti); conteggi in parte da estratto della pagina"
+     "note": "maggioranza ATS Week 15 dalla pagina expert picks (7 esperti); il pick del modello SportsLine per Lions-Vikings è riservato agli abbonati"
     }
    },
    "games": [
