@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T13:09:56Z",
+ "updatedAt": "2026-12-20T14:09:03Z",
  "sports": {
   "nba": {
    "sources": {
@@ -344,8 +344,8 @@
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 7,
-     "note": "7 articoli del 20/12 trovati via ricerca; pagina elenco in copia del 19/12"
+     "count": 8,
+     "note": "8 articoli del 20/12 trovati via ricerca; pagina elenco in copia del 19/12"
     },
     "pickswise": {
      "status": "ok",
@@ -359,23 +359,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-19T02:00:00Z",
-     "comp": "NHL",
-     "home": "Colorado Avalanche",
-     "away": "Carolina Hurricanes",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Under 6",
-       "odds": 2.03,
-       "stars": 3,
-       "reason": "Due squadre molto solide in difesa.",
-       "url": "https://www.pickswise.com/nhl/games/colorado-avalanche-carolina-hurricanes-nhl-2026-12-18-2100/picks/"
-      }
-     ],
-     "consensus": "Solo Pickswise: Under 6 a +103 (card ancora a 6.5); nessun articolo PickDawgz trovato."
-    },
     {
      "start": "2026-12-19T03:00:00Z",
      "comp": "NHL",
@@ -743,6 +726,23 @@
       }
      ],
      "consensus": "Solo PickDawgz (Devils vincente). Quota incoerente nell'articolo: -162 in tabella, -150 nel testo."
+    },
+    {
+     "start": "2026-12-21T00:00:00Z",
+     "comp": "NHL",
+     "home": "New York Islanders",
+     "away": "New York Rangers",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Islanders vincente",
+       "odds": 1.8,
+       "stars": null,
+       "reason": "Islanders tra le migliori difese (2.6 gol subiti a partita, 2ª parata %) contro Rangers che hanno subito 4+ gol in due gare di fila.",
+       "url": "https://pickdawgz.com/nhl-picks/rangers-vs-islanders-prediction-12-20-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Islanders vincente): nessun confronto disponibile; il 'sistema' citato dall'articolo non è verificabile."
     },
     {
      "start": "2026-12-21T01:00:00Z",
