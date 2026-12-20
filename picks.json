@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T14:09:03Z",
+ "updatedAt": "2026-12-20T15:13:58Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 5,
-     "note": "pagine elenco in copia vecchia (26/10); 3 best bet dall'articolo del 20/12 (2 prop giocatore) + 2 pick da schede partita; nessun pick nuovo in questo giro"
+     "note": "pagine elenco non aperte in questo giro (rifiutate da WebFetch); restano i 5 pick del 20/12 già raccolti (2 prop giocatore)"
     },
     "cbs": {
      "status": "locked",
@@ -350,7 +350,7 @@
     "pickswise": {
      "status": "ok",
      "count": 1,
-     "note": "pagina elenco servita in copia vecchia; un solo pick per il 20/12 trovato finora"
+     "note": "pagina elenco non aperta in questo giro (rifiutata da WebFetch); restano i pick già raccolti, 1 solo per il 20/12"
     },
     "cbs": {
      "status": "locked",
@@ -359,31 +359,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-19T03:00:00Z",
-     "comp": "NHL",
-     "home": "Vegas Golden Knights",
-     "away": "New York Islanders",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Golden Knights vincente (solo tempi regolamentari)",
-       "odds": null,
-       "stars": null,
-       "reason": "Islanders con sei sconfitte di fila al venerdì e acciaccati; Vegas forte in casa.",
-       "url": "https://pickdawgz.com/nhl-picks/islanders-vs-golden-knights-prediction-12-18-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 6.5",
-       "odds": 1.77,
-       "stars": 3,
-       "reason": "Attacco degli Islanders debole e buon portiere: partita a basso punteggio.",
-       "url": "https://www.pickswise.com/nhl/games/vegas-golden-knights-new-york-islanders-nhl-2026-12-18-2200/picks/"
-      }
-     ],
-     "consensus": "Compatibili: PickDawgz Golden Knights vincenti nei tempi regolamentari (claim di trend 7-1 / 0-6 non verificabili), Pickswise Under 6.5."
-    },
     {
      "start": "2026-12-19T17:00:00Z",
      "comp": "NHL",
