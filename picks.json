@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-21T12:14:05Z",
+ "updatedAt": "2026-12-21T13:14:20Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "error",
      "count": 6,
-     "note": "pagina elenco rifiutata da WebFetch in questo giro; mantenuti i 6 pick del 21/12 già raccolti"
+     "note": "pagina rifiutata da WebFetch in questo giro (permesso non concesso); mantenuti i 6 pick del 21/12 già raccolti"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 5,
-     "note": "5 partite del 21/12 (aggiunte Blazers-Nets e Suns-Timberwolves)"
+     "note": "pagina rifiutata da WebFetch in questo giro (permesso non concesso); mantenuti i 5 pick del 21/12 già raccolti"
     },
     "cbs": {
      "status": "locked",
@@ -20,39 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-20T01:00:00Z",
-     "comp": "NBA",
-     "home": "Dallas Mavericks",
-     "away": "Chicago Bulls",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Bulls +6.5",
-       "odds": 1.88,
-       "stars": null,
-       "reason": "Bulls 8 cover nelle ultime 10 e 5-1 nelle ultime 6 da sfavoriti in trasferta.",
-       "url": "https://pickdawgz.com/nba-picks/bulls-vs-mavericks-prediction-12-19-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Bulls +6.5",
-       "odds": 1.94,
-       "stars": 4,
-       "reason": "Chicago ha vinto 4 delle ultime 5 tenendo gli avversari sotto 107 punti; Dallas senza Kyrie Irving e in back-to-back.",
-       "url": "https://www.pickswise.com/nba/games/dallas-mavericks-chicago-bulls-nba-2026-12-19-2000/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Daniel Gafford Over 13.5 punti",
-       "odds": 1.8,
-       "stars": null,
-       "reason": "Gafford in forma e con più minuti per gli infortuni nel reparto.",
-       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-19-picks-predictions/"
-      }
-     ],
-     "consensus": "Accordo sui Bulls: PickDawgz e Pickswise (4 stelle) entrambi con Bulls +6.5; Pickswise aggiunge l'Over punti di Gafford."
-    },
     {
      "start": "2026-12-20T02:00:00Z",
      "comp": "NBA",
@@ -511,12 +478,12 @@
     "pickdawgz": {
      "status": "error",
      "count": 1,
-     "note": "pagina elenco rifiutata da WebFetch in questo giro; mantenuto il pick Blues-Panthers già raccolto"
+     "note": "pagina rifiutata da WebFetch in questo giro (permesso non concesso); mantenuto il pick Blues-Panthers già raccolto"
     },
     "pickswise": {
      "status": "error",
      "count": 1,
-     "note": "pagina pick servita solo da una copia vecchia (ottobre); mantenuto il pick Capitals-Maple Leafs già raccolto"
+     "note": "pagina rifiutata da WebFetch in questo giro (permesso non concesso); mantenuto il pick Capitals-Maple Leafs già raccolto"
     },
     "cbs": {
      "status": "locked",
@@ -806,19 +773,19 @@
   "nfl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 1,
-     "note": "Monday Night Football Patriots-Chiefs"
+     "note": "pagina rifiutata da WebFetch in questo giro (permesso non concesso); mantenuto il pick MNF Patriots-Chiefs già raccolto"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "MNF: spread e totale; la pagina /nfl/picks/ rifiutata da WebFetch, letta /nfl/predictions/"
+     "note": "pagina rifiutata da WebFetch in questo giro (permesso non concesso); mantenuti i 2 pick MNF già raccolti"
     },
     "cbs": {
-     "status": "ok",
+     "status": "error",
      "count": 1,
-     "note": "modello SportsLine (Over); pagina expert picks ATS Week 15 bloccata (robots.txt), maggioranza esperti per MNF non disponibile"
+     "note": "pagina expert picks rifiutata da WebFetch; mantenuto il pick del modello SportsLine (Over), maggioranza esperti ATS non disponibile"
     }
    },
    "games": [
