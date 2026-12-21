@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T19:14:51Z",
+ "updatedAt": "2026-12-21T20:09:36Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 10,
-     "note": "pagina NBA picks del 21/12 (ora include 76ers-Hornets)"
+     "note": "in questo giro WebFetch ha servito una copia vecchia (26/10) della pagina; mantenuti i 10 pick del 21/12 letti in precedenza"
     },
     "cbs": {
      "status": "locked",
@@ -546,9 +546,9 @@
      "note": "articoli singoli del 21/12 (indice ancora fermo al 20/12; nessun articolo Capitals-Maple Leafs)"
     },
     "pickswise": {
-     "status": "error",
+     "status": "ok",
      "count": 5,
-     "note": "pagina NHL picks rifiutata da WebFetch in questo giro; mantenuti i 5 pick del giro precedente"
+     "note": "pagina NHL picks del 21/12"
     },
     "cbs": {
      "status": "ok",
@@ -775,13 +775,13 @@
       {
        "src": "pickswise",
        "pick": "Capitals vincente (moneyline)",
-       "odds": 1.6,
+       "odds": 1.7,
        "stars": 3,
        "reason": "Toronto in un momento negativo; Washington viene da 2 ko ma è 7-3-0 nelle ultime 10.",
        "url": "https://www.pickswise.com/nhl/games/toronto-maple-leafs-washington-capitals-nhl-2026-12-21-1400/picks/"
       }
      ],
-     "consensus": "Solo Pickswise (Capitals, 3 stelle); moneyline normale, supplementari inclusi."
+     "consensus": "Solo Pickswise (Capitals, 3 stelle, quota ora 1.70); moneyline normale, supplementari inclusi."
     },
     {
      "start": "2026-12-22T00:00:00Z",
@@ -915,8 +915,8 @@
     },
     "cbs": {
      "status": "ok",
-     "count": 2,
-     "note": "modello SportsLine (Over) e Hartstein (spread) da articoli gratuiti; pagina esperti contro lo spread non leggibile"
+     "count": 3,
+     "note": "esperti contro lo spread (Week 15, gratuito), modello SportsLine (Over) e Hartstein (spread) da articoli gratuiti"
     }
    },
    "games": [
@@ -1457,9 +1457,17 @@
        "stars": null,
        "reason": "Larry Hartstein (SportsLine): difesa KC tra le migliori (16,6 punti concessi); attacco NE fermo a 3,3 yard/gioco, DeVito acciaccato.",
        "url": "https://www.cbssports.com/betting/news/chiefs-vs-patriots-prediction-odds-betting-preview-start-time-monday-night-football-picks-best-bets/"
+      },
+      {
+       "src": "cbs",
+       "pick": "5 su 7 esperti: Chiefs -10.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Maggioranza degli esperti CBS contro lo spread (Week 15) sui Chiefs; 2 esperti scelgono i Patriots.",
+       "url": "https://www.cbssports.com/nfl/picks/experts/against-the-spread/15/"
       }
      ],
-     "consensus": "Spread diviso: Pickswise e Hartstein (CBS/SportsLine) su Chiefs -10.5, PickDawgz su Patriots +10.5. Totale: Pickswise Under 38.5 (5 stelle) contro modello SportsLine Over 37. Il record 73-57 citato da SportsLine non è verificabile."
+     "consensus": "Spread diviso: Pickswise, Hartstein (SportsLine) e 5 esperti CBS su 7 con Chiefs -10.5; PickDawgz su Patriots +10.5. Totale: Pickswise Under 38.5 (5 stelle) contro modello SportsLine Over 37. Il record 73-57 citato da SportsLine non è verificabile."
     }
    ]
   }
