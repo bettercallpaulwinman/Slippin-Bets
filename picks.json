@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:09:50Z",
+ "updatedAt": "2026-12-21T19:14:51Z",
  "sports": {
   "nba": {
    "sources": {
@@ -10,13 +10,13 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 9,
-     "note": "pagina NBA picks del 21/12"
+     "count": 10,
+     "note": "pagina NBA picks del 21/12 (ora include 76ers-Hornets)"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "expert-picks a pagamento; la pagina gratuita ha solo prop sui giocatori; nessun articolo gratuito del modello SportsLine per il 21/12"
+     "note": "expert-picks a pagamento; i pick gratuiti su cbssports.com/nba/picks sono solo prop sui giocatori; nessun articolo gratuito del modello SportsLine per il 21/12"
     }
    },
    "games": [
@@ -299,9 +299,17 @@
        "stars": null,
        "reason": "Philadelphia ha vinto 9 degli ultimi 10 confronti; senza Embiid, ma poco valore sul prezzo corto degli Hornets.",
        "url": "https://pickdawgz.com/nba-picks/76ers-vs-hornets-prediction-12-21-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Hornets vincente",
+       "odds": 2.08,
+       "stars": 5,
+       "reason": "Philadelphia ha dominato i precedenti, ma la difesa di Charlotte (prima nei rimbalzi difensivi) rende interessante il prezzo sugli Hornets.",
+       "url": "https://www.pickswise.com/nba/games/charlotte-hornets-philadelphia-76ers-nba-2026-12-21-1900/"
       }
      ],
-     "consensus": "Solo PickDawgz (76ers -1.5); la partita non compare nella pagina pick di Pickswise."
+     "consensus": "Disaccordo: PickDawgz su 76ers -1.5, Pickswise (5 stelle, massima fiducia) su Hornets vincente a +108."
     },
     {
      "start": "2026-12-22T00:00:00Z",
@@ -345,7 +353,7 @@
       {
        "src": "pickswise",
        "pick": "Kings +11.5",
-       "odds": 1.95,
+       "odds": 1.98,
        "stars": 2,
        "reason": "Orlando senza Franz Wagner e con altri infortuni; attacchi in difficoltà favoriscono la sfavorita.",
        "url": "https://www.pickswise.com/nba/games/orlando-magic-sacramento-kings-nba-2026-12-21-1900/picks/"
@@ -376,7 +384,7 @@
        "url": "https://pickdawgz.com/nba-picks/trailblazers-vs-nets-prediction-12-21-2026-nba-picks-today/"
       }
      ],
-     "consensus": "Accordo sui Trail Blazers contro lo spread: PickDawgz -6.5, Pickswise (3 stelle) ora -7.5 (la linea di Pickswise è salita di un punto)."
+     "consensus": "Accordo sui Trail Blazers contro lo spread: PickDawgz -6.5, Pickswise (3 stelle) -7.5; la pagina Pickswise ora mostra linee incoerenti (-6.5/-9.5, +115)."
     },
     {
      "start": "2026-12-22T00:30:00Z",
@@ -395,7 +403,7 @@
       {
        "src": "pickswise",
        "pick": "Bulls +7.5",
-       "odds": 1.89,
+       "odds": 1.95,
        "stars": 4,
        "reason": "Miami ha il secondo roster più anziano della lega; Chicago è giovane, in crescita e può restare in partita.",
        "url": "https://www.pickswise.com/nba/games/miami-heat-chicago-bulls-nba-2026-12-21-1930/picks/"
@@ -444,14 +452,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Under 226.5",
+       "pick": "Under 225.5",
        "odds": 1.94,
        "stars": 4,
        "reason": "Calendario sfavorevole per entrambe, approccio difensivo atteso e trend favorevoli all'under.",
        "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-memphis-grizzlies-nba-2026-12-21-2000/"
       }
      ],
-     "consensus": "Mercati diversi e compatibili: PickDawgz su Pelicans +3.5, Pickswise (4 stelle) su Under 226.5; una gara a basso punteggio favorisce la sfavorita."
+     "consensus": "Mercati diversi e compatibili: PickDawgz su Pelicans +3.5, Pickswise (4 stelle) su Under, ora 225.5; una gara a basso punteggio favorisce la sfavorita."
     },
     {
      "start": "2026-12-22T01:00:00Z",
@@ -469,14 +477,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Under 222.5",
-       "odds": 1.88,
+       "pick": "Under 224.5",
+       "odds": 1.94,
        "stars": 2,
        "reason": "Bucks con pochi marcatori sani e al secondo match in due sere; Spurs senza due giocatori chiave.",
        "url": "https://www.pickswise.com/nba/games/san-antonio-spurs-milwaukee-bucks-nba-2026-12-21-2000/"
       }
      ],
-     "consensus": "Mercati diversi e non in conflitto: PickDawgz su Spurs -15.5, Pickswise (2 stelle) su Under 222.5."
+     "consensus": "Mercati diversi e non in conflitto: PickDawgz su Spurs -15.5, Pickswise (2 stelle) su Under, ora 224.5."
     },
     {
      "start": "2026-12-22T03:00:00Z",
@@ -519,14 +527,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Over 231.5",
-       "odds": 1.88,
+       "pick": "Over 233.5",
+       "odds": 1.93,
        "stars": 3,
        "reason": "I Clippers vengono da una gara ad alto punteggio; l'analista ammette però che può essere una sfida difensiva.",
        "url": "https://www.pickswise.com/nba/games/los-angeles-clippers-denver-nuggets-nba-2026-12-21-2230/"
       }
      ],
-     "consensus": "Mercati diversi: PickDawgz su Clippers +8.5, Pickswise (3 stelle) su Over 231.5; nessun conflitto diretto, ma il motivo di Pickswise è contraddittorio (cita anche una possibile gara difensiva)."
+     "consensus": "Mercati diversi: PickDawgz su Clippers +8.5, Pickswise (3 stelle) su Over, ora 233.5 (il riquadro mostra linee diverse, 230.5/234.5); il motivo di Pickswise è contraddittorio (cita anche una possibile gara difensiva)."
     }
    ]
   },
@@ -538,9 +546,9 @@
      "note": "articoli singoli del 21/12 (indice ancora fermo al 20/12; nessun articolo Capitals-Maple Leafs)"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 5,
-     "note": "pagina NHL picks del 21/12 (ora include Blues-Panthers)"
+     "note": "pagina NHL picks rifiutata da WebFetch in questo giro; mantenuti i 5 pick del giro precedente"
     },
     "cbs": {
      "status": "ok",
