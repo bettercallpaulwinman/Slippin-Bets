@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T21:10:40Z",
+ "updatedAt": "2026-12-21T22:12:21Z",
  "sports": {
   "nba": {
    "sources": {
@@ -328,7 +328,7 @@
       {
        "src": "pickswise",
        "pick": "Cavaliers -1.5",
-       "odds": 1.91,
+       "odds": 1.92,
        "stars": 4,
        "reason": "I Knicks hanno vinto 8 degli ultimi 10 confronti, ma Cleveland resta il lato più interessante con questa linea.",
        "url": "https://www.pickswise.com/nba/games/cleveland-cavaliers-new-york-knicks-nba-2026-12-21-1900/picks/"
@@ -428,7 +428,7 @@
       {
        "src": "pickswise",
        "pick": "Over 220.5",
-       "odds": 1.91,
+       "odds": 1.93,
        "stars": 3,
        "reason": "Entrambi gli attacchi in buona forma e tutte e due le squadre hanno superato il totale di recente; difesa dei Suns fragile.",
        "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-phoenix-suns-nba-2026-12-21-2000/picks/"
@@ -460,14 +460,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Under 227.5",
+       "pick": "Under 228.5",
        "odds": 1.93,
        "stars": 4,
        "reason": "Calendario sfavorevole per entrambe, approccio difensivo atteso e trend favorevoli all'under.",
        "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-memphis-grizzlies-nba-2026-12-21-2000/"
       }
      ],
-     "consensus": "Mercati diversi e compatibili: PickDawgz su Pelicans +3.5, Pickswise (4 stelle) su Under 227.5 (riquadro incoerente: 226.5/228.5); una gara a basso punteggio favorisce la sfavorita."
+     "consensus": "Mercati diversi e compatibili: PickDawgz su Pelicans +3.5, Pickswise (4 stelle) su Under 228.5 (riquadro incoerente: 226.5/228.5); una gara a basso punteggio favorisce la sfavorita."
     },
     {
      "start": "2026-12-22T01:00:00Z",
@@ -511,7 +511,7 @@
       {
        "src": "pickswise",
        "pick": "Pacers +9.5",
-       "odds": 1.96,
+       "odds": 1.95,
        "stars": 2,
        "reason": "Esperienza e attacco equilibrato dei Pacers dovrebbero tenere la partita vicina.",
        "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-indiana-pacers-nba-2026-12-21-2200/"
@@ -808,7 +808,7 @@
       {
        "src": "pickswise",
        "pick": "Flyers vincente (moneyline)",
-       "odds": 1.87,
+       "odds": 1.83,
        "stars": 3,
        "reason": "Philadelphia ha vinto 5 di fila segnando almeno 4 gol; il portiere di Columbus Talbot ha .859 di parate a dicembre.",
        "url": "https://www.pickswise.com/nhl/games/philadelphia-flyers-columbus-blue-jackets-nhl-2026-12-21-1900/picks/"
