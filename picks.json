@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T17:10:34Z",
+ "updatedAt": "2026-12-21T18:09:50Z",
  "sports": {
   "nba": {
    "sources": {
@@ -16,7 +16,7 @@
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "pick esperti a pagamento; nessun articolo gratuito del modello SportsLine per il 21/12 trovato"
+     "note": "expert-picks a pagamento; la pagina gratuita ha solo prop sui giocatori; nessun articolo gratuito del modello SportsLine per il 21/12"
     }
    },
    "games": [
@@ -361,7 +361,7 @@
      "picks": [
       {
        "src": "pickswise",
-       "pick": "Trail Blazers -6.5",
+       "pick": "Trail Blazers -7.5",
        "odds": 1.95,
        "stars": 3,
        "reason": "Brooklyn al secondo match in due sere, Portland riposata e reduce da due vittorie esterne di fila.",
@@ -376,7 +376,7 @@
        "url": "https://pickdawgz.com/nba-picks/trailblazers-vs-nets-prediction-12-21-2026-nba-picks-today/"
       }
      ],
-     "consensus": "Accordo pieno: entrambe le fonti su Trail Blazers -6.5 (Pickswise 3 stelle); nella tabella Pickswise la linea compare anche a -7.5."
+     "consensus": "Accordo sui Trail Blazers contro lo spread: PickDawgz -6.5, Pickswise (3 stelle) ora -7.5 (la linea di Pickswise è salita di un punto)."
     },
     {
      "start": "2026-12-22T00:30:00Z",
@@ -469,14 +469,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Under 223.5",
-       "odds": 1.91,
+       "pick": "Under 222.5",
+       "odds": 1.88,
        "stars": 2,
        "reason": "Bucks con pochi marcatori sani e al secondo match in due sere; Spurs senza due giocatori chiave.",
        "url": "https://www.pickswise.com/nba/games/san-antonio-spurs-milwaukee-bucks-nba-2026-12-21-2000/"
       }
      ],
-     "consensus": "Mercati diversi e non in conflitto: PickDawgz su Spurs -15.5, Pickswise (2 stelle) su Under 223.5."
+     "consensus": "Mercati diversi e non in conflitto: PickDawgz su Spurs -15.5, Pickswise (2 stelle) su Under 222.5."
     },
     {
      "start": "2026-12-22T03:00:00Z",
@@ -519,14 +519,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Over 230.5",
-       "odds": 1.91,
+       "pick": "Over 231.5",
+       "odds": 1.88,
        "stars": 3,
        "reason": "I Clippers vengono da una gara ad alto punteggio; l'analista ammette però che può essere una sfida difensiva.",
        "url": "https://www.pickswise.com/nba/games/los-angeles-clippers-denver-nuggets-nba-2026-12-21-2230/"
       }
      ],
-     "consensus": "Mercati diversi: PickDawgz su Clippers +8.5, Pickswise (3 stelle) su Over 230.5; nessun conflitto diretto."
+     "consensus": "Mercati diversi: PickDawgz su Clippers +8.5, Pickswise (3 stelle) su Over 231.5; nessun conflitto diretto, ma il motivo di Pickswise è contraddittorio (cita anche una possibile gara difensiva)."
     }
    ]
   },
@@ -539,13 +539,13 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 4,
-     "note": "pagina NHL picks del 21/12 (Blues-Panthers non coperta)"
+     "count": 5,
+     "note": "pagina NHL picks del 21/12 (ora include Blues-Panthers)"
     },
     "cbs": {
-     "status": "locked",
-     "count": 0,
-     "note": "pick esperti a pagamento; nessun articolo gratuito del modello SportsLine per il 21/12 trovato"
+     "status": "ok",
+     "count": 2,
+     "note": "pick gratuiti di esperti su cbssports.com/nhl/picks; expert-picks a pagamento"
     }
    },
    "games": [
@@ -796,9 +796,17 @@
        "stars": 3,
        "reason": "Philadelphia ha vinto 5 di fila segnando almeno 4 gol; il portiere di Columbus Talbot ha .859 di parate a dicembre.",
        "url": "https://www.pickswise.com/nhl/games/philadelphia-flyers-columbus-blue-jackets-nhl-2026-12-21-1900/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Under 6.5",
+       "odds": 1.73,
+       "stars": null,
+       "reason": "Pick gratuito dell'esperto CBS Matt Severance sul totale gol.",
+       "url": "https://www.cbssports.com/nhl/picks/"
       }
      ],
-     "consensus": "Pieno accordo sui Flyers vincenti (moneyline normale, supplementari inclusi). Quote diverse: -105 PickDawgz, -115 Pickswise. Il record 128-53 del 'sistema' PickDawgz non è verificabile."
+     "consensus": "PickDawgz e Pickswise d'accordo sui Flyers vincenti (moneyline normale, supplementari inclusi; quote -105 e -115); CBS (Severance) su Under 6.5, compatibile. Il record 128-53 del 'sistema' PickDawgz non è verificabile."
     },
     {
      "start": "2026-12-22T00:00:00Z",
@@ -813,9 +821,25 @@
        "stars": null,
        "reason": "Florida più forte in stagione, vince spesso in casa e ha difesa e penalty kill migliori; ha vinto l'unico precedente.",
        "url": "https://pickdawgz.com/nhl-picks/blues-vs-panthers-prediction-12-21-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Panthers -1.5 (puck line)",
+       "odds": 2.15,
+       "stars": 4,
+       "reason": "Florida al completo contro un Binnington in difficoltà tra i pali dei Blues.",
+       "url": "https://www.pickswise.com/nhl/games/florida-panthers-st-louis-blues-nhl-2026-12-21-1900/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Panthers -1.5 (puck line)",
+       "odds": 2.17,
+       "stars": null,
+       "reason": "Pick gratuito dell'esperto CBS Angelo Magliocca; nell'analisi cita anche Florida vincente nei 60 minuti a -115.",
+       "url": "https://www.cbssports.com/nhl/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (Panthers). Quota incoerente nell'articolo: -205 in tabella, -195 nel testo; non specifica se è moneyline a 3 vie (solo tempi regolamentari)."
+     "consensus": "Tutte e tre le fonti su Florida: PickDawgz moneyline (quota incoerente: -205 in tabella, -195 nel testo), Pickswise (4 stelle) e CBS (Magliocca) su Panthers -1.5 puck line a circa +115/+117."
     },
     {
      "start": "2026-12-22T02:00:00Z",
