@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:09:36Z",
+ "updatedAt": "2026-12-21T21:10:40Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,12 +11,12 @@
     "pickswise": {
      "status": "ok",
      "count": 10,
-     "note": "in questo giro WebFetch ha servito una copia vecchia (26/10) della pagina; mantenuti i 10 pick del 21/12 letti in precedenza"
+     "note": "pagina NBA picks del 21/12 (linee aggiornate; Nuggets-Clippers passato da Over a Under)"
     },
     "cbs": {
-     "status": "locked",
-     "count": 0,
-     "note": "expert-picks a pagamento; i pick gratuiti su cbssports.com/nba/picks sono solo prop sui giocatori; nessun articolo gratuito del modello SportsLine per il 21/12"
+     "status": "ok",
+     "count": 1,
+     "note": "modello SportsLine da articolo gratuito (Kings-Magic); expert-picks a pagamento"
     }
    },
    "games": [
@@ -328,13 +328,13 @@
       {
        "src": "pickswise",
        "pick": "Cavaliers -1.5",
-       "odds": 1.96,
+       "odds": 1.91,
        "stars": 4,
        "reason": "I Knicks hanno vinto 8 degli ultimi 10 confronti, ma Cleveland resta il lato più interessante con questa linea.",
        "url": "https://www.pickswise.com/nba/games/cleveland-cavaliers-new-york-knicks-nba-2026-12-21-1900/picks/"
       }
      ],
-     "consensus": "Entrambe le fonti scelgono i Cavaliers contro lo spread (PickDawgz -2.5, Pickswise ora -1.5: la linea di Pickswise è scesa di un punto)."
+     "consensus": "Entrambe le fonti scelgono i Cavaliers contro lo spread (PickDawgz -2.5, Pickswise -1.5)."
     },
     {
      "start": "2026-12-22T00:00:00Z",
@@ -353,13 +353,21 @@
       {
        "src": "pickswise",
        "pick": "Kings +11.5",
-       "odds": 1.98,
+       "odds": 1.96,
        "stars": 2,
        "reason": "Orlando senza Franz Wagner e con altri infortuni; attacchi in difficoltà favoriscono la sfavorita.",
        "url": "https://www.pickswise.com/nba/games/orlando-magic-sacramento-kings-nba-2026-12-21-1900/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Over 216.5",
+       "odds": 1.92,
+       "stars": null,
+       "reason": "Modello SportsLine: Sacramento ha superato 217 punti in 7 delle ultime 8; Over nel 68% delle simulazioni.",
+       "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-chiefs-on-mnf-kings-vs-magic-and-more/"
       }
      ],
-     "consensus": "Disaccordo netto: PickDawgz su Magic -10.5, Pickswise (2 stelle) su Kings, ora +11.5. Nella tabella PickDawgz la linea è -11.5, diversa da quella del pick."
+     "consensus": "Disaccordo netto sullo spread: PickDawgz su Magic -10.5 (in tabella la linea è -11.5), Pickswise (2 stelle) su Kings +11.5; il modello SportsLine (CBS) va sull'Over 216.5. Percentuali delle simulazioni non verificabili."
     },
     {
      "start": "2026-12-22T00:30:00Z",
@@ -369,10 +377,10 @@
      "picks": [
       {
        "src": "pickswise",
-       "pick": "Trail Blazers -7.5",
+       "pick": "Trail Blazers -9.5",
        "odds": 1.95,
        "stars": 3,
-       "reason": "Brooklyn al secondo match in due sere, Portland riposata e reduce da due vittorie esterne di fila.",
+       "reason": "Nets alla seconda gara in due giorni, Portland riposata e in forma.",
        "url": "https://www.pickswise.com/nba/games/brooklyn-nets-portland-trail-blazers-nba-2026-12-21-1930/picks/"
       },
       {
@@ -384,7 +392,7 @@
        "url": "https://pickdawgz.com/nba-picks/trailblazers-vs-nets-prediction-12-21-2026-nba-picks-today/"
       }
      ],
-     "consensus": "Accordo sui Trail Blazers contro lo spread: PickDawgz -6.5, Pickswise (3 stelle) -7.5; la pagina Pickswise ora mostra linee incoerenti (-6.5/-9.5, +115)."
+     "consensus": "Accordo sui Trail Blazers contro lo spread: PickDawgz -6.5, Pickswise (3 stelle) ora -9.5; il riquadro Pickswise mostra linee incoerenti (-6.5/-9.5)."
     },
     {
      "start": "2026-12-22T00:30:00Z",
@@ -419,8 +427,8 @@
      "picks": [
       {
        "src": "pickswise",
-       "pick": "Over 221.5",
-       "odds": 1.93,
+       "pick": "Over 220.5",
+       "odds": 1.91,
        "stars": 3,
        "reason": "Entrambi gli attacchi in buona forma e tutte e due le squadre hanno superato il totale di recente; difesa dei Suns fragile.",
        "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-phoenix-suns-nba-2026-12-21-2000/picks/"
@@ -434,7 +442,7 @@
        "url": "https://pickdawgz.com/nba-picks/suns-vs-timberwolves-prediction-12-21-2026-nba-picks-today/"
       }
      ],
-     "consensus": "Mercati diversi: PickDawgz su Suns +9.5, Pickswise (3 stelle) su Over 221.5 (il riquadro Pickswise mostra anche 222.5); compatibili con una partita ad alto punteggio."
+     "consensus": "Mercati diversi: PickDawgz su Suns +9.5, Pickswise (3 stelle) su Over 220.5 (il riquadro mostra anche 221.5); compatibili con una partita ad alto punteggio."
     },
     {
      "start": "2026-12-22T01:00:00Z",
@@ -452,14 +460,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Under 225.5",
-       "odds": 1.94,
+       "pick": "Under 227.5",
+       "odds": 1.93,
        "stars": 4,
        "reason": "Calendario sfavorevole per entrambe, approccio difensivo atteso e trend favorevoli all'under.",
        "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-memphis-grizzlies-nba-2026-12-21-2000/"
       }
      ],
-     "consensus": "Mercati diversi e compatibili: PickDawgz su Pelicans +3.5, Pickswise (4 stelle) su Under, ora 225.5; una gara a basso punteggio favorisce la sfavorita."
+     "consensus": "Mercati diversi e compatibili: PickDawgz su Pelicans +3.5, Pickswise (4 stelle) su Under 227.5 (riquadro incoerente: 226.5/228.5); una gara a basso punteggio favorisce la sfavorita."
     },
     {
      "start": "2026-12-22T01:00:00Z",
@@ -477,14 +485,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Under 224.5",
-       "odds": 1.94,
+       "pick": "Under 223.5",
+       "odds": 1.97,
        "stars": 2,
        "reason": "Bucks con pochi marcatori sani e al secondo match in due sere; Spurs senza due giocatori chiave.",
        "url": "https://www.pickswise.com/nba/games/san-antonio-spurs-milwaukee-bucks-nba-2026-12-21-2000/"
       }
      ],
-     "consensus": "Mercati diversi e non in conflitto: PickDawgz su Spurs -15.5, Pickswise (2 stelle) su Under, ora 224.5."
+     "consensus": "Mercati diversi e non in conflitto: PickDawgz su Spurs -15.5, Pickswise (2 stelle) su Under 223.5."
     },
     {
      "start": "2026-12-22T03:00:00Z",
@@ -503,7 +511,7 @@
       {
        "src": "pickswise",
        "pick": "Pacers +9.5",
-       "odds": 1.95,
+       "odds": 1.96,
        "stars": 2,
        "reason": "Esperienza e attacco equilibrato dei Pacers dovrebbero tenere la partita vicina.",
        "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-indiana-pacers-nba-2026-12-21-2200/"
@@ -527,14 +535,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Over 233.5",
+       "pick": "Under 231.5",
        "odds": 1.93,
        "stars": 3,
-       "reason": "I Clippers vengono da una gara ad alto punteggio; l'analista ammette però che può essere una sfida difensiva.",
+       "reason": "Sfida tra ex compagni che Pickswise si aspetta difensiva, a punteggio contenuto.",
        "url": "https://www.pickswise.com/nba/games/los-angeles-clippers-denver-nuggets-nba-2026-12-21-2230/"
       }
      ],
-     "consensus": "Mercati diversi: PickDawgz su Clippers +8.5, Pickswise (3 stelle) su Over, ora 233.5 (il riquadro mostra linee diverse, 230.5/234.5); il motivo di Pickswise è contraddittorio (cita anche una possibile gara difensiva)."
+     "consensus": "Mercati diversi: PickDawgz su Clippers +8.5, Pickswise (3 stelle) è passata dall'Over all'Under 231.5 (riquadro incoerente: 233.5/231.5); una gara a punteggio basso aiuta la sfavorita."
     }
    ]
   },
@@ -548,12 +556,12 @@
     "pickswise": {
      "status": "ok",
      "count": 5,
-     "note": "pagina NHL picks del 21/12"
+     "note": "pagina NHL picks del 21/12 (quota Capitals illeggibile nella tabella)"
     },
     "cbs": {
      "status": "ok",
-     "count": 2,
-     "note": "pick gratuiti di esperti su cbssports.com/nhl/picks; expert-picks a pagamento"
+     "count": 3,
+     "note": "pick gratuiti su cbssports.com/nhl/picks e modello SportsLine (Hurricanes-Golden Knights); expert-picks a pagamento"
     }
    },
    "games": [
@@ -895,9 +903,17 @@
        "stars": 3,
        "reason": "Vegas concede 2,91 gol a partita; Carolina ha la miglior media gol subiti della lega (2,06).",
        "url": "https://www.pickswise.com/nhl/games/vegas-golden-knights-carolina-hurricanes-nhl-2026-12-21-2200/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Over 6.5",
+       "odds": 2.03,
+       "stars": null,
+       "reason": "Modello SportsLine: due attacchi prolifici, pick con voto 'A', Over in oltre il 63% delle simulazioni.",
+       "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-chiefs-on-mnf-kings-vs-magic-and-more/"
       }
      ],
-     "consensus": "Compatibili con mercati diversi: PickDawgz Hurricanes vincenti (moneyline normale), Pickswise Under 6.5 (3 stelle), entrambi coerenti con una gara a punteggio basso dominata da Carolina. Il record 37-15 del 'sistema' non è verificabile; quota PickDawgz presa dalla tabella."
+     "consensus": "Disaccordo sul totale: Pickswise Under 6.5 (3 stelle) contro modello SportsLine (CBS) Over 6.5; PickDawgz Hurricanes vincenti (moneyline). Il record 37-15 del 'sistema' PickDawgz e le percentuali SportsLine non sono verificabili."
     }
    ]
   },
@@ -915,8 +931,8 @@
     },
     "cbs": {
      "status": "ok",
-     "count": 3,
-     "note": "esperti contro lo spread (Week 15, gratuito), modello SportsLine (Over) e Hartstein (spread) da articoli gratuiti"
+     "count": 4,
+     "note": "esperti contro lo spread (gratuito), modello SportsLine (Over e Patriots +10.5) e Hartstein (spread) da articoli gratuiti"
     }
    },
    "games": [
@@ -1465,9 +1481,17 @@
        "stars": null,
        "reason": "Maggioranza degli esperti CBS contro lo spread (Week 15) sui Chiefs; 2 esperti scelgono i Patriots.",
        "url": "https://www.cbssports.com/nfl/picks/experts/against-the-spread/15/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Patriots +10.5",
+       "odds": 1.92,
+       "stars": null,
+       "reason": "Modello SportsLine (articolo del 21/12 pomeriggio): non vede una vittoria larga dei Chiefs, Patriots coprono nel 53% delle simulazioni.",
+       "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-chiefs-on-mnf-kings-vs-magic-and-more/"
       }
      ],
-     "consensus": "Spread diviso: Pickswise, Hartstein (SportsLine) e 5 esperti CBS su 7 con Chiefs -10.5; PickDawgz su Patriots +10.5. Totale: Pickswise Under 38.5 (5 stelle) contro modello SportsLine Over 37. Il record 73-57 citato da SportsLine non è verificabile."
+     "consensus": "Spread diviso: Pickswise, Hartstein (SportsLine) e 5 esperti CBS su 7 con Chiefs -10.5; PickDawgz e il modello SportsLine (articolo più recente) su Patriots +10.5. Totale: Pickswise Under 38.5 (5 stelle) contro modello SportsLine Over 37. Record e percentuali SportsLine non verificabili."
     }
    ]
   }
