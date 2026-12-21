@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T15:15:46Z",
+ "updatedAt": "2026-12-21T16:14:16Z",
  "sports": {
   "nba": {
    "sources": {
@@ -302,14 +302,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Cavaliers -2.5",
-       "odds": 1.89,
+       "pick": "Cavaliers -1.5",
+       "odds": 1.96,
        "stars": 4,
        "reason": "I Knicks hanno vinto 8 degli ultimi 10 confronti, ma Cleveland resta il lato più interessante con questa linea.",
        "url": "https://www.pickswise.com/nba/games/cleveland-cavaliers-new-york-knicks-nba-2026-12-21-1900/picks/"
       }
      ],
-     "consensus": "Pieno accordo: entrambe le fonti su Cavaliers -2.5 (Pickswise 4 stelle). Su Pickswise la stessa scelta compare come -1.5 nella tabella riassuntiva: linea incoerente sulla pagina."
+     "consensus": "Entrambe le fonti scelgono i Cavaliers contro lo spread (PickDawgz -2.5, Pickswise ora -1.5: la linea di Pickswise è scesa di un punto)."
     },
     {
      "start": "2026-12-22T00:00:00Z",
@@ -345,7 +345,7 @@
       {
        "src": "pickswise",
        "pick": "Kings +11.5",
-       "odds": 1.91,
+       "odds": 1.95,
        "stars": 2,
        "reason": "Orlando senza Franz Wagner e con altri infortuni; attacchi in difficoltà favoriscono la sfavorita.",
        "url": "https://www.pickswise.com/nba/games/orlando-magic-sacramento-kings-nba-2026-12-21-1900/picks/"
@@ -370,7 +370,7 @@
       {
        "src": "pickswise",
        "pick": "Bulls +7.5",
-       "odds": 1.9,
+       "odds": 1.88,
        "stars": 4,
        "reason": "Miami ha il secondo roster più anziano della lega; Chicago è giovane, in crescita e può restare in partita.",
        "url": "https://www.pickswise.com/nba/games/miami-heat-chicago-bulls-nba-2026-12-21-1930/picks/"
@@ -387,7 +387,7 @@
       {
        "src": "pickswise",
        "pick": "Trail Blazers -6.5",
-       "odds": 1.87,
+       "odds": 1.95,
        "stars": 3,
        "reason": "Brooklyn al secondo match in due sere, Portland riposata e reduce da due vittorie esterne di fila.",
        "url": "https://www.pickswise.com/nba/games/brooklyn-nets-portland-trail-blazers-nba-2026-12-21-1930/picks/"
@@ -421,7 +421,7 @@
       {
        "src": "pickswise",
        "pick": "Over 221.5",
-       "odds": 1.91,
+       "odds": 1.93,
        "stars": 3,
        "reason": "Entrambi gli attacchi in buona forma e tutte e due le squadre hanno superato il totale di recente; difesa dei Suns fragile.",
        "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-phoenix-suns-nba-2026-12-21-2000/picks/"
