@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-21T11:15:49Z",
+ "updatedAt": "2026-12-21T12:14:05Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 6,
-     "note": "6 partite del 21/12; in Kings-Magic e Bulls-Heat la linea del pick differisce dalla tabella quote"
+     "note": "pagina elenco rifiutata da WebFetch in questo giro; mantenuti i 6 pick del 21/12 già raccolti"
     },
     "pickswise": {
      "status": "ok",
-     "count": 3,
-     "note": "3 partite del 21/12 pubblicate finora (le altre non ancora presenti)"
+     "count": 5,
+     "note": "5 partite del 21/12 (aggiunte Blazers-Nets e Suns-Timberwolves)"
     },
     "cbs": {
      "status": "locked",
@@ -20,31 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-20T00:00:00Z",
-     "comp": "NBA",
-     "home": "Atlanta Hawks",
-     "away": "Orlando Magic",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Hawks -4.5",
-       "odds": 1.93,
-       "stars": null,
-       "reason": "Orlando senza Banchero, Wagner, Isaac e Penda e senza riposo; Atlanta ha vinto 7 degli ultimi 10 confronti.",
-       "url": "https://pickdawgz.com/nba-picks/magic-vs-hawks-prediction-12-19-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Hawks -4.5",
-       "odds": 1.98,
-       "stars": 4,
-       "reason": "Atlanta guida la lega nelle palle rubate e può mettere sotto pressione il reparto guardie di Orlando, privo di titolari.",
-       "url": "https://www.pickswise.com/nba/games/atlanta-hawks-orlando-magic-nba-2026-12-19-1900/"
-      }
-     ],
-     "consensus": "Accordo pieno: PickDawgz e Pickswise scelgono entrambi Hawks -4.5."
-    },
     {
      "start": "2026-12-20T01:00:00Z",
      "comp": "NBA",
@@ -389,7 +364,7 @@
        "odds": 1.95,
        "stars": 2,
        "reason": "Orlando senza Franz Wagner e con 2 ko nelle ultime 3; gara a basso punteggio, Kings coperti in 5 delle ultime 6.",
-       "url": "https://www.pickswise.com/nba/games/orlando-magic-sacramento-kings-nba-2026-12-21-1900/"
+       "url": "https://www.pickswise.com/nba/games/orlando-magic-sacramento-kings-nba-2026-12-21-1900/picks/"
       }
      ],
      "consensus": "Disaccordo netto: PickDawgz su Magic -10.5, Pickswise (2 stelle) su Kings +10.5. Nella tabella PickDawgz la linea è -11.5 (-103), diversa da quella del pick."
@@ -411,13 +386,13 @@
       {
        "src": "pickswise",
        "pick": "Cavaliers -2.5",
-       "odds": 1.95,
+       "odds": 1.94,
        "stars": 4,
        "reason": "New York ha vinto 8 degli ultimi 10 confronti, ma con questa linea Cleveland resta il lato migliore.",
-       "url": "https://www.pickswise.com/nba/games/cleveland-cavaliers-new-york-knicks-nba-2026-12-21-1900/"
+       "url": "https://www.pickswise.com/nba/games/cleveland-cavaliers-new-york-knicks-nba-2026-12-21-1900/picks/"
       }
      ],
-     "consensus": "Pieno accordo: entrambe le fonti su Cavaliers -2.5 (Pickswise 4 stelle)."
+     "consensus": "Pieno accordo: entrambe le fonti su Cavaliers -2.5 (Pickswise 4 stelle). Nella tabella risultati di Pickswise la stessa scelta compare come -1.5: linea incoerente sulla pagina."
     },
     {
      "start": "2026-12-22T00:00:00Z",
@@ -453,13 +428,30 @@
       {
        "src": "pickswise",
        "pick": "Bulls +7.5",
-       "odds": 1.95,
+       "odds": 1.96,
        "stars": 4,
        "reason": "Miami ha il secondo roster più anziano della lega; Chicago è giovane e in crescita.",
-       "url": "https://www.pickswise.com/nba/games/miami-heat-chicago-bulls-nba-2026-12-21-1930/"
+       "url": "https://www.pickswise.com/nba/games/miami-heat-chicago-bulls-nba-2026-12-21-1930/picks/"
       }
      ],
      "consensus": "Disaccordo: PickDawgz su Heat -8.5, Pickswise (4 stelle) su Bulls +7.5. Nella tabella PickDawgz la linea è -7.5 (-115), diversa da quella del pick."
+    },
+    {
+     "start": "2026-12-22T00:30:00Z",
+     "comp": "NBA",
+     "home": "Brooklyn Nets",
+     "away": "Portland Trail Blazers",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Trail Blazers -6.5",
+       "odds": 1.91,
+       "stars": 3,
+       "reason": "Brooklyn al secondo match in due sere, Portland riposata e reduce da due vittorie esterne di fila.",
+       "url": "https://www.pickswise.com/nba/games/brooklyn-nets-portland-trail-blazers-nba-2026-12-21-1930/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise (Trail Blazers -6.5, 3 stelle); PickDawgz non letto in questo giro."
     },
     {
      "start": "2026-12-22T01:00:00Z",
@@ -477,6 +469,23 @@
       }
      ],
      "consensus": "Solo PickDawgz (Spurs -15.5); Pickswise non ha ancora pubblicato questa partita."
+    },
+    {
+     "start": "2026-12-22T01:00:00Z",
+     "comp": "NBA",
+     "home": "Minnesota Timberwolves",
+     "away": "Phoenix Suns",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Over 221.5",
+       "odds": 1.93,
+       "stars": 3,
+       "reason": "Entrambi gli attacchi sono in buona forma e tutte e due le squadre hanno superato il totale di recente.",
+       "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-phoenix-suns-nba-2026-12-21-2000/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise (Over 221.5, 3 stelle); PickDawgz non letto in questo giro."
     },
     {
      "start": "2026-12-22T03:00:00Z",
@@ -500,14 +509,14 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 1,
-     "note": "1 partita del 21/12 (Blues-Panthers); pagina elenco letta solo da copia in cache"
+     "note": "pagina elenco rifiutata da WebFetch in questo giro; mantenuto il pick Blues-Panthers già raccolto"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 1,
-     "note": "1 partita del 21/12 (Capitals-Maple Leafs)"
+     "note": "pagina pick servita solo da una copia vecchia (ottobre); mantenuto il pick Capitals-Maple Leafs già raccolto"
     },
     "cbs": {
      "status": "locked",
@@ -516,131 +525,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-20T00:00:00Z",
-     "comp": "NHL",
-     "home": "Columbus Blue Jackets",
-     "away": "Los Angeles Kings",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Kings vincente",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Columbus debole in entrambe le fasi; i Kings hanno vinto 7 degli ultimi 10 confronti.",
-       "url": "https://pickdawgz.com/nhl-picks/kings-vs-blue-jackets-prediction-12-19-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Blue Jackets vincente",
-       "odds": 1.83,
-       "stars": 2,
-       "reason": "L'attacco dei Kings è sceso a circa 1.8 gol a partita; Columbus più costante, scelta valida se la linea resta vicina alla parità.",
-       "url": "https://www.pickswise.com/nhl/games/columbus-blue-jackets-los-angeles-kings-nhl-2026-12-19-1900/"
-      }
-     ],
-     "consensus": "Disaccordo: PickDawgz sceglie i Kings vincenti, Pickswise (solo 2 stelle) i Blue Jackets; partita considerata quasi alla pari da entrambi."
-    },
-    {
-     "start": "2026-12-20T00:00:00Z",
-     "comp": "NHL",
-     "home": "Minnesota Wild",
-     "away": "Montreal Canadiens",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Wild vincente",
-       "odds": 1.69,
-       "stars": null,
-       "reason": "Atteso in porta il titolare Wallstedt al posto del secondo portiere nella seconda gara in due sere per Minnesota.",
-       "url": "https://pickdawgz.com/nhl-picks/canadiens-vs-wild-prediction-12-19-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 5.5",
-       "odds": null,
-       "stars": 3,
-       "reason": "Pick sul totale basso pubblicato nella pagina dei pronostici NHL di Pickswise; quota mostrata senza segno, quindi non riportata.",
-       "url": "https://www.pickswise.com/nhl/picks/"
-      }
-     ],
-     "consensus": "Compatibili: PickDawgz sui Wild vincenti (quota incoerente nell'articolo, -145 contro -155), Pickswise (3 stelle) sull'Under 5.5; una vittoria di misura dei Wild soddisferebbe entrambi."
-    },
-    {
-     "start": "2026-12-20T00:00:00Z",
-     "comp": "NHL",
-     "home": "Toronto Maple Leafs",
-     "away": "Tampa Bay Lightning",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Lightning vincente",
-       "odds": 1.74,
-       "stars": null,
-       "reason": "Toronto deludente con 12 sconfitte in casa; Tampa Bay considerata più affidabile.",
-       "url": "https://pickdawgz.com/nhl-picks/lightning-vs-maple-leafs-prediction-12-19-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 6",
-       "odds": 1.99,
-       "stars": 3,
-       "reason": "Vasilevskiy infortunato: il confronto tra portieri promette molti gol.",
-       "url": "https://www.pickswise.com/nhl/games/toronto-maple-leafs-tampa-bay-lightning-nhl-2026-12-19-1900/"
-      }
-     ],
-     "consensus": "Mercati diversi ma compatibili: PickDawgz sceglie Lightning vincente, Pickswise l'Over 6 per l'assenza di Vasilevskiy."
-    },
-    {
-     "start": "2026-12-20T00:00:00Z",
-     "comp": "NHL",
-     "home": "Washington Capitals",
-     "away": "St. Louis Blues",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Capitals -1.5 (puck line)",
-       "odds": 2.5,
-       "stars": null,
-       "reason": "Washington 5 vittorie nelle ultime 6 e già vincente 4-1 sui Blues in stagione.",
-       "url": "https://pickdawgz.com/nhl-picks/blues-vs-capitals-prediction-12-19-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Capitals vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 1.95,
-       "stars": 2,
-       "reason": "Attacco e power play di Washington forti; St. Louis 6-8-2 in trasferta e già battuta 4-1.",
-       "url": "https://www.pickswise.com/nhl/games/washington-capitals-st-louis-blues-nhl-2026-12-19-1900/"
-      }
-     ],
-     "consensus": "Accordo sui Capitals: PickDawgz con la puck line -1.5, Pickswise con il 3-Way Moneyline (vale solo nei tempi regolamentari)."
-    },
-    {
-     "start": "2026-12-20T00:00:00Z",
-     "comp": "NHL",
-     "home": "Winnipeg Jets",
-     "away": "Dallas Stars",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Stars vincente",
-       "odds": 1.7,
-       "stars": null,
-       "reason": "Dallas favorita dopo due sconfitte di fila: profilo che rientra nel sistema dell'autore.",
-       "url": "https://pickdawgz.com/nhl-picks/stars-vs-jets-prediction-12-19-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Stars vincente",
-       "odds": 1.69,
-       "stars": 3,
-       "reason": "Dallas favorita, ma Winnipeg ha vinto 8-3 l'ultimo confronto: pick con cautela.",
-       "url": "https://www.pickswise.com/nhl/games/winnipeg-jets-dallas-stars-nhl-2026-12-19-1900/"
-      }
-     ],
-     "consensus": "Accordo pieno sugli Stars vincenti (PickDawgz e Pickswise 3 stelle, quota ~-145); il record 63-34 del \"sistema\" PickDawgz non è verificabile e l'articolo cita per errore una gara di domenica."
-    },
     {
      "start": "2026-12-20T03:00:00Z",
      "comp": "NHL",
