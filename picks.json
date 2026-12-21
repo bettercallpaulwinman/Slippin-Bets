@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-21T16:14:16Z",
+ "updatedAt": "2026-12-21T17:10:34Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 6,
-     "note": "indice NBA disponibile solo in copia del 20/12; articoli Blazers-Nets e Suns-Wolves non trovati; mantenuti i 6 pick già raccolti"
+     "status": "ok",
+     "count": 10,
+     "note": "indice NBA e articoli del 21/12"
     },
     "pickswise": {
      "status": "ok",
-     "count": 5,
+     "count": 9,
      "note": "pagina NBA picks del 21/12"
     },
     "cbs": {
@@ -106,31 +106,6 @@
     {
      "start": "2026-12-20T23:00:00Z",
      "comp": "NBA",
-     "home": "Miami Heat",
-     "away": "Sacramento Kings",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Kings +13.5",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Spread molto ampio: si punta su una copertura nel finale dei Kings, reduci da una vittoria.",
-       "url": "https://pickdawgz.com/nba-picks/kings-vs-heat-prediction-12-20-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 232.5",
-       "odds": 1.95,
-       "stars": 3,
-       "reason": "Ritmo alto e difese deboli da entrambe le parti",
-       "url": "https://www.pickswise.com/nba/games/miami-heat-sacramento-kings-nba-2026-12-20-1800/"
-      }
-     ],
-     "consensus": "Mercati diversi, non in conflitto: PickDawgz Kings +13.5, Pickswise Over 232.5 (la scheda Pickswise indica 233.5, la tabella 232.5)."
-    },
-    {
-     "start": "2026-12-20T23:00:00Z",
-     "comp": "NBA",
      "home": "Cleveland Cavaliers",
      "away": "Utah Jazz",
      "picks": [
@@ -152,6 +127,31 @@
       }
      ],
      "consensus": "Pieno accordo: Jazz +7.5 per PickDawgz e Pickswise."
+    },
+    {
+     "start": "2026-12-20T23:00:00Z",
+     "comp": "NBA",
+     "home": "Miami Heat",
+     "away": "Sacramento Kings",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Kings +13.5",
+       "odds": 1.95,
+       "stars": null,
+       "reason": "Spread molto ampio: si punta su una copertura nel finale dei Kings, reduci da una vittoria.",
+       "url": "https://pickdawgz.com/nba-picks/kings-vs-heat-prediction-12-20-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 232.5",
+       "odds": 1.95,
+       "stars": 3,
+       "reason": "Ritmo alto e difese deboli da entrambe le parti",
+       "url": "https://www.pickswise.com/nba/games/miami-heat-sacramento-kings-nba-2026-12-20-1800/"
+      }
+     ],
+     "consensus": "Mercati diversi, non in conflitto: PickDawgz Kings +13.5, Pickswise Over 232.5 (la scheda Pickswise indica 233.5, la tabella 232.5)."
     },
     {
      "start": "2026-12-21T00:00:00Z",
@@ -289,6 +289,23 @@
     {
      "start": "2026-12-22T00:00:00Z",
      "comp": "NBA",
+     "home": "Charlotte Hornets",
+     "away": "Philadelphia 76ers",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "76ers -1.5",
+       "odds": 1.87,
+       "stars": null,
+       "reason": "Philadelphia ha vinto 9 degli ultimi 10 confronti; senza Embiid, ma poco valore sul prezzo corto degli Hornets.",
+       "url": "https://pickdawgz.com/nba-picks/76ers-vs-hornets-prediction-12-21-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (76ers -1.5); la partita non compare nella pagina pick di Pickswise."
+    },
+    {
+     "start": "2026-12-22T00:00:00Z",
+     "comp": "NBA",
      "home": "Cleveland Cavaliers",
      "away": "New York Knicks",
      "picks": [
@@ -310,23 +327,6 @@
       }
      ],
      "consensus": "Entrambe le fonti scelgono i Cavaliers contro lo spread (PickDawgz -2.5, Pickswise ora -1.5: la linea di Pickswise è scesa di un punto)."
-    },
-    {
-     "start": "2026-12-22T00:00:00Z",
-     "comp": "NBA",
-     "home": "Charlotte Hornets",
-     "away": "Philadelphia 76ers",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "76ers -1.5",
-       "odds": 1.87,
-       "stars": null,
-       "reason": "Philadelphia ha vinto 9 degli ultimi 10 confronti; senza Embiid, ma poco valore sul prezzo corto degli Hornets.",
-       "url": "https://pickdawgz.com/nba-picks/76ers-vs-hornets-prediction-12-21-2026-nba-picks-today/"
-      }
-     ],
-     "consensus": "Solo PickDawgz (76ers -1.5); Pickswise non ha pubblicato un pick per questa partita."
     },
     {
      "start": "2026-12-22T00:00:00Z",
@@ -356,6 +356,31 @@
     {
      "start": "2026-12-22T00:30:00Z",
      "comp": "NBA",
+     "home": "Brooklyn Nets",
+     "away": "Portland Trail Blazers",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Trail Blazers -6.5",
+       "odds": 1.95,
+       "stars": 3,
+       "reason": "Brooklyn al secondo match in due sere, Portland riposata e reduce da due vittorie esterne di fila.",
+       "url": "https://www.pickswise.com/nba/games/brooklyn-nets-portland-trail-blazers-nba-2026-12-21-1930/picks/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Trail Blazers -6.5",
+       "odds": 1.88,
+       "stars": null,
+       "reason": "Portland viene da una vittoria all'overtime e ha vinto 6 degli ultimi 10 confronti con Brooklyn, pur senza Lillard e Sharpe.",
+       "url": "https://pickdawgz.com/nba-picks/trailblazers-vs-nets-prediction-12-21-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Accordo pieno: entrambe le fonti su Trail Blazers -6.5 (Pickswise 3 stelle); nella tabella Pickswise la linea compare anche a -7.5."
+    },
+    {
+     "start": "2026-12-22T00:30:00Z",
+     "comp": "NBA",
      "home": "Miami Heat",
      "away": "Chicago Bulls",
      "picks": [
@@ -370,47 +395,13 @@
       {
        "src": "pickswise",
        "pick": "Bulls +7.5",
-       "odds": 1.88,
+       "odds": 1.89,
        "stars": 4,
        "reason": "Miami ha il secondo roster più anziano della lega; Chicago è giovane, in crescita e può restare in partita.",
        "url": "https://www.pickswise.com/nba/games/miami-heat-chicago-bulls-nba-2026-12-21-1930/picks/"
       }
      ],
      "consensus": "Disaccordo: PickDawgz su Heat -8.5, Pickswise (4 stelle) su Bulls +7.5. Nella tabella PickDawgz la linea è -7.5 (-115), diversa da quella del pick."
-    },
-    {
-     "start": "2026-12-22T00:30:00Z",
-     "comp": "NBA",
-     "home": "Brooklyn Nets",
-     "away": "Portland Trail Blazers",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Trail Blazers -6.5",
-       "odds": 1.95,
-       "stars": 3,
-       "reason": "Brooklyn al secondo match in due sere, Portland riposata e reduce da due vittorie esterne di fila.",
-       "url": "https://www.pickswise.com/nba/games/brooklyn-nets-portland-trail-blazers-nba-2026-12-21-1930/picks/"
-      }
-     ],
-     "consensus": "Solo Pickswise (Trail Blazers -6.5, 3 stelle); articolo PickDawgz non trovato."
-    },
-    {
-     "start": "2026-12-22T01:00:00Z",
-     "comp": "NBA",
-     "home": "San Antonio Spurs",
-     "away": "Milwaukee Bucks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Spurs -15.5",
-       "odds": 1.93,
-       "stars": null,
-       "reason": "Soprattutto un fade dei Bucks, 7 sconfitte di fila e deboli in attacco e difesa; Spurs con voglia di rivincita.",
-       "url": "https://pickdawgz.com/nba-picks/bucks-vs-spurs-prediction-12-21-2026-nba-picks-today/"
-      }
-     ],
-     "consensus": "Solo PickDawgz (Spurs -15.5); Pickswise non ha pubblicato un pick per questa partita."
     },
     {
      "start": "2026-12-22T01:00:00Z",
@@ -425,9 +416,67 @@
        "stars": 3,
        "reason": "Entrambi gli attacchi in buona forma e tutte e due le squadre hanno superato il totale di recente; difesa dei Suns fragile.",
        "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-phoenix-suns-nba-2026-12-21-2000/picks/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Suns +9.5",
+       "odds": 1.85,
+       "stars": null,
+       "reason": "Phoenix arriva da 4 vittorie di fila e cerca la rivincita; Minnesota 3-7 contro lo spread nelle ultime 10.",
+       "url": "https://pickdawgz.com/nba-picks/suns-vs-timberwolves-prediction-12-21-2026-nba-picks-today/"
       }
      ],
-     "consensus": "Solo Pickswise (Over 221.5, 3 stelle); articolo PickDawgz non trovato."
+     "consensus": "Mercati diversi: PickDawgz su Suns +9.5, Pickswise (3 stelle) su Over 221.5 (il riquadro Pickswise mostra anche 222.5); compatibili con una partita ad alto punteggio."
+    },
+    {
+     "start": "2026-12-22T01:00:00Z",
+     "comp": "NBA",
+     "home": "New Orleans Pelicans",
+     "away": "Memphis Grizzlies",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Pelicans +3.5",
+       "odds": 1.94,
+       "stars": null,
+       "reason": "Entrambe al secondo match in due sere, ma New Orleans gioca in casa e Memphis ha diversi titolari acciaccati.",
+       "url": "https://pickdawgz.com/nba-picks/grizzlies-vs-pelicans-prediction-12-21-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 226.5",
+       "odds": 1.94,
+       "stars": 4,
+       "reason": "Calendario sfavorevole per entrambe, approccio difensivo atteso e trend favorevoli all'under.",
+       "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-memphis-grizzlies-nba-2026-12-21-2000/"
+      }
+     ],
+     "consensus": "Mercati diversi e compatibili: PickDawgz su Pelicans +3.5, Pickswise (4 stelle) su Under 226.5; una gara a basso punteggio favorisce la sfavorita."
+    },
+    {
+     "start": "2026-12-22T01:00:00Z",
+     "comp": "NBA",
+     "home": "San Antonio Spurs",
+     "away": "Milwaukee Bucks",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Spurs -15.5",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Soprattutto un fade dei Bucks, 7 sconfitte di fila e deboli in attacco e difesa; Spurs con voglia di rivincita.",
+       "url": "https://pickdawgz.com/nba-picks/bucks-vs-spurs-prediction-12-21-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 223.5",
+       "odds": 1.91,
+       "stars": 2,
+       "reason": "Bucks con pochi marcatori sani e al secondo match in due sere; Spurs senza due giocatori chiave.",
+       "url": "https://www.pickswise.com/nba/games/san-antonio-spurs-milwaukee-bucks-nba-2026-12-21-2000/"
+      }
+     ],
+     "consensus": "Mercati diversi e non in conflitto: PickDawgz su Spurs -15.5, Pickswise (2 stelle) su Under 223.5."
     },
     {
      "start": "2026-12-22T03:00:00Z",
@@ -442,9 +491,42 @@
        "stars": null,
        "reason": "Pacers senza Haliburton e con 8 sconfitte in trasferta; Lakers la squadra più redditizia contro lo spread.",
        "url": "https://pickdawgz.com/nba-picks/pacers-vs-lakers-prediction-12-21-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Pacers +9.5",
+       "odds": 1.95,
+       "stars": 2,
+       "reason": "Esperienza e attacco equilibrato dei Pacers dovrebbero tenere la partita vicina.",
+       "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-indiana-pacers-nba-2026-12-21-2200/"
       }
      ],
-     "consensus": "Solo PickDawgz (Lakers -10.5); Pickswise non ha pubblicato un pick per questa partita."
+     "consensus": "Disaccordo: PickDawgz su Lakers -10.5, Pickswise (2 stelle) su Pacers +9.5."
+    },
+    {
+     "start": "2026-12-22T03:30:00Z",
+     "comp": "NBA",
+     "home": "Los Angeles Clippers",
+     "away": "Denver Nuggets",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Clippers +8.5",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Denver non ha coperto lo spread in 7 delle ultime 10: troppi punti da concedere, Clippers solo come scelta sui punti.",
+       "url": "https://pickdawgz.com/nba-picks/nuggets-vs-clippers-prediction-12-21-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 230.5",
+       "odds": 1.91,
+       "stars": 3,
+       "reason": "I Clippers vengono da una gara ad alto punteggio; l'analista ammette però che può essere una sfida difensiva.",
+       "url": "https://www.pickswise.com/nba/games/los-angeles-clippers-denver-nuggets-nba-2026-12-21-2230/"
+      }
+     ],
+     "consensus": "Mercati diversi: PickDawgz su Clippers +8.5, Pickswise (3 stelle) su Over 230.5; nessun conflitto diretto."
     }
    ]
   },
@@ -453,12 +535,12 @@
     "pickdawgz": {
      "status": "ok",
      "count": 4,
-     "note": "articoli singoli del 21/12 (indice ancora fermo al 20/12)"
+     "note": "articoli singoli del 21/12 (indice ancora fermo al 20/12; nessun articolo Capitals-Maple Leafs)"
     },
     "pickswise": {
      "status": "ok",
      "count": 4,
-     "note": "pagina NHL picks del 21/12"
+     "note": "pagina NHL picks del 21/12 (Blues-Panthers non coperta)"
     },
     "cbs": {
      "status": "locked",
