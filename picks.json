@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-22T18:14:13Z",
+ "updatedAt": "2026-12-22T19:14:47Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "error",
      "count": 4,
-     "note": "pagina elenco rifiutata da WebFetch in questo giro; mantenuti i 4 pick del giro precedente"
+     "note": "pagine elenco rifiutate da WebFetch anche in questo giro; mantenuti i 4 pick dei giri precedenti"
     },
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "pagina /nba/picks (3 partite con stelle) + articolo best bets del 22/12"
+     "note": "pagina /nba/picks riletta alle 20:15 (3 partite con stelle) + articolo best bets del 22/12"
     },
     "cbs": {
      "status": "ok",
@@ -391,8 +391,8 @@
       },
       {
        "src": "pickswise",
-       "pick": "Over 219.5",
-       "odds": 1.93,
+       "pick": "Over 218.5",
+       "odds": 1.91,
        "stars": 3,
        "reason": "OKC ha visto l'Over in 14 delle ultime 17 gare e concede molte triple; le ultime 5 di Detroit sono tutte finite sopra.",
        "url": "https://www.pickswise.com/nba/games/oklahoma-city-thunder-detroit-pistons-nba-2026-12-22-2000/picks/"
@@ -406,7 +406,7 @@
        "url": "https://www.cbssports.com/nba/picks/"
       }
      ],
-     "consensus": "Accordo sullo spread: PickDawgz e Pickswise (articolo best bets) su Thunder -2.5; la pagina partita Pickswise aggiunge Over 219.5 (nel box anche 218.5: linea incoerente). CBS solo prop."
+     "consensus": "Accordo sullo spread: PickDawgz e Pickswise (articolo best bets) su Thunder -2.5; la pagina Pickswise aggiunge Over 218.5 (linea scesa da 219.5). CBS solo prop."
     },
     {
      "start": "2026-12-23T03:30:00Z",
@@ -456,12 +456,12 @@
     "pickdawgz": {
      "status": "error",
      "count": 9,
-     "note": "pagina elenco rifiutata da WebFetch in questo giro; mantenuti i 9 pick del giro precedente"
+     "note": "pagine elenco rifiutate da WebFetch anche in questo giro; mantenuti i 9 pick dei giri precedenti"
     },
     "pickswise": {
      "status": "ok",
      "count": 13,
-     "note": "pagina /nhl/picks riletta alle 19:15 (quote aggiornate, 11 partite con stelle) + articolo best bets del 22/12"
+     "note": "pagina /nhl/picks riletta alle 20:15 (11 partite con stelle) + articolo best bets del 22/12"
     },
     "cbs": {
      "status": "ok",
@@ -636,7 +636,7 @@
       {
        "src": "pickswise",
        "pick": "Canadiens vincente (moneyline)",
-       "odds": 1.61,
+       "odds": 1.59,
        "stars": 4,
        "reason": "Montreal in buona forma, Columbus stanca alla seconda gara in due sere.",
        "url": "https://www.pickswise.com/nhl/games/columbus-blue-jackets-montr-al-canadiens-nhl-2026-12-22-1900/picks/"
@@ -760,7 +760,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6.5",
-       "odds": 2.04,
+       "odds": 2.05,
        "stars": 4,
        "reason": "Entrambe le difese hanno problemi e i due attacchi hanno talento e bisogno di vincere.",
        "url": "https://www.pickswise.com/nhl/games/pittsburgh-penguins-buffalo-sabres-nhl-2026-12-22-1900/picks/"
@@ -893,7 +893,7 @@
       {
        "src": "pickswise",
        "pick": "Ducks vincente (moneyline)",
-       "odds": 1.95,
+       "odds": 2.0,
        "stars": 3,
        "reason": "Anaheim viene da due ko, ma Vegas gioca in back-to-back meno di 24 ore dopo la vittoria sui Hurricanes e può calare.",
        "url": "https://www.pickswise.com/nhl/games/anaheim-ducks-vegas-golden-knights-nhl-2026-12-22-2130/picks/"
@@ -926,7 +926,7 @@
       {
        "src": "pickswise",
        "pick": "Sharks vincente (moneyline)",
-       "odds": 1.77,
+       "odds": 1.8,
        "stars": 5,
        "reason": "San Jose è 6-1-1 nelle ultime, Seattle ha perso tre di fila concedendo molti gol.",
        "url": "https://www.pickswise.com/nhl/games/seattle-kraken-san-jose-sharks-nhl-2026-12-22-2140/picks/"
