@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-22T12:14:32Z",
+ "updatedAt": "2026-12-22T13:10:14Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "error",
      "count": 0,
-     "note": "indice NBA rifiutato da WebFetch (permesso non concesso); nessun articolo del 22/12 trovato via ricerca; pick precedenti mantenuti"
+     "note": "indice NBA leggibile solo come copia in cache del 21/12; nessun articolo del 22/12 trovato via ricerca; pick precedenti mantenuti"
     },
     "pickswise": {
      "status": "ok",
      "count": 4,
-     "note": "pagina NBA picks (Raptors-Wizards, 3 stelle) e articolo Best Bets del 22/12 (2 prop + 1 spread, senza stelle)"
+     "note": "pagina NBA picks: Raptors-Wizards (Wizards ML -108, 3 stelle); altri pick del 22/12 mantenuti dal giro precedente"
     },
     "cbs": {
      "status": "ok",
@@ -20,56 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-21T01:00:00Z",
-     "comp": "NBA",
-     "home": "Boston Celtics",
-     "away": "Detroit Pistons",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Celtics -6.5",
-       "odds": 1.86,
-       "stars": null,
-       "reason": "Pistons penalizzati dagli infortuni; Boston ha vinto 9 delle ultime 10 ed è 6-1 ATS nelle ultime 7.",
-       "url": "https://pickdawgz.com/nba-picks/pistons-vs-celtics-prediction-12-20-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 214.5",
-       "odds": 1.94,
-       "stars": 2,
-       "reason": "Tatum in grande forma realizzativa; scontri recenti sopra 220 punti",
-       "url": "https://www.pickswise.com/nba/games/boston-celtics-detroit-pistons-nba-2026-12-20-2000/"
-      }
-     ],
-     "consensus": "Mercati diversi: PickDawgz Celtics -6.5, Pickswise Over 214.5 (2 stelle); compatibili."
-    },
-    {
-     "start": "2026-12-21T01:00:00Z",
-     "comp": "NBA",
-     "home": "Milwaukee Bucks",
-     "away": "Golden State Warriors",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Warriors -5.5",
-       "odds": 1.9,
-       "stars": null,
-       "reason": "Bucks tra i peggiori della lega con 6 sconfitte di fila; Golden State ha bisogno della vittoria.",
-       "url": "https://pickdawgz.com/nba-picks/warriors-vs-bucks-prediction-12-20-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 232.5",
-       "odds": 1.93,
-       "stars": 3,
-       "reason": "Milwaukee concede più punti di tutti; Golden State troverà tiri aperti",
-       "url": "https://www.pickswise.com/nba/games/milwaukee-bucks-golden-state-warriors-nba-2026-12-20-2000/"
-      }
-     ],
-     "consensus": "Mercati diversi: PickDawgz Warriors -5.5, Pickswise Over 232.5; compatibili."
-    },
     {
      "start": "2026-12-21T03:00:00Z",
      "comp": "NBA",
@@ -370,7 +320,7 @@
       {
        "src": "pickswise",
        "pick": "Wizards vincente",
-       "odds": 1.87,
+       "odds": 1.93,
        "stars": 3,
        "reason": "Toronto è appena favorita dopo una vittoria emotiva: per Pickswise è il momento di andare contro i Raptors in trasferta a Washington.",
        "url": "https://www.pickswise.com/nba/games/washington-wizards-toronto-raptors-nba-2026-12-22-1900/picks/"
@@ -449,14 +399,14 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
+     "status": "ok",
      "count": 1,
-     "note": "indice NHL rifiutato da WebFetch (permesso non concesso); mantenuto l'unico articolo del 22/12 già letto (Maple Leafs-Red Wings)"
+     "note": "indice NHL (cache delle 04:45 UTC) con un solo articolo del 22/12: Maple Leafs-Red Wings"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "pagina NHL picks: pick pubblicati per Jets-Predators e Golden Knights-Ducks"
+     "note": "pagina NHL picks restituita solo come vecchia copia in cache (ottobre); mantenuti i pick precedenti (Jets-Predators, Golden Knights-Ducks)"
     },
     "cbs": {
      "status": "ok",
@@ -465,31 +415,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-21T01:00:00Z",
-     "comp": "NHL",
-     "home": "Colorado Avalanche",
-     "away": "Seattle Kraken",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Avalanche -1.5 (puck line)",
-       "odds": 1.77,
-       "stars": null,
-       "reason": "Colorado forte in casa e difesa dei Kraken che concede molto: atteso un successo netto degli Avalanche.",
-       "url": "https://pickdawgz.com/nhl-picks/kraken-vs-avalanche-prediction-12-20-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Avalanche -1.5 (puck line)",
-       "odds": 1.77,
-       "stars": 3,
-       "reason": "Colorado forte in casa nonostante gli infortuni; può sfruttare il portiere sotto la media di Seattle.",
-       "url": "https://www.pickswise.com/nhl/games/colorado-avalanche-seattle-kraken-nhl-2026-12-20-2000/"
-      }
-     ],
-     "consensus": "Accordo pieno: PickDawgz e Pickswise scelgono entrambi Avalanche -1.5 (puck line)."
-    },
     {
      "start": "2026-12-21T19:00:00Z",
      "comp": "NHL",
