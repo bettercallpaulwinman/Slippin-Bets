@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-22T19:14:47Z",
+ "updatedAt": "2026-12-22T20:09:52Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
+     "status": "ok",
      "count": 4,
-     "note": "pagine elenco rifiutate da WebFetch anche in questo giro; mantenuti i 4 pick dei giri precedenti"
+     "note": "articoli del 22/12 letti (Raptors-Wizards, Pistons-Thunder, Mavericks-Warriors); hub elenco letto da copia salvata"
     },
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "pagina /nba/picks riletta alle 20:15 (3 partite con stelle) + articolo best bets del 22/12"
+     "note": "pagina /nba/picks riletta alle 21:10: 3 partite, tutte 3 stelle, pick invariati"
     },
     "cbs": {
      "status": "ok",
@@ -454,14 +454,14 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
+     "status": "ok",
      "count": 9,
-     "note": "pagine elenco rifiutate da WebFetch anche in questo giro; mantenuti i 9 pick dei giri precedenti"
+     "note": "hub NHL letto (copia salvata); nessun articolo per Devils-Rangers e Golden Knights-Ducks"
     },
     "pickswise": {
      "status": "ok",
      "count": 13,
-     "note": "pagina /nhl/picks riletta alle 20:15 (11 partite con stelle) + articolo best bets del 22/12"
+     "note": "pagina /nhl/picks riletta alle 21:10: 11 partite con pick; aggiornate alcune quote"
     },
     "cbs": {
      "status": "ok",
@@ -636,7 +636,7 @@
       {
        "src": "pickswise",
        "pick": "Canadiens vincente (moneyline)",
-       "odds": 1.59,
+       "odds": 1.61,
        "stars": 4,
        "reason": "Montreal in buona forma, Columbus stanca alla seconda gara in due sere.",
        "url": "https://www.pickswise.com/nhl/games/columbus-blue-jackets-montr-al-canadiens-nhl-2026-12-22-1900/picks/"
@@ -683,7 +683,7 @@
        "url": "https://www.pickswise.com/nhl/games/detroit-red-wings-toronto-maple-leafs-nhl-2026-12-22-1900/picks/"
       }
      ],
-     "consensus": "Disaccordo sul vincente: PickDawgz sui Red Wings, Pickswise sui Maple Leafs a +135. L'Under 6 di Fuhrman (CBS) è compatibile con entrambi."
+     "consensus": "Disaccordo sul vincente: PickDawgz sui Red Wings, Pickswise sui Maple Leafs a +150. L'Under 6 di Fuhrman (CBS) è compatibile con entrambi."
     },
     {
      "start": "2026-12-23T00:00:00Z",
@@ -860,7 +860,7 @@
       {
        "src": "pickswise",
        "pick": "Predators vincente (moneyline)",
-       "odds": 1.62,
+       "odds": 1.63,
        "stars": 3,
        "reason": "Nashville è in piena corsa playoff nella Central Division e ha bisogno di vincere in casa.",
        "url": "https://www.pickswise.com/nhl/games/nashville-predators-winnipeg-jets-nhl-2026-12-22-2000/picks/"
@@ -926,13 +926,13 @@
       {
        "src": "pickswise",
        "pick": "Sharks vincente (moneyline)",
-       "odds": 1.8,
+       "odds": 1.77,
        "stars": 5,
        "reason": "San Jose è 6-1-1 nelle ultime, Seattle ha perso tre di fila concedendo molti gol.",
        "url": "https://www.pickswise.com/nhl/games/seattle-kraken-san-jose-sharks-nhl-2026-12-22-2140/picks/"
       }
      ],
-     "consensus": "Accordo sugli Sharks vincenti tra PickDawgz e Pickswise (5 stelle, best bet); Pickswise aggiunge Over 6.5. Quota PickDawgz incoerente (-115 titolo, -122 tabella)."
+     "consensus": "Accordo sugli Sharks vincenti tra PickDawgz e Pickswise (5 stelle, best bet, -130); Pickswise aggiunge Over 6.5. Quota PickDawgz incoerente (-115 titolo, -122 tabella)."
     }
    ]
   },
