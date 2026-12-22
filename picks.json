@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-22T21:09:35Z",
+ "updatedAt": "2026-12-22T22:14:05Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 4,
-     "note": "articoli del 22/12 letti (Raptors-Wizards, Pistons-Thunder, Mavericks-Warriors); hub elenco letto da copia salvata"
+     "note": "pagine rifiutate da WebFetch in questo giro (22:10 UTC); restano i pick del giro precedente"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 6,
-     "note": "pagina /nba/picks riletta alle 22:10: 3 partite, tutte 3 stelle; linea Warriors incoerente sulla scheda"
+     "note": "pagine rifiutate da WebFetch in questo giro (22:10 UTC); restano i pick del giro precedente"
     },
     "cbs": {
      "status": "ok",
@@ -454,14 +454,14 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 9,
-     "note": "hub NHL letto (copia salvata); nessun articolo per Devils-Rangers e Golden Knights-Ducks"
+     "note": "pagine rifiutate da WebFetch in questo giro (22:10 UTC); restano i pick del giro precedente"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 13,
-     "note": "pagina /nhl/picks riletta alle 22:10: 11 partite con pick; aggiornate quote di Maple Leafs, Over Sabres-Penguins, Ducks e Sharks"
+     "note": "pagine rifiutate da WebFetch in questo giro (22:10 UTC); restano i pick del giro precedente"
     },
     "cbs": {
      "status": "ok",
@@ -939,14 +939,14 @@
   "nfl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 0,
-     "note": "nessuna partita NFL fino al 25/12 (Week 17)"
+     "note": "pagine rifiutate da WebFetch in questo giro (22:10 UTC); restano i pick del giro precedente"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 0,
-     "note": "nessuna partita NFL fino al 25/12 (Week 17)"
+     "note": "pagine rifiutate da WebFetch in questo giro (22:10 UTC); restano i pick del giro precedente"
     },
     "cbs": {
      "status": "ok",
