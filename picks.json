@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-22T13:10:14Z",
+ "updatedAt": "2026-12-22T14:15:35Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "error",
      "count": 0,
-     "note": "indice NBA leggibile solo come copia in cache del 21/12; nessun articolo del 22/12 trovato via ricerca; pick precedenti mantenuti"
+     "note": "indice NBA leggibile solo come copia in cache del 21/12; articoli del 22/12 rifiutati da WebFetch o non trovati; pick precedenti mantenuti"
     },
     "pickswise": {
      "status": "ok",
      "count": 4,
-     "note": "pagina NBA picks: Raptors-Wizards (Wizards ML -108, 3 stelle); altri pick del 22/12 mantenuti dal giro precedente"
+     "note": "articolo best bets del 22/12 + pagina Wizards-Raptors; pagina /nba/picks in cache di ottobre"
     },
     "cbs": {
      "status": "ok",
-     "count": 3,
-     "note": "prop gratuite del modello SportsLine su cbssports.com/nba/picks; expert-picks a pagamento"
+     "count": 6,
+     "note": "pick gratuiti di esperti CBS (Prop Bet Guy, Barner) e prop del modello SportsLine su cbssports.com/nba/picks; expert-picks a pagamento"
     }
    },
    "games": [
@@ -338,7 +338,7 @@
        "pick": "Murray-Boyles Over 1.5 stoppate (prop)",
        "odds": 2.52,
        "stars": null,
-       "reason": "Modello SportsLine: proiezione di 1.6 stoppate, appena sopra la linea.",
+       "reason": "Modello SportsLine: proiezione di 1.7 stoppate, appena sopra la linea.",
        "url": "https://www.cbssports.com/nba/picks/prop-bets/"
       },
       {
@@ -348,9 +348,25 @@
        "stars": null,
        "reason": "Modello SportsLine: proiezione di 12.6 punti+rimbalzi, ben sopra la linea.",
        "url": "https://www.cbssports.com/nba/picks/prop-bets/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Murray-Boyles Over 15.5 punti+assist (prop)",
+       "odds": 1.82,
+       "stars": null,
+       "reason": "Esperto CBS (Prop Bet Guy): senza Barnes ha fatto 23 e 26 punti+assist nelle ultime due; Washington concede molto in area.",
+       "url": "https://www.cbssports.com/nba/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "RJ Barrett Over 6.5 rimbalzi (prop)",
+       "odds": 2.02,
+       "stars": null,
+       "reason": "Esperto CBS (Mike Barner): 7+ rimbalzi in 5 delle ultime 6 e Washington concede il 2° maggior numero di rimbalzi.",
+       "url": "https://www.cbssports.com/nba/picks/"
       }
      ],
-     "consensus": "Solo Pickswise si esprime sull'esito (Wizards vincente, 3 stelle, quota scesa a -115); le altre sono prop su giocatori diversi, non in conflitto."
+     "consensus": "Solo Pickswise si esprime sull'esito (Wizards vincente, 3 stelle; la quota +113 dell'articolo è più alta di quelle attuali intorno a -110). Gli altri sono prop su giocatori diversi: due su Murray-Boyles (Over) coerenti tra loro."
     },
     {
      "start": "2026-12-23T01:00:00Z",
@@ -371,11 +387,19 @@
        "pick": "Topic Under 12.5 punti+assist+rimbalzi (prop)",
        "odds": 1.88,
        "stars": null,
-       "reason": "Modello SportsLine: proiezione di 7.4, molto sotto la linea.",
+       "reason": "Modello SportsLine: proiezione di 8.8, molto sotto la linea.",
        "url": "https://www.cbssports.com/nba/picks/prop-bets/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Hartenstein Over 11.5 rimbalzi (prop)",
+       "odds": 1.94,
+       "stars": null,
+       "reason": "Esperto CBS (Mike Barner): ~30 minuti con OKC incompleta, 12+ rimbalzi in 6 delle ultime 8; Detroit senza Duren.",
+       "url": "https://www.cbssports.com/nba/picks/"
       }
      ],
-     "consensus": "Mercati diversi e non in conflitto: Pickswise sui Thunder -2.5, SportsLine su una prop Under di un giocatore OKC."
+     "consensus": "Mercati diversi e coerenti: Pickswise sui Thunder -2.5; CBS su un Over rimbalzi di Hartenstein (OKC) e un Under prop di Topic."
     },
     {
      "start": "2026-12-23T03:30:00Z",
@@ -392,7 +416,7 @@
        "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-22-picks-predictions/"
       }
      ],
-     "consensus": "Una sola fonte (prop Pickswise). Orario da calendario esterno (22:30 ET): l'articolo Pickswise indica le 20:00 ET."
+     "consensus": "Una sola fonte (prop Pickswise su Flagg). Nessun pick sull'esito."
     }
    ]
   },
@@ -401,17 +425,17 @@
     "pickdawgz": {
      "status": "ok",
      "count": 1,
-     "note": "indice NHL (cache delle 04:45 UTC) con un solo articolo del 22/12: Maple Leafs-Red Wings"
+     "note": "indice NHL rifiutato da WebFetch in questo giro; mantenuto l'unico articolo del 22/12 (Maple Leafs-Red Wings)"
     },
     "pickswise": {
      "status": "error",
      "count": 2,
-     "note": "pagina NHL picks restituita solo come vecchia copia in cache (ottobre); mantenuti i pick precedenti (Jets-Predators, Golden Knights-Ducks)"
+     "note": "pagina NHL picks solo in cache di ottobre e pagine partita del 22/12 rifiutate da WebFetch; pick precedenti mantenuti"
     },
     "cbs": {
      "status": "ok",
      "count": 2,
-     "note": "pick gratuiti di esperti CBS (Fuhrman, Severance) su cbssports.com/nhl/picks; prop del modello senza data non riportate; expert-picks a pagamento"
+     "note": "pagina cbssports.com/nhl/picks in cache del 13/12 in questo giro; mantenuti i pick gratuiti di esperti CBS già trovati; expert-picks a pagamento"
     }
    },
    "games": [
@@ -630,61 +654,20 @@
     "pickdawgz": {
      "status": "ok",
      "count": 0,
-     "note": "nessuna partita NFL fino alla Week 17 (25/12); mantenuti i pick della Week 16"
+     "note": "nessuna partita NFL fino al 25/12 (Week 17)"
     },
     "pickswise": {
      "status": "ok",
      "count": 0,
-     "note": "nessuna partita NFL fino alla Week 17 (25/12); mantenuti i pick della Week 16"
+     "note": "nessuna partita NFL fino al 25/12 (Week 17)"
     },
     "cbs": {
      "status": "ok",
      "count": 0,
-     "note": "nessuna partita NFL fino alla Week 17 (25/12); mantenuti i pick della Week 16"
+     "note": "nessuna partita NFL fino al 25/12 (Week 17)"
     }
    },
    "games": [
-    {
-     "start": "2026-12-21T01:20:00Z",
-     "comp": "NFL – Week 15",
-     "home": "Minnesota Vikings",
-     "away": "Detroit Lions",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Vikings -3.5",
-       "odds": null,
-       "stars": null,
-       "reason": "Minnesota 10-3 in casa; Lions con 5 sconfitte nelle ultime 6 trasferte dopo una vittoria.",
-       "url": "https://pickdawgz.com/nfl-picks/lions-vs-vikings-prediction-12-20-2026-todays-nfl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Vikings -3.5",
-       "odds": 2.0,
-       "stars": null,
-       "reason": "Minnesota in casa, con più riposo e la difesa più sana e forte (fiducia: Medium).",
-       "url": "https://www.pickswise.com/nfl/games/minnesota-vikings-detroit-lions-nfl-2026-12-20-2020/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 45.5",
-       "odds": 1.93,
-       "stars": null,
-       "reason": "Best bet \"Max\": secondo l'autore il totale è sottostimato di 4-5 punti.",
-       "url": "https://www.pickswise.com/nfl/games/minnesota-vikings-detroit-lions-nfl-2026-12-20-2020/"
-      },
-      {
-       "src": "cbs",
-       "pick": "4 su 7 esperti: Vikings -4.5",
-       "odds": null,
-       "stars": null,
-       "reason": "maggioranza degli esperti CBS contro lo spread (Week 15)",
-       "url": "https://www.cbssports.com/nfl/picks/experts/against-the-spread/15/"
-      }
-     ],
-     "consensus": "Accordo sui Vikings (PickDawgz, Pickswise, 4/7 CBS); linea variabile tra -3.5 e -4.5 (tabella PickDawgz -4.5). Pickswise aggiunge l'Over 45.5."
-    },
     {
      "start": "2026-12-22T01:15:00Z",
      "comp": "NFL – Week 15",
