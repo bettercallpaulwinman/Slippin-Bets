@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T20:09:52Z",
+ "updatedAt": "2026-12-22T21:09:35Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "pagina /nba/picks riletta alle 21:10: 3 partite, tutte 3 stelle, pick invariati"
+     "note": "pagina /nba/picks riletta alle 22:10: 3 partite, tutte 3 stelle; linea Warriors incoerente sulla scheda"
     },
     "cbs": {
      "status": "ok",
@@ -447,7 +447,7 @@
        "url": "https://www.cbssports.com/nba/picks/"
       }
      ],
-     "consensus": "Disaccordo: PickDawgz su Mavericks +3.5; Pickswise (Warriors -3.5) e l'esperto CBS (Warriors vincente) puntano su Golden State."
+     "consensus": "Disaccordo: PickDawgz su Mavericks +3.5; Pickswise (Warriors -3.5) e l'esperto CBS (Warriors vincente) puntano su Golden State. Attenzione: alle 22:10 la scheda Pickswise mostra una linea incoerente (-3.5 e +2.5 Warriors), possibile movimento di linea."
     }
    ]
   },
@@ -461,7 +461,7 @@
     "pickswise": {
      "status": "ok",
      "count": 13,
-     "note": "pagina /nhl/picks riletta alle 21:10: 11 partite con pick; aggiornate alcune quote"
+     "note": "pagina /nhl/picks riletta alle 22:10: 11 partite con pick; aggiornate quote di Maple Leafs, Over Sabres-Penguins, Ducks e Sharks"
     },
     "cbs": {
      "status": "ok",
@@ -677,7 +677,7 @@
       {
        "src": "pickswise",
        "pick": "Maple Leafs vincente (moneyline)",
-       "odds": 2.5,
+       "odds": 2.4,
        "stars": 3,
        "reason": "Toronto rende meglio in trasferta, mentre Detroit è 30ª in NHL per gol segnati (2.58 a partita).",
        "url": "https://www.pickswise.com/nhl/games/detroit-red-wings-toronto-maple-leafs-nhl-2026-12-22-1900/picks/"
@@ -760,7 +760,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6.5",
-       "odds": 2.05,
+       "odds": 2.04,
        "stars": 4,
        "reason": "Entrambe le difese hanno problemi e i due attacchi hanno talento e bisogno di vincere.",
        "url": "https://www.pickswise.com/nhl/games/pittsburgh-penguins-buffalo-sabres-nhl-2026-12-22-1900/picks/"
@@ -893,7 +893,7 @@
       {
        "src": "pickswise",
        "pick": "Ducks vincente (moneyline)",
-       "odds": 2.0,
+       "odds": 1.95,
        "stars": 3,
        "reason": "Anaheim viene da due ko, ma Vegas gioca in back-to-back meno di 24 ore dopo la vittoria sui Hurricanes e può calare.",
        "url": "https://www.pickswise.com/nhl/games/anaheim-ducks-vegas-golden-knights-nhl-2026-12-22-2130/picks/"
@@ -926,7 +926,7 @@
       {
        "src": "pickswise",
        "pick": "Sharks vincente (moneyline)",
-       "odds": 1.77,
+       "odds": 1.8,
        "stars": 5,
        "reason": "San Jose è 6-1-1 nelle ultime, Seattle ha perso tre di fila concedendo molti gol.",
        "url": "https://www.pickswise.com/nhl/games/seattle-kraken-san-jose-sharks-nhl-2026-12-22-2140/picks/"
