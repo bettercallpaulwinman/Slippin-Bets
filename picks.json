@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-23T15:14:32Z",
+ "updatedAt": "2026-12-23T16:14:42Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "error",
      "count": 10,
-     "note": "elenco NBA non aperto in questo giro (richiesta rifiutata da WebFetch); mantenuti i 10 pick del 23/12 già presenti, nessun articolo per Lakers-Nuggets e Kings-Mavericks trovato via ricerca"
+     "note": "pagina elenco NBA rifiutata da WebFetch in questo giro; mantenuti i pick del 23/12 già presenti, nessun articolo per Lakers-Nuggets, Kings-Mavericks, Hawks-Pistons, Nets-Spurs, 76ers-Rockets trovato via ricerca"
     },
     "pickswise": {
      "status": "ok",
-     "count": 10,
-     "note": "10 partite del 23/12 (nuove: Nuggets-Lakers, Mavericks-Kings; linee aggiornate: Jazz +6.5, Hawks -2.5); nessun pick per Rockets-76ers, Thunder-Pelicans, Pacers-Suns, Warriors-Clippers, Blazers-Celtics"
+     "count": 12,
+     "note": "12 partite del 23/12 (nuovi pick: Thunder +1.5, Warriors -4.5; aggiornati Lakers -4, Kings +242, Hornets +140); nessun pick per Rockets-76ers e Blazers-Celtics"
     },
     "cbs": {
      "status": "ok",
@@ -20,31 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-22T03:30:00Z",
-     "comp": "NBA",
-     "home": "Los Angeles Clippers",
-     "away": "Denver Nuggets",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Clippers +8.5",
-       "odds": 1.91,
-       "stars": null,
-       "reason": "Denver non ha coperto lo spread in 7 delle ultime 10: troppi punti da concedere, Clippers solo come scelta sui punti.",
-       "url": "https://pickdawgz.com/nba-picks/nuggets-vs-clippers-prediction-12-21-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 231.5",
-       "odds": 1.93,
-       "stars": 3,
-       "reason": "Sfida tra ex compagni che Pickswise si aspetta difensiva, a punteggio contenuto.",
-       "url": "https://www.pickswise.com/nba/games/los-angeles-clippers-denver-nuggets-nba-2026-12-21-2230/"
-      }
-     ],
-     "consensus": "Mercati diversi: PickDawgz su Clippers +8.5, Pickswise (3 stelle) è passata dall'Over all'Under 231.5 (riquadro incoerente: 233.5/231.5); una gara a punteggio basso aiuta la sfavorita."
-    },
     {
      "start": "2026-12-23T00:00:00Z",
      "comp": "NBA",
@@ -250,7 +225,7 @@
       {
        "src": "pickswise",
        "pick": "Hornets vincente",
-       "odds": 2.38,
+       "odds": 2.4,
        "stars": 3,
        "reason": "Orlando 3-8 in casa, Charlotte ha vinto 5 delle ultime 6 e un totale basso favorisce una gara difensiva.",
        "url": "https://www.pickswise.com/nba/games/orlando-magic-charlotte-hornets-nba-2026-12-23-1900/picks/"
@@ -264,7 +239,7 @@
        "url": "https://cbssports.com/nba/picks"
       }
      ],
-     "consensus": "Disaccordo: PickDawgz sui Magic -2.5, Pickswise sugli Hornets vincenti (+130); CBS solo una prop del modello, non confrontabile."
+     "consensus": "Disaccordo: PickDawgz sui Magic -2.5, Pickswise sugli Hornets vincenti (+140); CBS solo una prop del modello, non confrontabile."
     },
     {
      "start": "2026-12-24T00:00:00Z",
@@ -463,9 +438,17 @@
        "stars": null,
        "reason": "Thunder più affidabili e storicamente vincenti contro New Orleans; linea giudicata sbagliata nonostante riposo e campo dei Pelicans.",
        "url": "https://pickdawgz.com/nba-picks/thunder-vs-pelicans-prediction-12-23-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Thunder +1.5",
+       "odds": 1.91,
+       "stars": 3,
+       "reason": "Difesa e reparto lunghi di Oklahoma City ritenuti sufficienti per vincere in trasferta.",
+       "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-oklahoma-city-thunder-nba-2026-12-23-2000/"
       }
      ],
-     "consensus": "Solo PickDawgz: Thunder +1.5; l'autore stesso invita a controllare il report infortuni prima di giocare."
+     "consensus": "Accordo pieno: PickDawgz e Pickswise (3 stelle) entrambi su Thunder +1.5; PickDawgz invita a controllare il report infortuni."
     },
     {
      "start": "2026-12-24T02:00:00Z",
@@ -492,14 +475,14 @@
      "picks": [
       {
        "src": "pickswise",
-       "pick": "Lakers -4.5",
-       "odds": 1.89,
+       "pick": "Lakers -4",
+       "odds": 1.97,
        "stars": 3,
-       "reason": "Rivincita dopo la sconfitta di Denver senza Doncic; lo sloveno è rientrato con 39 punti.",
+       "reason": "Lakers in striscia di cinque vittorie; Denver in back-to-back dopo un successo di 38 punti.",
        "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-denver-nuggets-nba-2026-12-23-2200/"
       }
      ],
-     "consensus": "Solo Pickswise (3 stelle) su Lakers -4.5; nessun articolo PickDawgz trovato e nessun pick CBS gratuito."
+     "consensus": "Solo Pickswise (3 stelle) sui Lakers, linea tra -3.5 e -4.5 secondo il bookmaker; nessun articolo PickDawgz trovato e nessun pick CBS gratuito."
     },
     {
      "start": "2026-12-24T03:00:00Z",
@@ -510,13 +493,13 @@
       {
        "src": "pickswise",
        "pick": "Kings vincente",
-       "odds": 3.0,
+       "odds": 3.42,
        "stars": 2,
-       "reason": "Dallas al secondo match in due sere dopo Golden State, senza Irving e Washington; Kings riposati e già vincenti contro i Mavs.",
+       "reason": "Dallas alla seconda sera di un back-to-back, senza Kyrie Irving e P.J. Washington; Kings sfavoriti ma riposati.",
        "url": "https://www.pickswise.com/nba/games/sacramento-kings-dallas-mavericks-nba-2026-12-23-2200/"
       }
      ],
-     "consensus": "Solo Pickswise (2 stelle, fiducia bassa) sui Kings sfavoriti a +200; nessun articolo PickDawgz trovato e nessun pick CBS gratuito."
+     "consensus": "Solo Pickswise (2 stelle, fiducia bassa) sui Kings sfavoriti, quota salita a +242; nessun articolo PickDawgz trovato e nessun pick CBS gratuito."
     },
     {
      "start": "2026-12-24T03:30:00Z",
@@ -531,9 +514,17 @@
        "stars": null,
        "reason": "Clippers 5-23 con 15 sconfitte nelle ultime 16; Warriors già vincenti due volte e con Curry e Green attesi.",
        "url": "https://pickdawgz.com/nba-picks/warriors-vs-clippers-prediction-12-23-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Warriors -4.5",
+       "odds": 1.91,
+       "stars": 3,
+       "reason": "Stephen Curry rientrato; Golden State aveva già battuto i Clippers anche senza di lui.",
+       "url": "https://www.pickswise.com/nba/games/los-angeles-clippers-golden-state-warriors-nba-2026-12-23-2230/"
       }
      ],
-     "consensus": "Solo PickDawgz: Warriors -5.5."
+     "consensus": "Accordo sui Warriors: PickDawgz -5.5, Pickswise -4.5 (3 stelle, 'Value Pick'); linee diverse di un punto."
     }
    ]
   },
