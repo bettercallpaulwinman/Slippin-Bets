@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-22T22:14:05Z",
+ "updatedAt": "2026-12-23T11:11:00Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 4,
-     "note": "pagine rifiutate da WebFetch in questo giro (22:10 UTC); restano i pick del giro precedente"
+     "status": "ok",
+     "count": 7,
+     "note": "7 partite del 23/12"
     },
     "pickswise": {
-     "status": "error",
+     "status": "ok",
      "count": 6,
-     "note": "pagine rifiutate da WebFetch in questo giro (22:10 UTC); restano i pick del giro precedente"
+     "note": "6 partite del 23/12"
     },
     "cbs": {
      "status": "ok",
-     "count": 8,
-     "note": "pick gratuiti di esperti CBS (Prop Bet Guy, Barner, Hartstein, Severance) e prop del modello SportsLine; expert-picks a pagamento"
+     "count": 3,
+     "note": "solo 3 prop gratuite del modello SportsLine; pick degli esperti a pagamento, nessun articolo gratuito del 23/12 trovato"
     }
    },
    "games": [
@@ -448,45 +448,255 @@
       }
      ],
      "consensus": "Disaccordo: PickDawgz su Mavericks +3.5; Pickswise (Warriors -3.5) e l'esperto CBS (Warriors vincente) puntano su Golden State. Attenzione: alle 22:10 la scheda Pickswise mostra una linea incoerente (-3.5 e +2.5 Warriors), possibile movimento di linea."
+    },
+    {
+     "start": "2026-12-24T00:00:00Z",
+     "comp": "NBA",
+     "home": "Washington Wizards",
+     "away": "Cleveland Cavaliers",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Cavaliers -7.5",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Cleveland ha battuto Washington 17 volte di fila ed è in serie positiva; Wizards al secondo di un back-to-back.",
+       "url": "https://pickdawgz.com/nba-picks/cavaliers-vs-wizards-prediction-12-23-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 227.5",
+       "odds": 1.93,
+       "stars": 3,
+       "reason": "Wizards in back-to-back e con difesa che concede molto; gli ultimi quattro incroci a Washington sono finiti Over.",
+       "url": "https://www.pickswise.com/nba/games/washington-wizards-cleveland-cavaliers-nba-2026-12-23-1900/picks/"
+      }
+     ],
+     "consensus": "PickDawgz punta sui Cavaliers -7.5 e Pickswise sull'Over 227.5: mercati diversi ma compatibili (entrambi vedono i Wizards stanchi e in difficoltà difensiva)."
+    },
+    {
+     "start": "2026-12-24T00:00:00Z",
+     "comp": "NBA",
+     "home": "Atlanta Hawks",
+     "away": "Detroit Pistons",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Hawks -1.5",
+       "odds": 1.91,
+       "stars": 3,
+       "reason": "Atlanta più riposata; Detroit alla terza partita in quattro notti con trasferta, e i Hawks l'hanno battuta di 10 il mese scorso.",
+       "url": "https://www.pickswise.com/nba/games/atlanta-hawks-detroit-pistons-nba-2026-12-23-1900/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise: Hawks -1.5, basato sul vantaggio di riposo."
+    },
+    {
+     "start": "2026-12-24T00:00:00Z",
+     "comp": "NBA",
+     "home": "Orlando Magic",
+     "away": "Charlotte Hornets",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Hornets vincente",
+       "odds": 2.3,
+       "stars": 3,
+       "reason": "Orlando 3-8 in casa, Charlotte ha vinto 5 delle ultime 6 e un totale basso favorisce una gara difensiva.",
+       "url": "https://www.pickswise.com/nba/games/orlando-magic-charlotte-hornets-nba-2026-12-23-1900/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "K. Porter Over 3.5 rimbalzi",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Prop del modello SportsLine (pick gratuito, nessun esperto nominato).",
+       "url": "https://cbssports.com/nba/picks"
+      }
+     ],
+     "consensus": "Pickswise sugli Hornets vincenti (sfavoriti); CBS dà solo una prop del modello, non confrontabile."
+    },
+    {
+     "start": "2026-12-24T00:30:00Z",
+     "comp": "NBA",
+     "home": "Brooklyn Nets",
+     "away": "San Antonio Spurs",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Nets +11.5",
+       "odds": 1.91,
+       "stars": 3,
+       "reason": "Spurs forse con la testa al match di Natale coi Knicks e minuti limitati per Wembanyama; Nets con rientri e tanti punti di vantaggio.",
+       "url": "https://www.pickswise.com/nba/games/brooklyn-nets-san-antonio-spurs-nba-2026-12-23-1930/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise: Nets +11.5; la tesi del 'look-ahead' degli Spurs è un'ipotesi, non un dato."
+    },
+    {
+     "start": "2026-12-24T00:30:00Z",
+     "comp": "NBA",
+     "home": "New York Knicks",
+     "away": "Utah Jazz",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Jazz +8.5",
+       "odds": 1.87,
+       "stars": null,
+       "reason": "Knicks in calo e con diversi infortuni: Utah dovrebbe restare in partita anche perdendo.",
+       "url": "https://pickdawgz.com/nba-picks/jazz-vs-knicks-prediction-12-23-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Jazz +8.5",
+       "odds": 1.96,
+       "stars": 3,
+       "reason": "Utah viene da 5 sconfitte ma è quasi al completo; i Knicks hanno chiuso un lungo viaggio 3-3.",
+       "url": "https://www.pickswise.com/nba/games/new-york-knicks-utah-jazz-nba-2026-12-23-1930/picks/"
+      }
+     ],
+     "consensus": "Accordo pieno: entrambe le fonti sui Jazz +8.5 (Pickswise mostra anche +7.5 nella scheda, linea non chiarissima)."
+    },
+    {
+     "start": "2026-12-24T00:30:00Z",
+     "comp": "NBA",
+     "home": "Miami Heat",
+     "away": "Chicago Bulls",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Bulls +8.5",
+       "odds": 1.94,
+       "stars": null,
+       "reason": "Miami favorita ma lo spread è troppo ampio: lunedì Chicago ha quasi vinto contro gli Heat.",
+       "url": "https://pickdawgz.com/nba-picks/bulls-vs-heat-prediction-12-23-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 237.5",
+       "odds": 1.93,
+       "stars": 4,
+       "reason": "Due squadre veloci e offensive, Miami prima per punti segnati; la gara di lunedì ha superato quota 250.",
+       "url": "https://www.pickswise.com/nba/games/miami-heat-chicago-bulls-nba-2026-12-23-1930/picks/"
+      }
+     ],
+     "consensus": "Mercati diversi ma coerenti: Bulls +8.5 (PickDawgz) e Over 237.5 (Pickswise, 4 stelle) prevedono una partita punto a punto e ad alto punteggio."
+    },
+    {
+     "start": "2026-12-24T00:30:00Z",
+     "comp": "NBA",
+     "home": "Boston Celtics",
+     "away": "Portland Trail Blazers",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Celtics -9.5",
+       "odds": 1.88,
+       "stars": null,
+       "reason": "Boston in gran forma, Portland con assenze importanti.",
+       "url": "https://pickdawgz.com/nba-picks/trailblazers-vs-celtics-prediction-12-23-2026-nba-picks-today/"
+      },
+      {
+       "src": "cbs",
+       "pick": "J. Holiday Under 19.5 punti+rimbalzi",
+       "odds": 1.77,
+       "stars": null,
+       "reason": "Prop del modello SportsLine (pick gratuito, nessun esperto nominato).",
+       "url": "https://cbssports.com/nba/picks"
+      }
+     ],
+     "consensus": "PickDawgz sui Celtics -9.5; CBS solo una prop del modello su Holiday, non confrontabile."
+    },
+    {
+     "start": "2026-12-24T00:30:00Z",
+     "comp": "NBA",
+     "home": "Philadelphia 76ers",
+     "away": "Houston Rockets",
+     "picks": [
+      {
+       "src": "cbs",
+       "pick": "A. Sengun Under 29.5 punti+assist",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Prop del modello SportsLine (pick gratuito, nessun esperto nominato).",
+       "url": "https://cbssports.com/nba/picks"
+      }
+     ],
+     "consensus": "Solo CBS con una prop del modello SportsLine; orario d'inizio da fonte terza, da verificare."
+    },
+    {
+     "start": "2026-12-24T01:00:00Z",
+     "comp": "NBA",
+     "home": "Milwaukee Bucks",
+     "away": "Minnesota Timberwolves",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Timberwolves -10.5",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Bucks 5-26 e con otto sconfitte di fila; l'autore ammette però che lo spread è ampio.",
+       "url": "https://pickdawgz.com/nba-picks/timberwolves-vs-bucks-prediction-12-23-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Timberwolves -10.5; nell'articolo i titoletti sono invertiti rispetto al pick finale."
+    },
+    {
+     "start": "2026-12-24T02:00:00Z",
+     "comp": "NBA",
+     "home": "Phoenix Suns",
+     "away": "Indiana Pacers",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Suns -3.5",
+       "odds": 1.95,
+       "stars": null,
+       "reason": "Phoenix ha vinto cinque di fila; Indiana senza Haliburton e debole in trasferta.",
+       "url": "https://pickdawgz.com/nba-picks/pacers-vs-suns-prediction-12-23-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Suns -3.5."
+    },
+    {
+     "start": "2026-12-24T03:30:00Z",
+     "comp": "NBA",
+     "home": "Los Angeles Clippers",
+     "away": "Golden State Warriors",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Warriors -5.5",
+       "odds": 1.96,
+       "stars": null,
+       "reason": "Clippers 5-23 con 15 sconfitte nelle ultime 16; Warriors già vincenti due volte e con Curry e Green attesi.",
+       "url": "https://pickdawgz.com/nba-picks/warriors-vs-clippers-prediction-12-23-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Warriors -5.5."
     }
    ]
   },
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 9,
-     "note": "pagine rifiutate da WebFetch in questo giro (22:10 UTC); restano i pick del giro precedente"
+     "status": "ok",
+     "count": 0,
+     "note": "nessuna partita NHL fino al 26/12 (pausa natalizia)"
     },
     "pickswise": {
-     "status": "error",
-     "count": 13,
-     "note": "pagine rifiutate da WebFetch in questo giro (22:10 UTC); restano i pick del giro precedente"
+     "status": "ok",
+     "count": 0,
+     "note": "nessuna partita NHL fino al 26/12 (pausa natalizia)"
     },
     "cbs": {
      "status": "ok",
-     "count": 6,
-     "note": "pick gratuiti di esperti CBS (Fuhrman, Magliocca, Severance) e prop del modello SportsLine; expert-picks a pagamento"
+     "count": 0,
+     "note": "nessuna partita NHL fino al 26/12; expert-picks a pagamento"
     }
    },
    "games": [
-    {
-     "start": "2026-12-21T19:00:00Z",
-     "comp": "NHL",
-     "home": "Toronto Maple Leafs",
-     "away": "Washington Capitals",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Capitals vincente (moneyline)",
-       "odds": 1.7,
-       "stars": 3,
-       "reason": "Toronto in un momento negativo; Washington viene da 2 ko ma è 7-3-0 nelle ultime 10.",
-       "url": "https://www.pickswise.com/nhl/games/toronto-maple-leafs-washington-capitals-nhl-2026-12-21-1400/picks/"
-      }
-     ],
-     "consensus": "Solo Pickswise (Capitals, 3 stelle, quota ora 1.70); moneyline normale, supplementari inclusi."
-    },
     {
      "start": "2026-12-22T00:00:00Z",
      "comp": "NHL",
@@ -939,14 +1149,14 @@
   "nfl": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
+     "status": "ok",
      "count": 0,
-     "note": "pagine rifiutate da WebFetch in questo giro (22:10 UTC); restano i pick del giro precedente"
+     "note": "nessuna partita NFL fino al 25/12 (Week 17)"
     },
     "pickswise": {
-     "status": "error",
+     "status": "ok",
      "count": 0,
-     "note": "pagine rifiutate da WebFetch in questo giro (22:10 UTC); restano i pick del giro precedente"
+     "note": "nessuna partita NFL fino al 25/12 (Week 17)"
     },
     "cbs": {
      "status": "ok",
