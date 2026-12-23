@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-23T11:11:00Z",
+ "updatedAt": "2026-12-23T12:10:10Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 7,
-     "note": "7 partite del 23/12"
+     "count": 10,
+     "note": "10 partite del 23/12 (Pistons-Hawks, Spurs-Nets, Rockets-76ers senza articolo)"
     },
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "6 partite del 23/12"
+     "note": "6 partite del 23/12; nessun pick per le altre"
     },
     "cbs": {
      "status": "ok",
@@ -20,89 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-22T00:00:00Z",
-     "comp": "NBA",
-     "home": "Charlotte Hornets",
-     "away": "Philadelphia 76ers",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "76ers -1.5",
-       "odds": 1.87,
-       "stars": null,
-       "reason": "Philadelphia ha vinto 9 degli ultimi 10 confronti; senza Embiid, ma poco valore sul prezzo corto degli Hornets.",
-       "url": "https://pickdawgz.com/nba-picks/76ers-vs-hornets-prediction-12-21-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Hornets vincente",
-       "odds": 2.08,
-       "stars": 5,
-       "reason": "Philadelphia ha dominato i precedenti, ma la difesa di Charlotte (prima nei rimbalzi difensivi) rende interessante il prezzo sugli Hornets.",
-       "url": "https://www.pickswise.com/nba/games/charlotte-hornets-philadelphia-76ers-nba-2026-12-21-1900/"
-      }
-     ],
-     "consensus": "Disaccordo: PickDawgz su 76ers -1.5, Pickswise (5 stelle, massima fiducia) su Hornets vincente a +108."
-    },
-    {
-     "start": "2026-12-22T00:00:00Z",
-     "comp": "NBA",
-     "home": "Cleveland Cavaliers",
-     "away": "New York Knicks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Cavaliers -2.5",
-       "odds": 1.94,
-       "stars": null,
-       "reason": "Knicks senza diversi titolari per infortunio; Cleveland, pur in back-to-back, è sana e ha bisogno della vittoria.",
-       "url": "https://pickdawgz.com/nba-picks/knicks-vs-cavaliers-prediction-12-21-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Cavaliers -1.5",
-       "odds": 1.92,
-       "stars": 4,
-       "reason": "I Knicks hanno vinto 8 degli ultimi 10 confronti, ma Cleveland resta il lato più interessante con questa linea.",
-       "url": "https://www.pickswise.com/nba/games/cleveland-cavaliers-new-york-knicks-nba-2026-12-21-1900/picks/"
-      }
-     ],
-     "consensus": "Entrambe le fonti scelgono i Cavaliers contro lo spread (PickDawgz -2.5, Pickswise -1.5)."
-    },
-    {
-     "start": "2026-12-22T00:00:00Z",
-     "comp": "NBA",
-     "home": "Orlando Magic",
-     "away": "Sacramento Kings",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Magic -10.5",
-       "odds": null,
-       "stars": null,
-       "reason": "Kings in crisi e senza riposo dopo il ko con Miami; Orlando ha abbastanza talento per vincere largo nonostante gli infortuni.",
-       "url": "https://pickdawgz.com/nba-picks/kings-vs-magic-prediction-12-21-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Kings +11.5",
-       "odds": 1.96,
-       "stars": 2,
-       "reason": "Orlando senza Franz Wagner e con altri infortuni; attacchi in difficoltà favoriscono la sfavorita.",
-       "url": "https://www.pickswise.com/nba/games/orlando-magic-sacramento-kings-nba-2026-12-21-1900/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Over 216.5",
-       "odds": 1.92,
-       "stars": null,
-       "reason": "Modello SportsLine: Sacramento ha superato 217 punti in 7 delle ultime 8; Over nel 68% delle simulazioni.",
-       "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-chiefs-on-mnf-kings-vs-magic-and-more/"
-      }
-     ],
-     "consensus": "Disaccordo netto sullo spread: PickDawgz su Magic -10.5 (in tabella la linea è -11.5), Pickswise (2 stelle) su Kings +11.5; il modello SportsLine (CBS) va sull'Over 216.5. Percentuali delle simulazioni non verificabili."
-    },
     {
      "start": "2026-12-22T00:30:00Z",
      "comp": "NBA",
@@ -498,6 +415,14 @@
      "away": "Charlotte Hornets",
      "picks": [
       {
+       "src": "pickdawgz",
+       "pick": "Magic -2.5",
+       "odds": 1.85,
+       "stars": null,
+       "reason": "Orlando ha vinto 8 delle ultime 11 con Bane in forma: linea corta da coprire nonostante diverse assenze.",
+       "url": "https://pickdawgz.com/nba-picks/hornets-vs-magic-prediction-12-23-2026-nba-picks-today/"
+      },
+      {
        "src": "pickswise",
        "pick": "Hornets vincente",
        "odds": 2.3,
@@ -514,7 +439,7 @@
        "url": "https://cbssports.com/nba/picks"
       }
      ],
-     "consensus": "Pickswise sugli Hornets vincenti (sfavoriti); CBS dà solo una prop del modello, non confrontabile."
+     "consensus": "Disaccordo: PickDawgz sui Magic -2.5, Pickswise sugli Hornets vincenti (+130); CBS solo una prop del modello, non confrontabile."
     },
     {
      "start": "2026-12-24T00:30:00Z",
@@ -643,6 +568,40 @@
      "consensus": "Solo PickDawgz: Timberwolves -10.5; nell'articolo i titoletti sono invertiti rispetto al pick finale."
     },
     {
+     "start": "2026-12-24T01:00:00Z",
+     "comp": "NBA",
+     "home": "New Orleans Pelicans",
+     "away": "Oklahoma City Thunder",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Thunder +1.5",
+       "odds": 1.85,
+       "stars": null,
+       "reason": "Thunder più affidabili e storicamente vincenti contro New Orleans; linea giudicata sbagliata nonostante riposo e campo dei Pelicans.",
+       "url": "https://pickdawgz.com/nba-picks/thunder-vs-pelicans-prediction-12-23-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Thunder +1.5; l'autore stesso invita a controllare il report infortuni prima di giocare."
+    },
+    {
+     "start": "2026-12-24T01:00:00Z",
+     "comp": "NBA",
+     "home": "Memphis Grizzlies",
+     "away": "Toronto Raptors",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Grizzlies -7.5",
+       "odds": 1.97,
+       "stars": null,
+       "reason": "Toronto poco affidabile tra infortuni e difesa debole; Memphis in casa, più riposata, a novembre vinse di 16 a Toronto.",
+       "url": "https://pickdawgz.com/nba-picks/raptors-vs-grizzlies-prediction-12-23-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Grizzlies -7.5."
+    },
+    {
      "start": "2026-12-24T02:00:00Z",
      "comp": "NBA",
      "home": "Phoenix Suns",
@@ -697,72 +656,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-22T00:00:00Z",
-     "comp": "NHL",
-     "home": "Florida Panthers",
-     "away": "St. Louis Blues",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Panthers vincente (moneyline)",
-       "odds": 1.49,
-       "stars": null,
-       "reason": "Florida più forte in stagione, vince spesso in casa e ha difesa e penalty kill migliori; ha vinto l'unico precedente.",
-       "url": "https://pickdawgz.com/nhl-picks/blues-vs-panthers-prediction-12-21-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Panthers -1.5 (puck line)",
-       "odds": 2.15,
-       "stars": 4,
-       "reason": "Florida al completo contro un Binnington in difficoltà tra i pali dei Blues.",
-       "url": "https://www.pickswise.com/nhl/games/florida-panthers-st-louis-blues-nhl-2026-12-21-1900/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Panthers -1.5 (puck line)",
-       "odds": 2.17,
-       "stars": null,
-       "reason": "Pick gratuito dell'esperto CBS Angelo Magliocca; nell'analisi cita anche Florida vincente nei 60 minuti a -115.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      }
-     ],
-     "consensus": "Tutte e tre le fonti su Florida: PickDawgz moneyline (quota incoerente: -205 in tabella, -195 nel testo), Pickswise (4 stelle) e CBS (Magliocca) su Panthers -1.5 puck line a circa +115/+117."
-    },
-    {
-     "start": "2026-12-22T00:00:00Z",
-     "comp": "NHL",
-     "home": "Philadelphia Flyers",
-     "away": "Columbus Blue Jackets",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Flyers vincente (moneyline)",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Sistema 'stanchezza': casa alla 6ª gara in 10 giorni contro squadra reduce da una sorpresa; dichiarato 128-53.",
-       "url": "https://pickdawgz.com/nhl-picks/blue-jackets-vs-flyers-prediction-12-21-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Flyers vincente (moneyline)",
-       "odds": 1.83,
-       "stars": 3,
-       "reason": "Philadelphia ha vinto 5 di fila segnando almeno 4 gol; il portiere di Columbus Talbot ha .859 di parate a dicembre.",
-       "url": "https://www.pickswise.com/nhl/games/philadelphia-flyers-columbus-blue-jackets-nhl-2026-12-21-1900/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Under 6.5",
-       "odds": 1.73,
-       "stars": null,
-       "reason": "Pick gratuito dell'esperto CBS Matt Severance sul totale gol.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      }
-     ],
-     "consensus": "PickDawgz e Pickswise d'accordo sui Flyers vincenti (moneyline normale, supplementari inclusi; quote -105 e -115); CBS (Severance) su Under 6.5, compatibile. Il record 128-53 del 'sistema' PickDawgz non è verificabile."
-    },
     {
      "start": "2026-12-22T02:00:00Z",
      "comp": "NHL",
