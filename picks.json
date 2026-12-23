@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-23T16:14:42Z",
+ "updatedAt": "2026-12-23T18:15:41Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 10,
-     "note": "pagina elenco NBA rifiutata da WebFetch in questo giro; mantenuti i pick del 23/12 già presenti, nessun articolo per Lakers-Nuggets, Kings-Mavericks, Hawks-Pistons, Nets-Spurs, 76ers-Rockets trovato via ricerca"
+     "status": "ok",
+     "count": 15,
+     "note": "15 articoli del 23/12 (nuovi: Lakers -4.5, Mavericks -5.5, Hawks -1.5, Spurs -11.5, Rockets -6.5)"
     },
     "pickswise": {
      "status": "ok",
-     "count": 12,
-     "note": "12 partite del 23/12 (nuovi pick: Thunder +1.5, Warriors -4.5; aggiornati Lakers -4, Kings +242, Hornets +140); nessun pick per Rockets-76ers e Blazers-Celtics"
+     "count": 15,
+     "note": "15 partite del 23/12 (nuovi: Rockets -5.5, Under 216.5 Blazers-Celtics, Pacers +2.5; aggiornati Lakers -3.5, Over 226.5, Thunder -2.5)"
     },
     "cbs": {
      "status": "ok",
@@ -26,22 +26,6 @@
      "home": "Washington Wizards",
      "away": "Toronto Raptors",
      "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Wizards vincente",
-       "odds": 1.89,
-       "stars": 3,
-       "reason": "Toronto è appena favorita dopo una vittoria emotiva: per Pickswise è il momento di andare contro i Raptors in trasferta a Washington.",
-       "url": "https://www.pickswise.com/nba/games/washington-wizards-toronto-raptors-nba-2026-12-22-1900/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Anthony Davis Over 10.5 rimbalzi (prop)",
-       "odds": 1.78,
-       "stars": null,
-       "reason": "Davis viaggia a 13.7 rimbalzi a dicembre e Toronto ha il reparto lunghi decimato (Barnes, Leonard, Jackson-Davis out).",
-       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-22-picks-predictions/"
-      },
       {
        "src": "cbs",
        "pick": "Murray-Boyles Over 1.5 stoppate (prop)",
@@ -89,6 +73,22 @@
        "stars": null,
        "reason": "Toronto viene dal successo sui Rockets e ha vinto 5 degli ultimi 7 confronti diretti; Wizards in difficoltà. Quota non indicata per questa linea.",
        "url": "https://pickdawgz.com/nba-picks/raptors-vs-wizards-prediction-12-22-2026-nba-picks-today-2/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Wizards vincente",
+       "odds": 1.89,
+       "stars": 3,
+       "reason": "Toronto è appena favorita dopo una vittoria emotiva: per Pickswise è il momento di andare contro i Raptors in trasferta a Washington.",
+       "url": "https://www.pickswise.com/nba/games/washington-wizards-toronto-raptors-nba-2026-12-22-1900/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Anthony Davis Over 10.5 rimbalzi (prop)",
+       "odds": 1.78,
+       "stars": null,
+       "reason": "Davis viaggia a 13.7 rimbalzi a dicembre e Toronto ha il reparto lunghi decimato (Barnes, Leonard, Jackson-Davis out).",
+       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-22-picks-predictions/"
       }
      ],
      "consensus": "Fonti divise: Pickswise sui Wizards vincenti, mentre PickDawgz ha due articoli sui Raptors (+1.5 a -117 e -1.5 senza quota coerente: la tabella dà Toronto +1.5, quindi il secondo pick sembra un refuso). Gli altri pick sono prop su giocatori (CBS, Pickswise)."
@@ -99,14 +99,6 @@
      "home": "Oklahoma City Thunder",
      "away": "Detroit Pistons",
      "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Thunder -2.5",
-       "odds": 1.87,
-       "stars": null,
-       "reason": "OKC ha vinto 4 delle ultime 5 e Detroit non vince a Oklahoma City dal 2022; assenti Mitchell (OKC) e Cunningham (DET).",
-       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-22-picks-predictions/"
-      },
       {
        "src": "cbs",
        "pick": "Topic Under 12.5 punti+assist+rimbalzi (prop)",
@@ -124,6 +116,14 @@
        "url": "https://www.cbssports.com/nba/picks/"
       },
       {
+       "src": "cbs",
+       "pick": "Mara Over 11.5 punti (prop)",
+       "odds": 1.79,
+       "stars": null,
+       "reason": "Esperto CBS Larry Hartstein: senza Holmgren (OKC) e Duren (DET) Mara dovrebbe giocare 25-30 minuti.",
+       "url": "https://www.cbssports.com/nba/picks/"
+      },
+      {
        "src": "pickdawgz",
        "pick": "Thunder -2.5",
        "odds": 1.92,
@@ -133,19 +133,19 @@
       },
       {
        "src": "pickswise",
+       "pick": "Thunder -2.5",
+       "odds": 1.87,
+       "stars": null,
+       "reason": "OKC ha vinto 4 delle ultime 5 e Detroit non vince a Oklahoma City dal 2022; assenti Mitchell (OKC) e Cunningham (DET).",
+       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-22-picks-predictions/"
+      },
+      {
+       "src": "pickswise",
        "pick": "Over 218.5",
        "odds": 1.91,
        "stars": 3,
        "reason": "OKC ha visto l'Over in 14 delle ultime 17 gare e concede molte triple; le ultime 5 di Detroit sono tutte finite sopra.",
        "url": "https://www.pickswise.com/nba/games/oklahoma-city-thunder-detroit-pistons-nba-2026-12-22-2000/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Mara Over 11.5 punti (prop)",
-       "odds": 1.79,
-       "stars": null,
-       "reason": "Esperto CBS Larry Hartstein: senza Holmgren (OKC) e Duren (DET) Mara dovrebbe giocare 25-30 minuti.",
-       "url": "https://www.cbssports.com/nba/picks/"
       }
      ],
      "consensus": "Accordo sullo spread: PickDawgz e Pickswise (articolo best bets) su Thunder -2.5; la pagina Pickswise aggiunge Over 218.5 (linea scesa da 219.5). CBS solo prop."
@@ -157,12 +157,12 @@
      "away": "Dallas Mavericks",
      "picks": [
       {
-       "src": "pickswise",
-       "pick": "Cooper Flagg Over 44.5 punti+rimbalzi+assist (prop)",
-       "odds": 1.85,
+       "src": "cbs",
+       "pick": "Warriors vincente",
+       "odds": 1.67,
        "stars": null,
-       "reason": "Flagg ha superato la linea in 4 gare di fila, media 51.1 PRA a dicembre, e Golden State è corta nelle ali piccole.",
-       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-22-picks-predictions/"
+       "reason": "Esperto CBS Matt Severance: meglio il moneyline; Curry e Green attesi in campo, Dallas senza Irving e P.J. Washington.",
+       "url": "https://www.cbssports.com/nba/picks/"
       },
       {
        "src": "pickdawgz",
@@ -174,19 +174,19 @@
       },
       {
        "src": "pickswise",
+       "pick": "Cooper Flagg Over 44.5 punti+rimbalzi+assist (prop)",
+       "odds": 1.85,
+       "stars": null,
+       "reason": "Flagg ha superato la linea in 4 gare di fila, media 51.1 PRA a dicembre, e Golden State è corta nelle ali piccole.",
+       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-22-picks-predictions/"
+      },
+      {
+       "src": "pickswise",
        "pick": "Warriors -3.5",
        "odds": 1.96,
        "stars": 3,
        "reason": "Il buon rendimento casalingo dovrebbe permettere a Golden State di restare in forma, pur con Dallas competitiva grazie a Flagg.",
        "url": "https://www.pickswise.com/nba/games/golden-state-warriors-dallas-mavericks-nba-2026-12-22-2230/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Warriors vincente",
-       "odds": 1.67,
-       "stars": null,
-       "reason": "Esperto CBS Matt Severance: meglio il moneyline; Curry e Green attesi in campo, Dallas senza Irving e P.J. Washington.",
-       "url": "https://www.cbssports.com/nba/picks/"
       }
      ],
      "consensus": "Disaccordo: PickDawgz su Mavericks +3.5; Pickswise (Warriors -3.5) e l'esperto CBS (Warriors vincente) puntano su Golden State. Attenzione: alle 22:10 la scheda Pickswise mostra una linea incoerente (-3.5 e +2.5 Warriors), possibile movimento di linea."
@@ -198,6 +198,14 @@
      "away": "Detroit Pistons",
      "picks": [
       {
+       "src": "pickdawgz",
+       "pick": "Hawks -1.5",
+       "odds": 1.9,
+       "stars": null,
+       "reason": "Hawks in forma e in casa; linea troppo corta per puntare sulla rivincita di Detroit.",
+       "url": "https://pickdawgz.com/nba-picks/pistons-vs-hawks-prediction-12-23-2026-nba-picks-today/"
+      },
+      {
        "src": "pickswise",
        "pick": "Hawks -2.5",
        "odds": 1.97,
@@ -206,7 +214,7 @@
        "url": "https://www.pickswise.com/nba/games/atlanta-hawks-detroit-pistons-nba-2026-12-23-1900/picks/"
       }
      ],
-     "consensus": "Solo Pickswise (3 stelle) su Hawks -2.5 (linea salita da -1.5); nessun articolo PickDawgz né pick CBS gratuito."
+     "consensus": "Accordo sugli Hawks: PickDawgz -1.5, Pickswise (3 stelle) -2.5; nessun pick CBS gratuito."
     },
     {
      "start": "2026-12-24T00:00:00Z",
@@ -214,6 +222,14 @@
      "home": "Orlando Magic",
      "away": "Charlotte Hornets",
      "picks": [
+      {
+       "src": "cbs",
+       "pick": "K. Porter Over 3.5 rimbalzi",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Prop del modello SportsLine (pick gratuito, nessun esperto nominato).",
+       "url": "https://cbssports.com/nba/picks"
+      },
       {
        "src": "pickdawgz",
        "pick": "Magic -2.5",
@@ -229,14 +245,6 @@
        "stars": 3,
        "reason": "Orlando 3-8 in casa, Charlotte ha vinto 5 delle ultime 6 e un totale basso favorisce una gara difensiva.",
        "url": "https://www.pickswise.com/nba/games/orlando-magic-charlotte-hornets-nba-2026-12-23-1900/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "K. Porter Over 3.5 rimbalzi",
-       "odds": 1.93,
-       "stars": null,
-       "reason": "Prop del modello SportsLine (pick gratuito, nessun esperto nominato).",
-       "url": "https://cbssports.com/nba/picks"
       }
      ],
      "consensus": "Disaccordo: PickDawgz sui Magic -2.5, Pickswise sugli Hornets vincenti (+140); CBS solo una prop del modello, non confrontabile."
@@ -257,8 +265,8 @@
       },
       {
        "src": "pickswise",
-       "pick": "Over 227.5",
-       "odds": 1.93,
+       "pick": "Over 226.5",
+       "odds": 1.95,
        "stars": 3,
        "reason": "Wizards in back-to-back e con difesa che concede molto; gli ultimi quattro incroci a Washington sono finiti Over.",
        "url": "https://www.pickswise.com/nba/games/washington-wizards-cleveland-cavaliers-nba-2026-12-23-1900/picks/"
@@ -273,6 +281,14 @@
      "away": "Portland Trail Blazers",
      "picks": [
       {
+       "src": "cbs",
+       "pick": "J. Holiday Under 19.5 punti+rimbalzi",
+       "odds": 1.77,
+       "stars": null,
+       "reason": "Prop del modello SportsLine (pick gratuito, nessun esperto nominato).",
+       "url": "https://cbssports.com/nba/picks"
+      },
+      {
        "src": "pickdawgz",
        "pick": "Celtics -9.5",
        "odds": 1.88,
@@ -281,15 +297,15 @@
        "url": "https://pickdawgz.com/nba-picks/trailblazers-vs-celtics-prediction-12-23-2026-nba-picks-today/"
       },
       {
-       "src": "cbs",
-       "pick": "J. Holiday Under 19.5 punti+rimbalzi",
-       "odds": 1.77,
-       "stars": null,
-       "reason": "Prop del modello SportsLine (pick gratuito, nessun esperto nominato).",
-       "url": "https://cbssports.com/nba/picks"
+       "src": "pickswise",
+       "pick": "Under 216.5",
+       "odds": 1.94,
+       "stars": 4,
+       "reason": "Boston con la miglior difesa della lega e attacco di Portland in calo in trasferta.",
+       "url": "https://www.pickswise.com/nba/games/boston-celtics-portland-trail-blazers-nba-2026-12-23-1930/picks/"
       }
      ],
-     "consensus": "PickDawgz sui Celtics -9.5; CBS solo una prop del modello su Holiday, non confrontabile."
+     "consensus": "Mercati diversi ma compatibili: PickDawgz Celtics -9.5, Pickswise Under 216.5 (4 stelle) puntano su una Boston dominante in difesa; CBS solo una prop su Holiday."
     },
     {
      "start": "2026-12-24T00:30:00Z",
@@ -297,6 +313,14 @@
      "home": "Brooklyn Nets",
      "away": "San Antonio Spurs",
      "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Spurs -11.5",
+       "odds": 1.94,
+       "stars": null,
+       "reason": "Spurs con 8 vittorie nelle ultime 10 e Wembanyama atteso in campo; Nets non all'altezza della linea.",
+       "url": "https://pickdawgz.com/nba-picks/spurs-vs-nets-prediction-12-23-2026-nba-picks-today/"
+      },
       {
        "src": "pickswise",
        "pick": "Nets +11.5",
@@ -306,7 +330,7 @@
        "url": "https://www.pickswise.com/nba/games/brooklyn-nets-san-antonio-spurs-nba-2026-12-23-1930/picks/"
       }
      ],
-     "consensus": "Solo Pickswise: Nets +11.5; la tesi del 'look-ahead' degli Spurs è un'ipotesi, non un dato."
+     "consensus": "Disaccordo diretto sullo stesso spread: PickDawgz Spurs -11.5 (Wembanyama atteso), Pickswise Nets +11.5 (possibile riposo di Wembanyama); verificare il suo stato."
     },
     {
      "start": "2026-12-24T00:30:00Z",
@@ -371,9 +395,25 @@
        "stars": null,
        "reason": "Prop del modello SportsLine (pick gratuito, nessun esperto nominato).",
        "url": "https://cbssports.com/nba/picks"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Rockets -6.5",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Philadelphia ha perso 5 delle ultime 6 con giocatori chiave assenti.",
+       "url": "https://pickdawgz.com/nba-picks/rockets-vs-76ers-prediction-12-23-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Rockets -5.5",
+       "odds": 1.91,
+       "stars": 4,
+       "reason": "Embiid di nuovo assente e attacco dei 76ers in difficoltà.",
+       "url": "https://www.pickswise.com/nba/games/philadelphia-76ers-houston-rockets-nba-2026-12-23-1930/picks/"
       }
      ],
-     "consensus": "Solo CBS con una prop del modello SportsLine; orario d'inizio da fonte terza, da verificare."
+     "consensus": "Accordo sui Rockets: PickDawgz -6.5, Pickswise -5.5 (4 stelle); CBS solo una prop del modello su Sengun (Under), non confrontabile."
     },
     {
      "start": "2026-12-24T01:00:00Z",
@@ -441,14 +481,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Thunder +1.5",
-       "odds": 1.91,
+       "pick": "Thunder -2.5",
+       "odds": 2.12,
        "stars": 3,
-       "reason": "Difesa e reparto lunghi di Oklahoma City ritenuti sufficienti per vincere in trasferta.",
-       "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-oklahoma-city-thunder-nba-2026-12-23-2000/"
+       "reason": "Difesa e reparto lunghi di Oklahoma City ritenuti sufficienti per vincere in trasferta nonostante gli infortuni.",
+       "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-oklahoma-city-thunder-nba-2026-12-23-2000/picks/"
       }
      ],
-     "consensus": "Accordo pieno: PickDawgz e Pickswise (3 stelle) entrambi su Thunder +1.5; PickDawgz invita a controllare il report infortuni."
+     "consensus": "Accordo sui Thunder: PickDawgz +1.5; Pickswise ora mostra -2.5 a quota +112 (quota incoerente con uno spread da favorito, da verificare)."
     },
     {
      "start": "2026-12-24T02:00:00Z",
@@ -463,9 +503,17 @@
        "stars": null,
        "reason": "Phoenix ha vinto cinque di fila; Indiana senza Haliburton e debole in trasferta.",
        "url": "https://pickdawgz.com/nba-picks/pacers-vs-suns-prediction-12-23-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Pacers +2.5",
+       "odds": 1.94,
+       "stars": 3,
+       "reason": "Phoenix 5-10 contro lo spread in casa; Indiana ha vinto 6 delle ultime 9 anche senza Haliburton.",
+       "url": "https://www.pickswise.com/nba/games/phoenix-suns-indiana-pacers-nba-2026-12-23-2100/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz: Suns -3.5."
+     "consensus": "Disaccordo: PickDawgz Suns -3.5 (5 vittorie di fila), Pickswise Pacers +2.5 (Suns scarsi ATS in casa)."
     },
     {
      "start": "2026-12-24T03:00:00Z",
@@ -474,15 +522,23 @@
      "away": "Denver Nuggets",
      "picks": [
       {
+       "src": "pickdawgz",
+       "pick": "Lakers -4.5",
+       "odds": 1.87,
+       "stars": null,
+       "reason": "Denver con roster logoro e difesa debole; Lakers 10-3 in casa.",
+       "url": "https://pickdawgz.com/nba-picks/nuggets-vs-lakers-prediction-12-23-2026-nba-picks-today/"
+      },
+      {
        "src": "pickswise",
-       "pick": "Lakers -4",
-       "odds": 1.97,
+       "pick": "Lakers -3.5",
+       "odds": 1.91,
        "stars": 3,
-       "reason": "Lakers in striscia di cinque vittorie; Denver in back-to-back dopo un successo di 38 punti.",
-       "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-denver-nuggets-nba-2026-12-23-2200/"
+       "reason": "Doncic rientrato e Lakers con cinque vittorie di fila; Denver reduce da una gara con minuti ridotti ai titolari.",
+       "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-denver-nuggets-nba-2026-12-23-2200/picks/"
       }
      ],
-     "consensus": "Solo Pickswise (3 stelle) sui Lakers, linea tra -3.5 e -4.5 secondo il bookmaker; nessun articolo PickDawgz trovato e nessun pick CBS gratuito."
+     "consensus": "Accordo sui Lakers contro lo spread: PickDawgz -4.5, Pickswise (3 stelle) -3.5 (linea scesa da -4.5)."
     },
     {
      "start": "2026-12-24T03:00:00Z",
@@ -490,6 +546,14 @@
      "home": "Sacramento Kings",
      "away": "Dallas Mavericks",
      "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Mavericks -5.5",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Kings 4-24 e mal gestiti in attacco e difesa; Dallas cerca rivincita dopo la sconfitta di novembre.",
+       "url": "https://pickdawgz.com/nba-picks/mavericks-vs-kings-prediction-12-23-2026-nba-picks-today/"
+      },
       {
        "src": "pickswise",
        "pick": "Kings vincente",
@@ -499,7 +563,7 @@
        "url": "https://www.pickswise.com/nba/games/sacramento-kings-dallas-mavericks-nba-2026-12-23-2200/"
       }
      ],
-     "consensus": "Solo Pickswise (2 stelle, fiducia bassa) sui Kings sfavoriti, quota salita a +242; nessun articolo PickDawgz trovato e nessun pick CBS gratuito."
+     "consensus": "Disaccordo netto: PickDawgz su Mavericks -5.5, Pickswise (2 stelle) sui Kings vincenti (+242) per il back-to-back di Dallas."
     },
     {
      "start": "2026-12-24T03:30:00Z",
