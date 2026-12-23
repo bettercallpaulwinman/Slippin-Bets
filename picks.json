@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T12:10:10Z",
+ "updatedAt": "2026-12-23T13:15:05Z",
  "sports": {
   "nba": {
    "sources": {
@@ -10,8 +10,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 6,
-     "note": "6 partite del 23/12; nessun pick per le altre"
+     "count": 8,
+     "note": "8 partite del 23/12 (aggiunti Grizzlies -6.5 e Over 228.5 Timberwolves-Bucks); nessun pick per Rockets-76ers, Thunder-Pelicans, Pacers-Suns, Warriors-Clippers, Blazers-Celtics"
     },
     "cbs": {
      "status": "ok",
@@ -20,131 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-22T00:30:00Z",
-     "comp": "NBA",
-     "home": "Brooklyn Nets",
-     "away": "Portland Trail Blazers",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Trail Blazers -9.5",
-       "odds": 1.95,
-       "stars": 3,
-       "reason": "Nets alla seconda gara in due giorni, Portland riposata e in forma.",
-       "url": "https://www.pickswise.com/nba/games/brooklyn-nets-portland-trail-blazers-nba-2026-12-21-1930/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Trail Blazers -6.5",
-       "odds": 1.88,
-       "stars": null,
-       "reason": "Portland viene da una vittoria all'overtime e ha vinto 6 degli ultimi 10 confronti con Brooklyn, pur senza Lillard e Sharpe.",
-       "url": "https://pickdawgz.com/nba-picks/trailblazers-vs-nets-prediction-12-21-2026-nba-picks-today/"
-      }
-     ],
-     "consensus": "Accordo sui Trail Blazers contro lo spread: PickDawgz -6.5, Pickswise (3 stelle) ora -9.5; il riquadro Pickswise mostra linee incoerenti (-6.5/-9.5)."
-    },
-    {
-     "start": "2026-12-22T00:30:00Z",
-     "comp": "NBA",
-     "home": "Miami Heat",
-     "away": "Chicago Bulls",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Heat -8.5",
-       "odds": null,
-       "stars": null,
-       "reason": "Miami ha vinto 5 degli ultimi 6 confronti ed è in forma; Bulls reduci da una sconfitta pesante.",
-       "url": "https://pickdawgz.com/nba-picks/bulls-vs-heat-prediction-12-21-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Bulls +7.5",
-       "odds": 1.95,
-       "stars": 4,
-       "reason": "Miami ha il secondo roster più anziano della lega; Chicago è giovane, in crescita e può restare in partita.",
-       "url": "https://www.pickswise.com/nba/games/miami-heat-chicago-bulls-nba-2026-12-21-1930/picks/"
-      }
-     ],
-     "consensus": "Disaccordo: PickDawgz su Heat -8.5, Pickswise (4 stelle) su Bulls +7.5. Nella tabella PickDawgz la linea è -7.5 (-115), diversa da quella del pick."
-    },
-    {
-     "start": "2026-12-22T01:00:00Z",
-     "comp": "NBA",
-     "home": "Minnesota Timberwolves",
-     "away": "Phoenix Suns",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Over 220.5",
-       "odds": 1.93,
-       "stars": 3,
-       "reason": "Entrambi gli attacchi in buona forma e tutte e due le squadre hanno superato il totale di recente; difesa dei Suns fragile.",
-       "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-phoenix-suns-nba-2026-12-21-2000/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Suns +9.5",
-       "odds": 1.85,
-       "stars": null,
-       "reason": "Phoenix arriva da 4 vittorie di fila e cerca la rivincita; Minnesota 3-7 contro lo spread nelle ultime 10.",
-       "url": "https://pickdawgz.com/nba-picks/suns-vs-timberwolves-prediction-12-21-2026-nba-picks-today/"
-      }
-     ],
-     "consensus": "Mercati diversi: PickDawgz su Suns +9.5, Pickswise (3 stelle) su Over 220.5 (il riquadro mostra anche 221.5); compatibili con una partita ad alto punteggio."
-    },
-    {
-     "start": "2026-12-22T01:00:00Z",
-     "comp": "NBA",
-     "home": "New Orleans Pelicans",
-     "away": "Memphis Grizzlies",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Pelicans +3.5",
-       "odds": 1.94,
-       "stars": null,
-       "reason": "Entrambe al secondo match in due sere, ma New Orleans gioca in casa e Memphis ha diversi titolari acciaccati.",
-       "url": "https://pickdawgz.com/nba-picks/grizzlies-vs-pelicans-prediction-12-21-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 228.5",
-       "odds": 1.93,
-       "stars": 4,
-       "reason": "Calendario sfavorevole per entrambe, approccio difensivo atteso e trend favorevoli all'under.",
-       "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-memphis-grizzlies-nba-2026-12-21-2000/"
-      }
-     ],
-     "consensus": "Mercati diversi e compatibili: PickDawgz su Pelicans +3.5, Pickswise (4 stelle) su Under 228.5 (riquadro incoerente: 226.5/228.5); una gara a basso punteggio favorisce la sfavorita."
-    },
-    {
-     "start": "2026-12-22T01:00:00Z",
-     "comp": "NBA",
-     "home": "San Antonio Spurs",
-     "away": "Milwaukee Bucks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Spurs -15.5",
-       "odds": 1.93,
-       "stars": null,
-       "reason": "Soprattutto un fade dei Bucks, 7 sconfitte di fila e deboli in attacco e difesa; Spurs con voglia di rivincita.",
-       "url": "https://pickdawgz.com/nba-picks/bucks-vs-spurs-prediction-12-21-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 223.5",
-       "odds": 1.97,
-       "stars": 2,
-       "reason": "Bucks con pochi marcatori sani e al secondo match in due sere; Spurs senza due giocatori chiave.",
-       "url": "https://www.pickswise.com/nba/games/san-antonio-spurs-milwaukee-bucks-nba-2026-12-21-2000/"
-      }
-     ],
-     "consensus": "Mercati diversi e non in conflitto: PickDawgz su Spurs -15.5, Pickswise (2 stelle) su Under 223.5."
-    },
     {
      "start": "2026-12-22T03:00:00Z",
      "comp": "NBA",
@@ -563,9 +438,17 @@
        "stars": null,
        "reason": "Bucks 5-26 e con otto sconfitte di fila; l'autore ammette però che lo spread è ampio.",
        "url": "https://pickdawgz.com/nba-picks/timberwolves-vs-bucks-prediction-12-23-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 228.5",
+       "odds": 1.93,
+       "stars": 3,
+       "reason": "Bucks con 8 sconfitte di fila e difesa disorganizzata, Minnesota gioca a ritmo alto: attese molte azioni e punti.",
+       "url": "https://www.pickswise.com/nba/games/milwaukee-bucks-minnesota-timberwolves-nba-2026-12-23-2000/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz: Timberwolves -10.5; nell'articolo i titoletti sono invertiti rispetto al pick finale."
+     "consensus": "Mercati diversi ma compatibili: PickDawgz Timberwolves -10.5, Pickswise Over 228.5; entrambi si aspettano una serata offensiva di Minnesota contro una difesa Bucks in crisi."
     },
     {
      "start": "2026-12-24T01:00:00Z",
@@ -597,9 +480,17 @@
        "stars": null,
        "reason": "Toronto poco affidabile tra infortuni e difesa debole; Memphis in casa, più riposata, a novembre vinse di 16 a Toronto.",
        "url": "https://pickdawgz.com/nba-picks/raptors-vs-grizzlies-prediction-12-23-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Grizzlies -6.5",
+       "odds": 1.95,
+       "stars": 3,
+       "reason": "Toronto alla seconda gara di un back-to-back (3ª in 4 notti) e senza Scottie Barnes; Memphis più riposata.",
+       "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-toronto-raptors-nba-2026-12-23-2000/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz: Grizzlies -7.5."
+     "consensus": "PickDawgz (Grizzlies -7.5) e Pickswise (Grizzlies -6.5) concordano su Memphis contro lo spread; linee diverse di un punto."
     },
     {
      "start": "2026-12-24T02:00:00Z",
@@ -1057,73 +948,7 @@
      "note": "nessuna partita NFL fino al 25/12 (Week 17)"
     }
    },
-   "games": [
-    {
-     "start": "2026-12-22T01:15:00Z",
-     "comp": "NFL – Week 15",
-     "home": "Kansas City Chiefs",
-     "away": "New England Patriots",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Patriots +10.5",
-       "odds": 1.92,
-       "stars": null,
-       "reason": "Attacco dei Chiefs rallentato e Mahomes con diversi intercetti; la difesa dei Patriots tiene le gare vicine. Pick condizionato alla presenza di DeVito.",
-       "url": "https://pickdawgz.com/nfl-picks/patriots-vs-chiefs-prediction-12-21-2026-todays-nfl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Chiefs -10.5",
-       "odds": 1.91,
-       "stars": 3,
-       "reason": "Attacco dei Patriots debole (DeVito acciaccato, corse inefficaci) contro una difesa di KC in forma: Chiefs favoriti a coprire.",
-       "url": "https://www.pickswise.com/nfl/games/kansas-city-chiefs-new-england-patriots-nfl-2026-12-21-2015/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 38.5",
-       "odds": 1.93,
-       "stars": 5,
-       "reason": "Best bet: l'attacco limitato di New England dovrebbe tenere basso il punteggio anche se i Chiefs segnano bene.",
-       "url": "https://www.pickswise.com/nfl/games/kansas-city-chiefs-new-england-patriots-nfl-2026-12-21-2015/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Over 37",
-       "odds": null,
-       "stars": null,
-       "reason": "Modello SportsLine (10.000 simulazioni): va sull'Over 37; nessun motivo specifico sulla partita, lato spread a pagamento.",
-       "url": "https://www.sportsline.com/insiders/patriots-vs-chiefs-odds-line-time-proven-computer-model-reveals-picks-for-2026-nfl-week-15-monday-night-football-matchup/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Chiefs -10.5",
-       "odds": null,
-       "stars": null,
-       "reason": "Larry Hartstein (SportsLine): difesa KC tra le migliori (16,6 punti concessi); attacco NE fermo a 3,3 yard/gioco, DeVito acciaccato.",
-       "url": "https://www.cbssports.com/betting/news/chiefs-vs-patriots-prediction-odds-betting-preview-start-time-monday-night-football-picks-best-bets/"
-      },
-      {
-       "src": "cbs",
-       "pick": "5 su 7 esperti: Chiefs -10.5",
-       "odds": null,
-       "stars": null,
-       "reason": "Maggioranza degli esperti CBS contro lo spread (Week 15) sui Chiefs; 2 esperti scelgono i Patriots.",
-       "url": "https://www.cbssports.com/nfl/picks/experts/against-the-spread/15/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Patriots +10.5",
-       "odds": 1.92,
-       "stars": null,
-       "reason": "Modello SportsLine (articolo del 21/12 pomeriggio): non vede una vittoria larga dei Chiefs, Patriots coprono nel 53% delle simulazioni.",
-       "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-chiefs-on-mnf-kings-vs-magic-and-more/"
-      }
-     ],
-     "consensus": "Spread diviso: Pickswise, Hartstein (SportsLine) e 5 esperti CBS su 7 con Chiefs -10.5; PickDawgz e il modello SportsLine (articolo più recente) su Patriots +10.5. Totale: Pickswise Under 38.5 (5 stelle) contro modello SportsLine Over 37. Record e percentuali SportsLine non verificabili."
-    }
-   ]
+   "games": []
   }
  }
 }
