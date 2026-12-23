@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-23T13:15:05Z",
+ "updatedAt": "2026-12-23T14:15:10Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 10,
-     "note": "10 partite del 23/12 (Pistons-Hawks, Spurs-Nets, Rockets-76ers senza articolo)"
+     "note": "10 partite del 23/12 (Pistons-Hawks, Spurs-Nets, Rockets-76ers senza articolo); elenco ricontrollato, nessun nuovo articolo"
     },
     "pickswise": {
      "status": "ok",
      "count": 8,
-     "note": "8 partite del 23/12 (aggiunti Grizzlies -6.5 e Over 228.5 Timberwolves-Bucks); nessun pick per Rockets-76ers, Thunder-Pelicans, Pacers-Suns, Warriors-Clippers, Blazers-Celtics"
+     "note": "8 partite del 23/12 (linee aggiornate: Jazz +7.5, Grizzlies -7); nessun pick per Rockets-76ers, Thunder-Pelicans, Pacers-Suns, Warriors-Clippers, Blazers-Celtics"
     },
     "cbs": {
      "status": "ok",
@@ -275,7 +275,7 @@
       {
        "src": "pickswise",
        "pick": "Hawks -1.5",
-       "odds": 1.91,
+       "odds": 1.96,
        "stars": 3,
        "reason": "Atlanta più riposata; Detroit alla terza partita in quattro notti con trasferta, e i Hawks l'hanno battuta di 10 il mese scorso.",
        "url": "https://www.pickswise.com/nba/games/atlanta-hawks-detroit-pistons-nba-2026-12-23-1900/picks/"
@@ -325,7 +325,7 @@
       {
        "src": "pickswise",
        "pick": "Nets +11.5",
-       "odds": 1.91,
+       "odds": 1.89,
        "stars": 3,
        "reason": "Spurs forse con la testa al match di Natale coi Knicks e minuti limitati per Wembanyama; Nets con rientri e tanti punti di vantaggio.",
        "url": "https://www.pickswise.com/nba/games/brooklyn-nets-san-antonio-spurs-nba-2026-12-23-1930/picks/"
@@ -349,14 +349,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Jazz +8.5",
-       "odds": 1.96,
+       "pick": "Jazz +7.5",
+       "odds": 1.97,
        "stars": 3,
        "reason": "Utah viene da 5 sconfitte ma è quasi al completo; i Knicks hanno chiuso un lungo viaggio 3-3.",
        "url": "https://www.pickswise.com/nba/games/new-york-knicks-utah-jazz-nba-2026-12-23-1930/picks/"
       }
      ],
-     "consensus": "Accordo pieno: entrambe le fonti sui Jazz +8.5 (Pickswise mostra anche +7.5 nella scheda, linea non chiarissima)."
+     "consensus": "Accordo sui Jazz contro lo spread: PickDawgz +8.5, Pickswise +7.5 (la scheda Pickswise mostra anche +8.5/+6.5, linea non coerente)."
     },
     {
      "start": "2026-12-24T00:30:00Z",
@@ -375,7 +375,7 @@
       {
        "src": "pickswise",
        "pick": "Over 237.5",
-       "odds": 1.93,
+       "odds": 1.94,
        "stars": 4,
        "reason": "Due squadre veloci e offensive, Miami prima per punti segnati; la gara di lunedì ha superato quota 250.",
        "url": "https://www.pickswise.com/nba/games/miami-heat-chicago-bulls-nba-2026-12-23-1930/picks/"
@@ -483,14 +483,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Grizzlies -6.5",
-       "odds": 1.95,
+       "pick": "Grizzlies -7",
+       "odds": 1.92,
        "stars": 3,
        "reason": "Toronto alla seconda gara di un back-to-back (3ª in 4 notti) e senza Scottie Barnes; Memphis più riposata.",
        "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-toronto-raptors-nba-2026-12-23-2000/picks/"
       }
      ],
-     "consensus": "PickDawgz (Grizzlies -7.5) e Pickswise (Grizzlies -6.5) concordano su Memphis contro lo spread; linee diverse di un punto."
+     "consensus": "PickDawgz (Grizzlies -7.5) e Pickswise (Grizzlies -7) concordano su Memphis contro lo spread; linee leggermente diverse."
     },
     {
      "start": "2026-12-24T02:00:00Z",
@@ -547,31 +547,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-22T02:00:00Z",
-     "comp": "NHL",
-     "home": "Vancouver Canucks",
-     "away": "Utah Mammoth",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Mammoth -1.5",
-       "odds": 1.89,
-       "stars": null,
-       "reason": "Vancouver non vince in casa e perde spesso nettamente; Utah gioca meglio in trasferta e ha attacco sufficiente.",
-       "url": "https://pickdawgz.com/nhl-picks/mammoth-vs-canucks-prediction-12-21-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Mammoth -1.5",
-       "odds": 1.87,
-       "stars": 4,
-       "reason": "Utah è 6-2-2 nelle ultime 10; Vancouver concede 4,32 gol a partita.",
-       "url": "https://www.pickswise.com/nhl/games/vancouver-canucks-utah-mammoth-nhl-2026-12-21-2100/picks/"
-      }
-     ],
-     "consensus": "Accordo su Utah con -1.5 (puck line; Pickswise 4 stelle). Articolo PickDawgz incoerente: il testo consiglia la moneyline (-278), il box finale la puck line -1.5."
-    },
     {
      "start": "2026-12-22T03:00:00Z",
      "comp": "NHL",
