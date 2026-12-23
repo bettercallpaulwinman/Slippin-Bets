@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-23T21:09:41Z",
+ "updatedAt": "2026-12-23T22:09:25Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 15,
-     "note": "15 articoli del 23/12 (nessuna variazione in questo giro)"
+     "note": "15 articoli del 23/12 (nessuna variazione)"
     },
     "pickswise": {
      "status": "ok",
      "count": 15,
-     "note": "15 partite del 23/12 (aggiornate linee/quote: Over 224.5 Cavs-Wizards, Over 236.5 Bulls-Heat, Over 227.5 Wolves-Bucks, Thunder -2.5, Kings +250, quote prop Tatum e Kessler)"
+     "note": "15 partite del 23/12 (aggiornate linee/quote: Over 226.5 Cavs-Wizards, Pacers +1.5, Kings +221, quote Rockets, Thunder e Over Wolves-Bucks)"
     },
     "cbs": {
      "status": "ok",
@@ -265,14 +265,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Over 224.5",
-       "odds": 1.92,
+       "pick": "Over 226.5",
+       "odds": 1.95,
        "stars": 3,
        "reason": "Wizards in back-to-back e con difesa che concede molto; gli ultimi quattro incroci a Washington sono finiti Over.",
        "url": "https://www.pickswise.com/nba/games/washington-wizards-cleveland-cavaliers-nba-2026-12-23-1900/picks/"
       }
      ],
-     "consensus": "PickDawgz punta sui Cavaliers -7.5 e Pickswise sull'Over 224.5: mercati diversi ma compatibili (entrambi vedono i Wizards stanchi e in difficoltà difensiva)."
+     "consensus": "PickDawgz punta sui Cavaliers -7.5 e Pickswise sull'Over 226.5: mercati diversi ma compatibili (entrambi vedono i Wizards stanchi e in difficoltà difensiva)."
     },
     {
      "start": "2026-12-24T00:30:00Z",
@@ -415,7 +415,7 @@
       {
        "src": "pickswise",
        "pick": "Rockets -5.5",
-       "odds": 1.93,
+       "odds": 1.91,
        "stars": 4,
        "reason": "Embiid di nuovo assente e attacco dei 76ers in difficoltà.",
        "url": "https://www.pickswise.com/nba/games/philadelphia-76ers-houston-rockets-nba-2026-12-23-1930/picks/"
@@ -465,7 +465,7 @@
       {
        "src": "pickswise",
        "pick": "Over 227.5",
-       "odds": 1.91,
+       "odds": 1.95,
        "stars": 3,
        "reason": "Bucks con 8 sconfitte di fila e difesa disorganizzata, Minnesota gioca a ritmo alto: attese molte azioni e punti.",
        "url": "https://www.pickswise.com/nba/games/milwaukee-bucks-minnesota-timberwolves-nba-2026-12-23-2000/picks/"
@@ -490,7 +490,7 @@
       {
        "src": "pickswise",
        "pick": "Thunder -2.5",
-       "odds": 1.96,
+       "odds": 1.95,
        "stars": 3,
        "reason": "Difesa e reparto lunghi di Oklahoma City ritenuti sufficienti per vincere in trasferta nonostante gli infortuni.",
        "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-oklahoma-city-thunder-nba-2026-12-23-2000/picks/"
@@ -514,14 +514,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Pacers +2.5",
-       "odds": 1.9,
+       "pick": "Pacers +1.5",
+       "odds": 1.95,
        "stars": 3,
        "reason": "Phoenix 5-10 contro lo spread in casa; Indiana ha vinto 6 delle ultime 9 anche senza Haliburton.",
        "url": "https://www.pickswise.com/nba/games/phoenix-suns-indiana-pacers-nba-2026-12-23-2100/picks/"
       }
      ],
-     "consensus": "Disaccordo: PickDawgz Suns -3.5 (5 vittorie di fila), Pickswise Pacers +2.5 (Suns scarsi ATS in casa)."
+     "consensus": "Disaccordo: PickDawgz Suns -3.5 (5 vittorie di fila), Pickswise Pacers +1.5 (Suns scarsi ATS in casa)."
     },
     {
      "start": "2026-12-24T03:00:00Z",
@@ -573,13 +573,13 @@
       {
        "src": "pickswise",
        "pick": "Kings vincente",
-       "odds": 3.5,
+       "odds": 3.21,
        "stars": 2,
        "reason": "Dallas alla seconda sera di un back-to-back, senza Kyrie Irving e P.J. Washington; Kings sfavoriti ma riposati.",
        "url": "https://www.pickswise.com/nba/games/sacramento-kings-dallas-mavericks-nba-2026-12-23-2200/"
       }
      ],
-     "consensus": "Disaccordo netto: PickDawgz su Mavericks -5.5, Pickswise (2 stelle) sui Kings vincenti (+250) per il back-to-back di Dallas."
+     "consensus": "Disaccordo netto: PickDawgz su Mavericks -5.5, Pickswise (2 stelle) sui Kings vincenti (+221) per il back-to-back di Dallas."
     },
     {
      "start": "2026-12-24T03:30:00Z",
