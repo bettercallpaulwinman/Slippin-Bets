@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-23T22:09:25Z",
+ "updatedAt": "2026-12-24T11:11:08Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 15,
-     "note": "15 articoli del 23/12 (nessuna variazione)"
+     "count": 0,
+     "note": "nessuna partita NBA il 24/12; le prime di Natale (dalle 18:00 ora italiana del 25/12) sono fuori finestra"
     },
     "pickswise": {
      "status": "ok",
-     "count": 15,
-     "note": "15 partite del 23/12 (aggiornate linee/quote: Over 226.5 Cavs-Wizards, Pacers +1.5, Kings +221, quote Rockets, Thunder e Over Wolves-Bucks)"
+     "count": 0,
+     "note": "nessuna partita NBA il 24/12; le prime di Natale (dalle 18:00 ora italiana del 25/12) sono fuori finestra"
     },
     "cbs": {
      "status": "ok",
-     "count": 3,
-     "note": "solo prop gratuite del modello SportsLine già presenti; pick degli esperti a pagamento, nessun nuovo articolo gratuito del 23/12 trovato"
+     "count": 0,
+     "note": "nessuna partita NBA il 24/12; expert-picks a pagamento"
     }
    },
    "games": [
@@ -956,21 +956,87 @@
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 0,
-     "note": "nessuna partita NFL fino al 25/12 (Week 17)"
+     "count": 1,
+     "note": "Texans-Eagles (Week 16, 24/12)"
     },
     "pickswise": {
      "status": "ok",
-     "count": 0,
-     "note": "nessuna partita NFL fino al 25/12 (Week 17)"
+     "count": 4,
+     "note": "pagina partita rifiutata, pick presi dalla pagina elenco NFL"
     },
     "cbs": {
      "status": "ok",
-     "count": 0,
-     "note": "nessuna partita NFL fino al 25/12 (Week 17)"
+     "count": 2,
+     "note": "modello SportsLine (articolo gratuito) + maggioranza esperti ATS Week 16"
     }
    },
-   "games": []
+   "games": [
+    {
+     "start": "2026-12-25T01:15:00Z",
+     "comp": "NFL – Week 16",
+     "home": "Philadelphia Eagles",
+     "away": "Houston Texans",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Eagles +7",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Spot contrarian: casa sfavorita con totale basso, Texans con tre sconfitte di misura di fila; due 'sistemi' storici ATS citati a favore.",
+       "url": "https://pickdawgz.com/nfl-picks/texans-vs-eagles-prediction-12-24-2026-todays-nfl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Eagles +7",
+       "odds": 1.99,
+       "stars": 5,
+       "reason": "Best Bet: Eagles in casa con un giorno di riposo in più; Houston non dovrebbe dare un touchdown in trasferta.",
+       "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 35.5",
+       "odds": 1.94,
+       "stars": 3,
+       "reason": "Difesa dei Texans ancora solida e pioggia forte prevista. Titolo 36.5, quota riferita a 35.5.",
+       "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Woody Marks Over 38.5 yard su corsa (prop)",
+       "odds": 1.88,
+       "stars": 3,
+       "reason": "Sopra questa linea in tutte le gare con 9+ portate; Eagles deboli contro le corse in casa.",
+       "url": "https://www.pickswise.com/nfl/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Makai Lemon Over 27.5 yard ricevute (prop)",
+       "odds": 1.91,
+       "stars": 3,
+       "reason": "4+ ricezioni in 4 delle ultime 5 partite; linea giudicata bassa. Linee incoerenti sulla pagina (26.5-28.5).",
+       "url": "https://www.pickswise.com/nfl/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Over 36.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Modello SportsLine: proiezione di 41 punti totali, Over nel 57% delle simulazioni; lato dello spread a pagamento.",
+       "url": "https://www.cbssports.com/betting/news/texans-eagles-prediction-odds-time-nfl-week-16-thursday-night-football-picks-bets/"
+      },
+      {
+       "src": "cbs",
+       "pick": "4 su 5 esperti: Eagles +7",
+       "odds": null,
+       "stars": null,
+       "reason": "Esperti CBS contro lo spread (Week 16): Wilson, Breech, Sullivan e Richard su Philadelphia, Eisenberg su Houston -7.",
+       "url": "https://www.cbssports.com/nfl/picks/experts/"
+      }
+     ],
+     "consensus": "Forte accordo su Eagles +7 (PickDawgz, Pickswise 5 stelle, 4 su 5 esperti CBS). Sul totale disaccordo: Pickswise Under 35.5, modello SportsLine Over 36.5. PickDawgz cita totale 36.5 nel testo ma 35.5 in tabella; i suoi 'sistemi' (46-28-2 e 23-11-2 ATS) non sono verificabili."
+    }
+   ]
   }
  }
 }
