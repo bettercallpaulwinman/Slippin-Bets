@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T17:09:55Z",
+ "updatedAt": "2026-12-24T20:14:17Z",
  "sports": {
   "nba": {
    "sources": {
@@ -467,12 +467,12 @@
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "pagina partita letta; rating Max/Medium/Fair convertiti in 5/3/2 stelle"
+     "note": "pagina partita riletta: spread ora +6.5 sulla maggior parte dei book; rating Max/Medium/Fair convertiti in 5/3/2 stelle"
     },
     "cbs": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "pagina esperti NFL gratuita letta (Week 16, 6 su 7 su Eagles +7); pick Over del modello SportsLine dal giro precedente"
+     "note": "pagina esperti NFL rifiutata da WebFetch in questo giro; mantenuti i pick del giro precedente (6 su 7 su Eagles +7, Over del modello SportsLine)"
     }
    },
    "games": [
@@ -508,10 +508,10 @@
       },
       {
        "src": "pickswise",
-       "pick": "Woody Marks Over 39.5 yard su corsa (prop)",
-       "odds": 1.92,
+       "pick": "Woody Marks Over 40.5 yard su corsa (prop)",
+       "odds": 1.89,
        "stars": 3,
-       "reason": "Eagles tra i peggiori in casa per yard su corsa concesse; Marks supera la linea quando ha 9+ portate. Linea DraftKings attuale.",
+       "reason": "Eagles tra i peggiori per yard su corsa concesse; Marks ha superato la linea in tutte le gare con 9+ portate. Linea DraftKings attuale (-112).",
        "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
       },
       {
@@ -535,7 +535,7 @@
        "pick": "Makai Lemon Over 28.5 yard ricevute (prop)",
        "odds": 1.91,
        "stars": 3,
-       "reason": "McKee dovrebbe cercare spesso il suo uomo dello slot; Lemon con 4+ ricezioni in 4 delle ultime 5 partite.",
+       "reason": "McKee dovrebbe cercare spesso lo slot; Lemon con 4+ ricezioni in 4 delle ultime 5. Pick a 28.5, ora DraftKings o27.5 (-112).",
        "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
       },
       {
