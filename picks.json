@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T13:15:04Z",
+ "updatedAt": "2026-12-24T15:14:17Z",
  "sports": {
   "nba": {
    "sources": {
@@ -496,75 +496,24 @@
      "note": "nessuna partita NHL fino al 26/12; expert-picks a pagamento"
     }
    },
-   "games": [
-    {
-     "start": "2026-12-23T02:30:00Z",
-     "comp": "NHL",
-     "home": "Anaheim Ducks",
-     "away": "Vegas Golden Knights",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Ducks vincente (moneyline)",
-       "odds": 1.95,
-       "stars": 3,
-       "reason": "Anaheim viene da due ko, ma Vegas gioca in back-to-back meno di 24 ore dopo la vittoria sui Hurricanes e può calare.",
-       "url": "https://www.pickswise.com/nhl/games/anaheim-ducks-vegas-golden-knights-nhl-2026-12-22-2130/picks/"
-      }
-     ],
-     "consensus": "Una sola fonte (Pickswise sui Ducks a quota pari). Orario dalla pagina Pickswise (21:30 ET)."
-    },
-    {
-     "start": "2026-12-23T02:40:00Z",
-     "comp": "NHL",
-     "home": "Seattle Kraken",
-     "away": "San Jose Sharks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Sharks vincente (moneyline)",
-       "odds": 1.87,
-       "stars": null,
-       "reason": "San Jose arriva da quattro vittorie di fila; Seattle ha perso tre di fila e sei delle ultime sette ed è stanca dopo una lunga trasferta.",
-       "url": "https://pickdawgz.com/nhl-picks/sharks-vs-kraken-prediction-12-22-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 6.5",
-       "odds": 1.8,
-       "stars": null,
-       "reason": "Entrambe le squadre concedono circa 3,7 gol a partita e a novembre lo scontro diretto ne ha prodotti sette.",
-       "url": "https://www.pickswise.com/nhl/news/nhl-best-bets-today-december-22-picks-predictions-including-kings-vs-wild/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Sharks vincente (moneyline)",
-       "odds": 1.8,
-       "stars": 5,
-       "reason": "San Jose è 6-1-1 nelle ultime, Seattle ha perso tre di fila concedendo molti gol.",
-       "url": "https://www.pickswise.com/nhl/games/seattle-kraken-san-jose-sharks-nhl-2026-12-22-2140/picks/"
-      }
-     ],
-     "consensus": "Accordo sugli Sharks vincenti tra PickDawgz e Pickswise (5 stelle, best bet, -130); Pickswise aggiunge Over 6.5. Quota PickDawgz incoerente (-115 titolo, -122 tabella)."
-    }
-   ]
+   "games": []
   },
   "nfl": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 1,
-     "note": "Texans-Eagles (Week 16, 24/12)"
+     "note": "Texans-Eagles (Week 16, 24/12): Eagles +7, invariato"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 6,
-     "note": "pick dalla pagina elenco NFL (pagina partita rifiutata); stelle ricavate dai livelli di fiducia Max/Medium/Fair"
+     "note": "pagina partita ed elenco NFL rifiutate da WebFetch in questo giro; mantenuti i 6 pick del giro precedente"
     },
     "cbs": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "modello SportsLine (articolo gratuito) + maggioranza esperti ATS Week 16"
+     "note": "pagina esperti NFL rifiutata da WebFetch e pick SportsLine a pagamento in questo giro; mantenuti i pick del giro precedente"
     }
    },
    "games": [
