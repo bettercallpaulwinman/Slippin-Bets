@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T20:14:17Z",
+ "updatedAt": "2026-12-24T21:14:21Z",
  "sports": {
   "nba": {
    "sources": {
@@ -465,14 +465,14 @@
      "note": "Texans-Eagles (Week 16, 24/12): Eagles +7 (-108), invariato"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 6,
-     "note": "pagina partita riletta: spread ora +6.5 sulla maggior parte dei book; rating Max/Medium/Fair convertiti in 5/3/2 stelle"
+     "note": "pagina partita rifiutata da WebFetch in questo giro; mantenuti i pick del giro precedente"
     },
     "cbs": {
-     "status": "error",
+     "status": "ok",
      "count": 2,
-     "note": "pagina esperti NFL rifiutata da WebFetch in questo giro; mantenuti i pick del giro precedente (6 su 7 su Eagles +7, Over del modello SportsLine)"
+     "note": "articolo esperti Week 16 conferma Eagles +7 (Dajani, Dubin); pagina esperti e articolo SportsLine non riletti, mantenuti i pick precedenti"
     }
    },
    "games": [
