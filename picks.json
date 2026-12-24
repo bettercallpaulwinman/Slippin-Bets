@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T16:14:15Z",
+ "updatedAt": "2026-12-24T17:09:55Z",
  "sports": {
   "nba": {
    "sources": {
@@ -470,9 +470,9 @@
      "note": "pagina partita letta; rating Max/Medium/Fair convertiti in 5/3/2 stelle"
     },
     "cbs": {
-     "status": "error",
+     "status": "ok",
      "count": 2,
-     "note": "pagina esperti NFL rifiutata da WebFetch; articolo SportsLine senza pick gratuito visibile; mantenuti i pick del giro precedente"
+     "note": "pagina esperti NFL gratuita letta (Week 16, 6 su 7 su Eagles +7); pick Over del modello SportsLine dal giro precedente"
     }
    },
    "games": [
@@ -508,35 +508,35 @@
       },
       {
        "src": "pickswise",
-       "pick": "Woody Marks Over 38.5 yard su corsa (prop)",
-       "odds": 1.88,
+       "pick": "Woody Marks Over 39.5 yard su corsa (prop)",
+       "odds": 1.92,
        "stars": 3,
-       "reason": "Carico di lavoro pesante atteso; Eagles tra i peggiori in casa per yard su corsa concesse. Linea/quota del giro precedente.",
-       "url": "https://www.pickswise.com/nfl/picks/"
+       "reason": "Eagles tra i peggiori in casa per yard su corsa concesse; Marks supera la linea quando ha 9+ portate. Linea DraftKings attuale.",
+       "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
       },
       {
        "src": "pickswise",
        "pick": "Makai Lemon segna un TD (anytime, prop)",
        "odds": 7.5,
        "stars": 2,
-       "reason": "Alternativa a quota più alta rispetto a DeVonta Smith (+270); quota del giro precedente, non indicata ora sulla pagina.",
-       "url": "https://www.pickswise.com/nfl/picks/"
+       "reason": "Rookie molto cercato in un attacco di riserve; alternativa a quota più alta rispetto a DeVonta Smith (+270).",
+       "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
       },
       {
        "src": "pickswise",
        "pick": "Woody Marks segna un TD (anytime, prop)",
-       "odds": 2.75,
+       "odds": 2.8,
        "stars": 3,
        "reason": "Ruolo più ampio per Marks con Montgomery assente, pioggia attesa e linea difensiva degli Eagles decimata.",
-       "url": "https://www.pickswise.com/nfl/picks/"
+       "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
       },
       {
        "src": "pickswise",
        "pick": "Makai Lemon Over 28.5 yard ricevute (prop)",
        "odds": 1.91,
        "stars": 3,
-       "reason": "Lemon in crescita e molti target attesi in una gara sotto la pioggia; quota del giro precedente (non indicata ora).",
-       "url": "https://www.pickswise.com/nfl/picks/"
+       "reason": "McKee dovrebbe cercare spesso il suo uomo dello slot; Lemon con 4+ ricezioni in 4 delle ultime 5 partite.",
+       "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
       },
       {
        "src": "cbs",
@@ -548,14 +548,14 @@
       },
       {
        "src": "cbs",
-       "pick": "4 su 5 esperti: Eagles +7",
+       "pick": "6 su 7 esperti: Eagles +7",
        "odds": null,
        "stars": null,
-       "reason": "Esperti CBS contro lo spread (Week 16): Wilson, Breech, Sullivan e Richard su Philadelphia, Eisenberg su Houston -7.",
+       "reason": "Esperti CBS contro lo spread (Week 16): 6 su Philadelphia +7 (tra cui Dubin, Wilson, Breech, Sullivan, Eisenberg), solo Richard su Houston -7.",
        "url": "https://www.cbssports.com/nfl/picks/experts/"
       }
      ],
-     "consensus": "Forte accordo su Eagles +7 (PickDawgz, Pickswise Best Bet, 4 su 5 esperti CBS); SportsLine indica ora Houston -6.5, quindi verificare la linea. Sul totale disaccordo: Pickswise Under 36.5, modello SportsLine Over 36.5 (giro precedente) con totale di mercato sceso a 35.5. I prop TD su Marks presuppongono Texans dominanti, in tensione con Eagles +7. PickDawgz incoerente sul totale (36.5 nel testo, 35.5 in tabella); i suoi 'sistemi' ATS non sono verificabili."
+     "consensus": "Forte accordo su Eagles +7 (PickDawgz, Pickswise Best Bet, 6 su 7 esperti CBS); alcuni book offrono ora solo +6.5, verificare la linea. Sul totale disaccordo: Pickswise Under 36.5, modello SportsLine Over 36.5 (giro precedente) con totale di mercato sceso a 35-35.5. I prop TD su Marks presuppongono Texans offensivamente efficaci, in tensione con Eagles +7. PickDawgz incoerente sul totale (36.5 nel testo, 35.5 in tabella); i suoi 'sistemi' ATS non sono verificabili."
     }
    ]
   }
