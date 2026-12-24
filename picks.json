@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T21:14:21Z",
+ "updatedAt": "2026-12-24T22:09:29Z",
  "sports": {
   "nba": {
    "sources": {
@@ -465,14 +465,14 @@
      "note": "Texans-Eagles (Week 16, 24/12): Eagles +7 (-108), invariato"
     },
     "pickswise": {
-     "status": "error",
+     "status": "ok",
      "count": 6,
-     "note": "pagina partita rifiutata da WebFetch in questo giro; mantenuti i pick del giro precedente"
+     "note": "pagina partita riletta: stessi 6 pick; stelle derivate dai livelli di fiducia (Max=5, Medium=3, Fair=2)"
     },
     "cbs": {
      "status": "ok",
      "count": 2,
-     "note": "articolo esperti Week 16 conferma Eagles +7 (Dajani, Dubin); pagina esperti e articolo SportsLine non riletti, mantenuti i pick precedenti"
+     "note": "pick precedenti mantenuti (6 su 7 esperti Eagles +7, modello SportsLine Over 36.5); gli articoli CBS trovati in questo giro riportano linee di un'altra partita (PHI -13.5, totale 46) e sono stati ignorati"
     }
    },
    "games": [
@@ -525,9 +525,9 @@
       {
        "src": "pickswise",
        "pick": "Woody Marks segna un TD (anytime, prop)",
-       "odds": 2.8,
+       "odds": 2.75,
        "stars": 3,
-       "reason": "Ruolo più ampio per Marks con Montgomery assente, pioggia attesa e linea difensiva degli Eagles decimata.",
+       "reason": "Ruolo più ampio per Marks con Montgomery assente, pioggia attesa e linea difensiva degli Eagles decimata. Quota ora +175.",
        "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
       },
       {
