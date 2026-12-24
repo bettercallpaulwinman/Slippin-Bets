@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:08:48Z",
+ "updatedAt": "2026-12-24T13:15:04Z",
  "sports": {
   "nba": {
    "sources": {
@@ -20,63 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-23T01:00:00Z",
-     "comp": "NBA",
-     "home": "Oklahoma City Thunder",
-     "away": "Detroit Pistons",
-     "picks": [
-      {
-       "src": "cbs",
-       "pick": "Topic Under 12.5 punti+assist+rimbalzi (prop)",
-       "odds": 1.88,
-       "stars": null,
-       "reason": "Modello SportsLine: proiezione di 8.8, molto sotto la linea.",
-       "url": "https://www.cbssports.com/nba/picks/prop-bets/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Hartenstein Over 11.5 rimbalzi (prop)",
-       "odds": 1.94,
-       "stars": null,
-       "reason": "Esperto CBS (Mike Barner): ~30 minuti con OKC incompleta, 12+ rimbalzi in 6 delle ultime 8; Detroit senza Duren.",
-       "url": "https://www.cbssports.com/nba/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Mara Over 11.5 punti (prop)",
-       "odds": 1.79,
-       "stars": null,
-       "reason": "Esperto CBS Larry Hartstein: senza Holmgren (OKC) e Duren (DET) Mara dovrebbe giocare 25-30 minuti.",
-       "url": "https://www.cbssports.com/nba/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Thunder -2.5",
-       "odds": 1.92,
-       "stars": null,
-       "reason": "Thunder 4-1 nelle ultime cinque e 8-4 in casa; Pistons 1-4 di recente, con infortuni e difesa in calo.",
-       "url": "https://pickdawgz.com/nba-picks/pistons-vs-thunder-prediction-12-22-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Thunder -2.5",
-       "odds": 1.87,
-       "stars": null,
-       "reason": "OKC ha vinto 4 delle ultime 5 e Detroit non vince a Oklahoma City dal 2022; assenti Mitchell (OKC) e Cunningham (DET).",
-       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-22-picks-predictions/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 218.5",
-       "odds": 1.91,
-       "stars": 3,
-       "reason": "OKC ha visto l'Over in 14 delle ultime 17 gare e concede molte triple; le ultime 5 di Detroit sono tutte finite sopra.",
-       "url": "https://www.pickswise.com/nba/games/oklahoma-city-thunder-detroit-pistons-nba-2026-12-22-2000/picks/"
-      }
-     ],
-     "consensus": "Accordo sullo spread: PickDawgz e Pickswise (articolo best bets) su Thunder -2.5; la pagina Pickswise aggiunge Over 218.5 (linea scesa da 219.5). CBS solo prop."
-    },
     {
      "start": "2026-12-23T03:30:00Z",
      "comp": "NBA",
@@ -555,89 +498,6 @@
    },
    "games": [
     {
-     "start": "2026-12-23T01:00:00Z",
-     "comp": "NHL",
-     "home": "Dallas Stars",
-     "away": "Calgary Flames",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Stars -1.5 (puck line)",
-       "odds": 2.2,
-       "stars": null,
-       "reason": "Calgary ha perso quattro di fila, ha l'attacco più debole della lega e fatica in trasferta; Dallas solida in difesa e in inferiorità.",
-       "url": "https://pickdawgz.com/nhl-picks/flames-vs-stars-prediction-12-22-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Stars vincente (3-Way, solo tempi regolamentari)",
-       "odds": 1.71,
-       "stars": 3,
-       "reason": "Calgary è 7-11-3 in trasferta e ultima in NHL per gol segnati fuori casa (2.14).",
-       "url": "https://www.pickswise.com/nhl/games/dallas-stars-calgary-flames-nhl-2026-12-22-2000/picks/"
-      }
-     ],
-     "consensus": "Accordo sui Stars: PickDawgz sulla puck line -1.5, Pickswise nel 3-Way (vale solo nei tempi regolamentari). Quota moneyline PickDawgz incoerente tra testo e tabella."
-    },
-    {
-     "start": "2026-12-23T01:00:00Z",
-     "comp": "NHL",
-     "home": "Minnesota Wild",
-     "away": "Los Angeles Kings",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Wild vincente (moneyline)",
-       "odds": 1.54,
-       "stars": null,
-       "reason": "Minnesota forte in casa e solida in difesa; i Kings rendono meglio in trasferta ma restano inferiori.",
-       "url": "https://pickdawgz.com/nhl-picks/kings-vs-wild-prediction-12-22-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Wild vincente (3-Way, solo tempi regolamentari)",
-       "odds": 1.91,
-       "stars": 4,
-       "reason": "Minnesota forte in casa (10-2-4) e con Kaprizov di nuovo disponibile: è la squadra migliore.",
-       "url": "https://www.pickswise.com/nhl/games/minnesota-wild-los-angeles-kings-nhl-2026-12-22-2000/picks/"
-      }
-     ],
-     "consensus": "Accordo sui Wild: PickDawgz in moneyline (-185 nel titolo, -192 in tabella) e Pickswise nel 3-Way, che vale solo nei tempi regolamentari."
-    },
-    {
-     "start": "2026-12-23T01:00:00Z",
-     "comp": "NHL",
-     "home": "Nashville Predators",
-     "away": "Winnipeg Jets",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Predators vincente (moneyline)",
-       "odds": 1.63,
-       "stars": 3,
-       "reason": "Nashville è in piena corsa playoff nella Central Division e ha bisogno di vincere in casa.",
-       "url": "https://www.pickswise.com/nhl/games/nashville-predators-winnipeg-jets-nhl-2026-12-22-2000/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Predators vincente (moneyline)",
-       "odds": 1.68,
-       "stars": null,
-       "reason": "Matt Severance (CBS): Nashville al completo e con 4 vittorie nelle ultime 5; ancora meglio se Kyle Connor non gioca.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Predators vincente (moneyline)",
-       "odds": 1.65,
-       "stars": null,
-       "reason": "Nashville in forma, con il miglior penalty kill della lega contro un'inferiorità numerica dei Jets tra le peggiori dieci.",
-       "url": "https://pickdawgz.com/nhl-picks/jets-vs-predators-prediction-12-22-2026-todays-nhl-picks/"
-      }
-     ],
-     "consensus": "Accordo pieno: PickDawgz, Pickswise ed esperto CBS scelgono i Predators vincenti, con quote tra -148 e -170 (rilevate in orari diversi)."
-    },
-    {
      "start": "2026-12-23T02:30:00Z",
      "comp": "NHL",
      "home": "Anaheim Ducks",
@@ -698,8 +558,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 4,
-     "note": "pagina partita rifiutata, pick presi dalla pagina elenco NFL"
+     "count": 6,
+     "note": "pick dalla pagina elenco NFL (pagina partita rifiutata); stelle ricavate dai livelli di fiducia Max/Medium/Fair"
     },
     "cbs": {
      "status": "ok",
@@ -748,6 +608,22 @@
       },
       {
        "src": "pickswise",
+       "pick": "Makai Lemon segna un TD (anytime, prop)",
+       "odds": 7.5,
+       "stars": 2,
+       "reason": "Scommessa a quota alta sul rookie dei Texans, sempre più coinvolto nel gioco offensivo.",
+       "url": "https://www.pickswise.com/nfl/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Woody Marks segna un TD (anytime, prop)",
+       "odds": 2.8,
+       "stars": 3,
+       "reason": "Texans favoriti di un touchdown, pioggia forte attesa e linea difensiva degli Eagles con infortuni.",
+       "url": "https://www.pickswise.com/nfl/picks/"
+      },
+      {
+       "src": "pickswise",
        "pick": "Makai Lemon Over 27.5 yard ricevute (prop)",
        "odds": 1.91,
        "stars": 3,
@@ -771,7 +647,7 @@
        "url": "https://www.cbssports.com/nfl/picks/experts/"
       }
      ],
-     "consensus": "Forte accordo su Eagles +7 (PickDawgz, Pickswise 5 stelle, 4 su 5 esperti CBS). Sul totale disaccordo: Pickswise Under 35.5, modello SportsLine Over 36.5. PickDawgz cita totale 36.5 nel testo ma 35.5 in tabella; i suoi 'sistemi' (46-28-2 e 23-11-2 ATS) non sono verificabili."
+     "consensus": "Forte accordo su Eagles +7 (PickDawgz, Pickswise 5 stelle, 4 su 5 esperti CBS). Sul totale disaccordo: Pickswise Under 35.5, modello SportsLine Over 36.5; i prop TD di Pickswise su Marks si basano su Texans favoriti, in tensione con il loro Eagles +7. PickDawgz cita totale 36.5 nel testo ma 35.5 in tabella; i suoi 'sistemi' (46-28-2 e 23-11-2 ATS) non sono verificabili."
     }
    ]
   }
