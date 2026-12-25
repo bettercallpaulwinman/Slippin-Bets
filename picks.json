@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T14:13:57Z",
+ "updatedAt": "2026-12-25T15:09:08Z",
  "sports": {
   "nba": {
    "sources": {
@@ -20,64 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-24T03:00:00Z",
-     "comp": "NBA",
-     "home": "Los Angeles Lakers",
-     "away": "Denver Nuggets",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Lakers -4.5",
-       "odds": 1.87,
-       "stars": null,
-       "reason": "Denver con roster logoro e difesa debole; Lakers 10-3 in casa.",
-       "url": "https://pickdawgz.com/nba-picks/nuggets-vs-lakers-prediction-12-23-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Lakers -3.5",
-       "odds": 1.93,
-       "stars": 3,
-       "reason": "Doncic rientrato e Lakers con cinque vittorie di fila; Denver reduce da una gara con minuti ridotti ai titolari.",
-       "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-denver-nuggets-nba-2026-12-23-2200/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Walker Kessler Over 11.5 rimbalzi (prop)",
-       "odds": 2.3,
-       "stars": 3,
-       "reason": "Prop aggiuntiva indicata da Pickswise nella tabella dei pick; analisi dettagliata non letta.",
-       "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-denver-nuggets-nba-2026-12-23-2200/picks/"
-      }
-     ],
-     "consensus": "Accordo sui Lakers contro lo spread: PickDawgz -4.5, Pickswise (3 stelle) -3.5 (linea scesa da -4.5)."
-    },
-    {
-     "start": "2026-12-24T03:00:00Z",
-     "comp": "NBA",
-     "home": "Sacramento Kings",
-     "away": "Dallas Mavericks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Mavericks -5.5",
-       "odds": 1.91,
-       "stars": null,
-       "reason": "Kings 4-24 e mal gestiti in attacco e difesa; Dallas cerca rivincita dopo la sconfitta di novembre.",
-       "url": "https://pickdawgz.com/nba-picks/mavericks-vs-kings-prediction-12-23-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Kings vincente",
-       "odds": 3.21,
-       "stars": 2,
-       "reason": "Dallas alla seconda sera di un back-to-back, senza Kyrie Irving e P.J. Washington; Kings sfavoriti ma riposati.",
-       "url": "https://www.pickswise.com/nba/games/sacramento-kings-dallas-mavericks-nba-2026-12-23-2200/picks/"
-      }
-     ],
-     "consensus": "Disaccordo netto: PickDawgz su Mavericks -5.5, Pickswise (2 stelle) sui Kings vincenti (+221) per il back-to-back di Dallas."
-    },
     {
      "start": "2026-12-24T03:30:00Z",
      "comp": "NBA",
