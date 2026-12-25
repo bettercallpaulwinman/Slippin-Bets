@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-24T22:09:29Z",
+ "updatedAt": "2026-12-25T11:16:44Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 0,
-     "note": "nessuna partita NBA il 24/12; le prime di Natale (dalle 18:00 ora italiana del 25/12) sono fuori finestra"
+     "count": 5,
+     "note": "5 partite di Natale; per Spurs e Lakers la linea del pick non coincide con la tabella quote (quota omessa)"
     },
     "pickswise": {
      "status": "ok",
-     "count": 0,
-     "note": "nessuna partita NBA il 24/12; le prime di Natale (dalle 18:00 ora italiana del 25/12) sono fuori finestra"
+     "count": 9,
+     "note": "5 pick con stelle dalla pagina NBA + best bet dell'articolo di Natale (senza stelle)"
     },
     "cbs": {
      "status": "ok",
-     "count": 0,
-     "note": "nessuna partita NBA il 24/12; expert-picks a pagamento"
+     "count": 5,
+     "note": "modello SportsLine (articoli gratuiti, quote non indicate) e gambe della multipla di Natale; expert-picks a pagamento"
     }
    },
    "games": [
@@ -434,6 +434,203 @@
       }
      ],
      "consensus": "Accordo sui Warriors: PickDawgz -5.5, Pickswise -4.5 (3 stelle, 'Value Pick'); linee diverse di un punto."
+    },
+    {
+     "start": "2026-12-25T17:00:00Z",
+     "comp": "NBA",
+     "home": "New York Knicks",
+     "away": "San Antonio Spurs",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Spurs -4.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Linea corta: gli Spurs sono più costanti dei Knicks in calo.",
+       "url": "https://pickdawgz.com/nba-picks/spurs-vs-knicks-prediction-12-25-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Spurs -5.5",
+       "odds": 1.95,
+       "stars": 3,
+       "reason": "Spurs solidi in trasferta nella rivincita delle Finals.",
+       "url": "https://www.pickswise.com/nba/games/new-york-knicks-san-antonio-spurs-nba-2026-12-25-1200/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Towns Over 32.5 punti+rimbalzi (prop)",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Volume a rimbalzo di Towns e rientro di Brunson.",
+       "url": "https://www.pickswise.com/nba/news/nba-christmas-day-best-bets-picks-and-predictions-for-2026/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Over 214.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Modello SportsLine: attacco Spurs tra i migliori e Knicks forti da tre; pick sullo spread a pagamento.",
+       "url": "https://www.cbssports.com/betting/news/knicks-spurs-prediction-odds-time-2026-christmas-day-nba-picks/"
+      }
+     ],
+     "consensus": "PickDawgz e Pickswise d'accordo sugli Spurs (ma PickDawgz indica -4.5 mentre la sua tabella quote dà -5.5); CBS gioca l'Over e nella sua multipla prende i Knicks +10.5 alternativo; record del modello SportsLine non verificabili."
+    },
+    {
+     "start": "2026-12-25T19:30:00Z",
+     "comp": "NBA",
+     "home": "Boston Celtics",
+     "away": "Miami Heat",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Heat +6.5",
+       "odds": 1.89,
+       "stars": null,
+       "reason": "Spread troppo alto: prevista partita equilibrata fino alla fine.",
+       "url": "https://pickdawgz.com/nba-picks/heat-vs-celtics-prediction-12-25-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Heat +6.5",
+       "odds": 1.91,
+       "stars": 3,
+       "reason": "Margine troppo ampio nonostante la serie di vittorie dei Celtics.",
+       "url": "https://www.pickswise.com/nba/games/boston-celtics-miami-heat-nba-2026-12-25-1430/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 226.5",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Ritmo e tendenze offensive di entrambe le squadre.",
+       "url": "https://www.pickswise.com/nba/news/nba-christmas-day-best-bets-picks-and-predictions-for-2026/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Over 227.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Modello SportsLine: Miami prima per punti e ritmo, entrambe top 6 per rating offensivo.",
+       "url": "https://www.cbssports.com/betting/news/celtics-heat-prediction-odds-time-2026-christmas-day-nba-picks/"
+      }
+     ],
+     "consensus": "Accordo pieno PickDawgz e Pickswise su Heat +6.5; Pickswise (articolo) e CBS concordano sull'Over (226.5/227.5). Il testo PickDawgz vede i Celtics vincenti ma di poco; claim del modello SportsLine non verificabili."
+    },
+    {
+     "start": "2026-12-25T22:00:00Z",
+     "comp": "NBA",
+     "home": "Los Angeles Lakers",
+     "away": "Philadelphia 76ers",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Lakers -3.5",
+       "odds": null,
+       "stars": null,
+       "reason": "76ers in difficoltà (2-8 ATS nelle ultime 10), Lakers in casa e in cerca di rivincita.",
+       "url": "https://pickdawgz.com/nba-picks/76ers-vs-lakers-prediction-12-25-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "76ers vincente",
+       "odds": 1.89,
+       "stars": 4,
+       "reason": "Ritorno di LeBron a LA e contusione al quadricipite di Doncic.",
+       "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-philadelphia-76ers-nba-2026-12-25-1700/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "LeBron James almeno 2 triple (prop)",
+       "odds": 1.88,
+       "stars": null,
+       "reason": "Prop dall'articolo di Natale di Pickswise.",
+       "url": "https://www.pickswise.com/nba/news/nba-christmas-day-best-bets-picks-and-predictions-for-2026/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Over 223.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Il modello SportsLine proietta circa 231 punti totali; pick sullo spread a pagamento.",
+       "url": "https://www.cbssports.com/betting/news/lakers-76ers-prediction-odds-time-2026-nba-picks-christmas-day/"
+      }
+     ],
+     "consensus": "Disaccordo: PickDawgz sui Lakers -3.5 (la sua tabella quote mostra però Lakers +1.5), Pickswise (4 stelle) sui 76ers vincenti; CBS solo Over del modello."
+    },
+    {
+     "start": "2026-12-26T01:00:00Z",
+     "comp": "NBA",
+     "home": "Minnesota Timberwolves",
+     "away": "Oklahoma City Thunder",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Thunder +5.5",
+       "odds": 1.92,
+       "stars": null,
+       "reason": "Minnesota 2-8 ATS nelle ultime 10 e con infortuni: valore sui punti dei Thunder.",
+       "url": "https://pickdawgz.com/nba-picks/thunder-vs-timberwolves-prediction-12-25-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 223.5",
+       "odds": 1.92,
+       "stars": 4,
+       "reason": "Assenze nei Thunder e partita attesa ad alto punteggio.",
+       "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-oklahoma-city-thunder-nba-2026-12-25-2000/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Timberwolves -3.5",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Infortuni OKC, terza gara in quattro sere e buon tiro da tre di Minnesota.",
+       "url": "https://www.pickswise.com/nba/news/nba-christmas-day-best-bets-picks-and-predictions-for-2026/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Timberwolves vincente (gamba di multipla)",
+       "odds": null,
+       "stars": null,
+       "reason": "Una delle cinque gambe della multipla di Natale di CBS (+610 complessiva).",
+       "url": "https://www.cbssports.com/betting/news/best-nba-christmas-day-odds-parlay-unwrapping-a-600-five-legger-featuring-spurs-knicks-76ers-lakers/"
+      }
+     ],
+     "consensus": "Disaccordo: PickDawgz sui Thunder +5.5, mentre Pickswise (articolo) e CBS stanno con i Timberwolves; Pickswise indica anche Over 223.5 (4 stelle), linea riportata in modo ambiguo (223.5/225.5)."
+    },
+    {
+     "start": "2026-12-26T03:30:00Z",
+     "comp": "NBA",
+     "home": "Golden State Warriors",
+     "away": "Denver Nuggets",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Warriors +4.5",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Giudizio negativo su roster e risultati dei Nuggets; piccola giocata anche sui Warriors vincenti.",
+       "url": "https://pickdawgz.com/nba-picks/nuggets-vs-warriors-prediction-12-25-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Nuggets -4.5",
+       "odds": 1.91,
+       "stars": 4,
+       "reason": "Panchina dei Warriors improduttiva, Denver più profonda dopo lo scambio di Aaron Gordon.",
+       "url": "https://www.pickswise.com/nba/games/golden-state-warriors-denver-nuggets-nba-2026-12-25-2230/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Curry 25+ punti (gamba di multipla)",
+       "odds": null,
+       "stars": null,
+       "reason": "Gamba della multipla di Natale CBS; Curry ha un problema al gomito, la gamba decade se non gioca.",
+       "url": "https://www.cbssports.com/betting/news/best-nba-christmas-day-odds-parlay-unwrapping-a-600-five-legger-featuring-spurs-knicks-76ers-lakers/"
+      }
+     ],
+     "consensus": "Disaccordo netto sullo spread: PickDawgz Warriors +4.5, Pickswise Nuggets -4.5 (4 stelle; nell'articolo -2.5, incoerente); CBS solo prop su Curry, in dubbio."
     }
    ]
   },
@@ -442,12 +639,12 @@
     "pickdawgz": {
      "status": "ok",
      "count": 0,
-     "note": "nessuna partita NHL fino al 26/12 (pausa natalizia)"
+     "note": "nessun articolo NHL per 25-26/12: pausa natalizia"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 0,
-     "note": "nessuna partita NHL fino al 26/12 (pausa natalizia)"
+     "note": "pagina NHL rifiutata da WebFetch; comunque nessuna partita NHL nella finestra (pausa natalizia)"
     },
     "cbs": {
      "status": "ok",
@@ -461,18 +658,18 @@
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 1,
-     "note": "Texans-Eagles (Week 16, 24/12): Eagles +7 (-108), invariato"
+     "count": 3,
+     "note": "3 partite di Natale (Week 16)"
     },
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "pagina partita riletta: stessi 6 pick; stelle derivate dai livelli di fiducia (Max=5, Medium=3, Fair=2)"
+     "note": "2 pick per ciascuna partita di Natale; le gare di sabato 26/12 sono fuori finestra"
     },
     "cbs": {
      "status": "ok",
-     "count": 2,
-     "note": "pick precedenti mantenuti (6 su 7 esperti Eagles +7, modello SportsLine Over 36.5); gli articoli CBS trovati in questo giro riportano linee di un'altra partita (PHI -13.5, totale 46) e sono stati ignorati"
+     "count": 5,
+     "note": "pagina expert-picks non leggibile (rifiutata da WebFetch): usato l'articolo gratuito con 2 esperti + modello SportsLine"
     }
    },
    "games": [
@@ -556,6 +753,145 @@
       }
      ],
      "consensus": "Forte accordo su Eagles +7 (PickDawgz, Pickswise Best Bet, 6 su 7 esperti CBS); alcuni book offrono ora solo +6.5, verificare la linea. Sul totale disaccordo: Pickswise Under 36.5, modello SportsLine Over 36.5 (giro precedente) con totale di mercato sceso a 35-35.5. I prop TD su Marks presuppongono Texans offensivamente efficaci, in tensione con Eagles +7. PickDawgz incoerente sul totale (36.5 nel testo, 35.5 in tabella); i suoi 'sistemi' ATS non sono verificabili."
+    },
+    {
+     "start": "2026-12-25T18:00:00Z",
+     "comp": "NFL – Week 16",
+     "home": "Chicago Bears",
+     "away": "Green Bay Packers",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Packers +3",
+       "odds": 1.98,
+       "stars": null,
+       "reason": "Green Bay domina la rivalità (28-7 contro Chicago dal 2010): i 3 punti sembrano un regalo.",
+       "url": "https://pickdawgz.com/nfl-picks/packers-vs-bears-prediction-12-25-2026-todays-nfl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Bears -3.5",
+       "odds": 2.0,
+       "stars": 3,
+       "reason": "Chicago non perde due gare di fila e ha vinto 8 delle ultime 9.",
+       "url": "https://www.pickswise.com/nfl/games/chicago-bears-green-bay-packers-nfl-2026-12-25-1300/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 48.5",
+       "odds": 1.93,
+       "stars": 4,
+       "reason": "Packers a 428 yard nell'ultimo incontro, Bears a 27+ punti in 8 delle ultime 9.",
+       "url": "https://www.pickswise.com/nfl/games/chicago-bears-green-bay-packers-nfl-2026-12-25-1300/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Under 48.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Modello SportsLine: proiezione di 48 punti; pick sullo spread a pagamento.",
+       "url": "https://www.cbssports.com/betting/news/packers-bears-prediction-odds-time-2026-week-16-nfl-christmas-day-picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Esperti divisi 1-1: Bears -3.5 / Packers +3.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Articolo gratuito con 2 esperti CBS (Dubin Bears, Dajani Packers); pagina expert-picks non leggibile.",
+       "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/"
+      }
+     ],
+     "consensus": "Disaccordo: PickDawgz Packers +3, Pickswise Bears -3.5, esperti CBS divisi; sul totale Pickswise Over 48.5 contro Under 48.5 del modello SportsLine."
+    },
+    {
+     "start": "2026-12-25T21:30:00Z",
+     "comp": "NFL – Week 16",
+     "home": "Denver Broncos",
+     "away": "Buffalo Bills",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Broncos +3",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Denver 9-0 ATS nelle ultime 9 in casa, Buffalo 1-5 ATS nelle ultime 6 di Week 16 contro AFC.",
+       "url": "https://pickdawgz.com/nfl-picks/bills-vs-broncos-prediction-12-25-2026-todays-nfl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Bills -3",
+       "odds": 1.87,
+       "stars": 4,
+       "reason": "Buffalo 12-2 e Josh Allen tornato al suo livello.",
+       "url": "https://www.pickswise.com/nfl/games/denver-broncos-buffalo-bills-nfl-2026-12-25-1630/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 51.5",
+       "odds": 1.85,
+       "stars": 4,
+       "reason": "L'ultimo incontro di playoff finì ai supplementari con 63 punti; Buffalo squadra da Over.",
+       "url": "https://www.pickswise.com/nfl/games/denver-broncos-buffalo-bills-nfl-2026-12-25-1630/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Under 52.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Modello SportsLine: proiezione di 51 punti; pick sullo spread a pagamento.",
+       "url": "https://www.cbssports.com/betting/news/bills-broncos-prediction-odds-time-2026-nfl-christmas-day-picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "2 su 2 esperti: Bills -3",
+       "odds": null,
+       "stars": null,
+       "reason": "Articolo gratuito con 2 esperti CBS, entrambi sui Bills anche come vincenti.",
+       "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/"
+      }
+     ],
+     "consensus": "Pickswise ed esperti CBS sui Bills -3, PickDawgz controcorrente sui Broncos +3 (trend ATS); sul totale Pickswise Over 51.5 contro Under 52.5 del modello."
+    },
+    {
+     "start": "2026-12-26T01:15:00Z",
+     "comp": "NFL – Week 16",
+     "home": "Seattle Seahawks",
+     "away": "Los Angeles Rams",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Over 40.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Rientra nel 'sistema' dell'autore sui totali bassi (28-8-2 dal 2021 nelle division); Seattle a 33 punti di media nelle ultime 3.",
+       "url": "https://pickdawgz.com/nfl-picks/rams-vs-seahawks-prediction-12-25-2026-todays-nfl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Rams +3.5",
+       "odds": 1.91,
+       "stars": 5,
+       "reason": "Rams in forma, Davante Adams atteso in campo, prevista gara equilibrata (best bet).",
+       "url": "https://www.pickswise.com/nfl/games/seattle-seahawks-los-angeles-rams-nfl-2026-12-25-2015/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 39",
+       "odds": 1.91,
+       "stars": 4,
+       "reason": "Due difese solide e Rams che tenderanno a far scorrere il cronometro.",
+       "url": "https://www.pickswise.com/nfl/games/seattle-seahawks-los-angeles-rams-nfl-2026-12-25-2015/"
+      },
+      {
+       "src": "cbs",
+       "pick": "2 su 2 esperti: Seahawks -3.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Articolo gratuito con 2 esperti CBS, entrambi sui Seahawks; nessun pick gratuito del modello.",
+       "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/"
+      }
+     ],
+     "consensus": "Disaccordo: Pickswise (5 stelle) Rams +3.5 contro esperti CBS Seahawks -3.5; sul totale PickDawgz Over 40.5 contro Pickswise Under 39. Il 'sistema' PickDawgz non è verificabile, la sua tabella quote dà 38.5 e l'articolo dice Adams assente mentre Pickswise lo dà in campo."
     }
    ]
   }
