@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T11:16:44Z",
+ "updatedAt": "2026-12-25T12:14:07Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 9,
-     "note": "5 pick con stelle dalla pagina NBA + best bet dell'articolo di Natale (senza stelle)"
+     "note": "5 pick con stelle dalla pagina NBA + best bet dell'articolo di Natale (senza stelle); in questo giro la pagina NBA non si è aperta (WebFetch): restano i pick del giro precedente"
     },
     "cbs": {
      "status": "ok",
@@ -20,89 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-24T00:00:00Z",
-     "comp": "NBA",
-     "home": "Atlanta Hawks",
-     "away": "Detroit Pistons",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Hawks -1.5",
-       "odds": 1.9,
-       "stars": null,
-       "reason": "Hawks in forma e in casa; linea troppo corta per puntare sulla rivincita di Detroit.",
-       "url": "https://pickdawgz.com/nba-picks/pistons-vs-hawks-prediction-12-23-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Hawks -2.5",
-       "odds": 1.95,
-       "stars": 3,
-       "reason": "Hawks più riposati di Detroit, alla terza gara in quattro sere con viaggio; Atlanta aveva già battuto i Pistons di 10 in casa.",
-       "url": "https://www.pickswise.com/nba/games/atlanta-hawks-detroit-pistons-nba-2026-12-23-1900/picks/"
-      }
-     ],
-     "consensus": "Accordo sugli Hawks: PickDawgz -1.5, Pickswise (3 stelle) -2.5; nessun pick CBS gratuito."
-    },
-    {
-     "start": "2026-12-24T00:00:00Z",
-     "comp": "NBA",
-     "home": "Orlando Magic",
-     "away": "Charlotte Hornets",
-     "picks": [
-      {
-       "src": "cbs",
-       "pick": "K. Porter Over 3.5 rimbalzi",
-       "odds": 1.93,
-       "stars": null,
-       "reason": "Prop del modello SportsLine (pick gratuito, nessun esperto nominato).",
-       "url": "https://cbssports.com/nba/picks"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Magic -2.5",
-       "odds": 1.85,
-       "stars": null,
-       "reason": "Orlando ha vinto 8 delle ultime 11 con Bane in forma: linea corta da coprire nonostante diverse assenze.",
-       "url": "https://pickdawgz.com/nba-picks/hornets-vs-magic-prediction-12-23-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Hornets vincente",
-       "odds": 2.4,
-       "stars": 3,
-       "reason": "Orlando 3-8 in casa, Charlotte ha vinto 5 delle ultime 6 e un totale basso favorisce una gara difensiva.",
-       "url": "https://www.pickswise.com/nba/games/orlando-magic-charlotte-hornets-nba-2026-12-23-1900/picks/"
-      }
-     ],
-     "consensus": "Disaccordo: PickDawgz sui Magic -2.5, Pickswise sugli Hornets vincenti (+140); CBS solo una prop del modello, non confrontabile."
-    },
-    {
-     "start": "2026-12-24T00:00:00Z",
-     "comp": "NBA",
-     "home": "Washington Wizards",
-     "away": "Cleveland Cavaliers",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Cavaliers -7.5",
-       "odds": 1.91,
-       "stars": null,
-       "reason": "Cleveland ha battuto Washington 17 volte di fila ed è in serie positiva; Wizards al secondo di un back-to-back.",
-       "url": "https://pickdawgz.com/nba-picks/cavaliers-vs-wizards-prediction-12-23-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 226.5",
-       "odds": 1.95,
-       "stars": 3,
-       "reason": "Wizards in back-to-back e con difesa che concede molto; gli ultimi quattro incroci a Washington sono finiti Over.",
-       "url": "https://www.pickswise.com/nba/games/washington-wizards-cleveland-cavaliers-nba-2026-12-23-1900/picks/"
-      }
-     ],
-     "consensus": "PickDawgz punta sui Cavaliers -7.5 e Pickswise sull'Over 226.5: mercati diversi ma compatibili (entrambi vedono i Wizards stanchi e in difficoltà difensiva)."
-    },
     {
      "start": "2026-12-24T00:30:00Z",
      "comp": "NBA",
