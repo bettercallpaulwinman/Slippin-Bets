@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:09:36Z",
+ "updatedAt": "2026-12-25T14:13:57Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 9,
-     "note": "5 pick con stelle dalla pagina NBA (riletta in questo giro, quote aggiornate) + best bet dell'articolo di Natale (senza stelle)"
+     "note": "pick con stelle letti nel giro precedente dalle pagine partita + best bet dell'articolo di Natale; in questo giro la pagina elenco NBA mostrava solo una copia vecchia (ottobre)"
     },
     "cbs": {
      "status": "ok",
@@ -20,31 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-24T02:00:00Z",
-     "comp": "NBA",
-     "home": "Phoenix Suns",
-     "away": "Indiana Pacers",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Suns -3.5",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Phoenix ha vinto cinque di fila; Indiana senza Haliburton e debole in trasferta.",
-       "url": "https://pickdawgz.com/nba-picks/pacers-vs-suns-prediction-12-23-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Pacers +1.5",
-       "odds": 1.95,
-       "stars": 3,
-       "reason": "Phoenix 5-10 contro lo spread in casa; Indiana ha vinto 6 delle ultime 9 anche senza Haliburton.",
-       "url": "https://www.pickswise.com/nba/games/phoenix-suns-indiana-pacers-nba-2026-12-23-2100/picks/"
-      }
-     ],
-     "consensus": "Disaccordo: PickDawgz Suns -3.5 (5 vittorie di fila), Pickswise Pacers +1.5 (Suns scarsi ATS in casa)."
-    },
     {
      "start": "2026-12-24T03:00:00Z",
      "comp": "NBA",
@@ -362,7 +337,7 @@
     "cbs": {
      "status": "ok",
      "count": 5,
-     "note": "pagina expert-picks Week 16 (7 esperti) letta in questo giro: maggioranze ATS aggiornate; totali dal modello SportsLine (articoli gratuiti)"
+     "note": "maggioranze ATS Week 16 (7 esperti) lette nel giro precedente; in questo giro la pagina expert-picks è stata rifiutata da WebFetch; totali dal modello SportsLine (articoli gratuiti)"
     }
    },
    "games": [
