@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T15:09:08Z",
+ "updatedAt": "2026-12-25T16:09:07Z",
  "sports": {
   "nba": {
    "sources": {
@@ -20,31 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-24T03:30:00Z",
-     "comp": "NBA",
-     "home": "Los Angeles Clippers",
-     "away": "Golden State Warriors",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Warriors -5.5",
-       "odds": 1.96,
-       "stars": null,
-       "reason": "Clippers 5-23 con 15 sconfitte nelle ultime 16; Warriors già vincenti due volte e con Curry e Green attesi.",
-       "url": "https://pickdawgz.com/nba-picks/warriors-vs-clippers-prediction-12-23-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Warriors -4.5",
-       "odds": 1.93,
-       "stars": 3,
-       "reason": "Stephen Curry rientrato; Golden State aveva già battuto i Clippers anche senza di lui.",
-       "url": "https://www.pickswise.com/nba/games/los-angeles-clippers-golden-state-warriors-nba-2026-12-23-2230/picks/"
-      }
-     ],
-     "consensus": "Accordo sui Warriors: PickDawgz -5.5, Pickswise -4.5 (3 stelle, 'Value Pick'); linee diverse di un punto."
-    },
     {
      "start": "2026-12-25T17:00:00Z",
      "comp": "NBA",
@@ -252,9 +227,9 @@
      "note": "nessun articolo NHL per 25-26/12: pausa natalizia"
     },
     "pickswise": {
-     "status": "error",
+     "status": "ok",
      "count": 0,
-     "note": "la pagina NHL mostra solo una copia vecchia (ottobre); comunque nessuna partita NHL nella finestra (pausa natalizia)"
+     "note": "pagina aggiornata: solo gare del 26/12 sera (Flames, Golden Knights 3-Way ML, solo tempi regolamentari), fuori finestra; nessuna partita NHL il 25/12"
     },
     "cbs": {
      "status": "ok",
