@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T18:10:11Z",
+ "updatedAt": "2026-12-26T20:14:12Z",
  "sports": {
   "nba": {
    "sources": {
@@ -432,12 +432,12 @@
     "pickdawgz": {
      "status": "error",
      "count": 9,
-     "note": "nessuna pagina NHL nuova letta in questo giro (ricerche senza articoli del 26/12 nuovi); mantenuti i 9 pick del 26/12 già presenti"
+     "note": "pagina NHL picks non aperta da WebFetch (permesso non concesso) e nessun articolo NHL del 26/12 trovato con le ricerche; mantenuti i 9 pick già presenti"
     },
     "pickswise": {
-     "status": "error",
-     "count": 10,
-     "note": "pagina NHL picks servita in una copia di ottobre 2026 (non aggiornata); mantenuti i 10 pick del 26/12 già presenti; 3-Way Moneyline vale solo nei tempi regolamentari"
+     "status": "ok",
+     "count": 11,
+     "note": "letta la pagina NHL best bets con le 11 partite del 26/12 (giudizio di fiducia al posto delle stelle; pagine picks/predictions ferme a ottobre); 3-Way Moneyline vale solo nei tempi regolamentari"
     },
     "cbs": {
      "status": "locked",
@@ -459,9 +459,17 @@
        "stars": null,
        "reason": "Il rientro di Vasilevskiy rende la quota di Tampa Bay troppo generosa.",
        "url": "https://pickdawgz.com/nhl-picks/lightning-vs-panthers-prediction-12-26-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Panthers vincente",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Panthers in casa e motivati dopo il 7-5 subito; Lightning ancora non al completo dopo gli infortuni.",
+       "url": "https://www.pickswise.com/nhl/games/florida-panthers-tampa-bay-lightning-nhl-2026-12-26-1800/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (Lightning vincente); quote tra box del pick e tabella talvolta leggermente diverse."
+     "consensus": "Fonti in disaccordo: PickDawgz gioca i Lightning vincenti, Pickswise i Panthers vincenti (fiducia 'media', senza stelle)."
     },
     {
      "start": "2026-12-27T00:00:00Z",
