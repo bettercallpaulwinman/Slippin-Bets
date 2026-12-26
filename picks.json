@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-25T22:14:06Z",
+ "updatedAt": "2026-12-26T11:17:20Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
-     "count": 5,
-     "note": "5 partite di Natale; per Spurs e Lakers la linea del pick non coincide con la tabella quote (quota omessa)"
+     "status": "pending",
+     "count": 0,
+     "note": "nessun articolo NBA del 26/12 ancora pubblicato (ultimi del 25/12)"
     },
     "pickswise": {
      "status": "ok",
-     "count": 9,
-     "note": "pick con stelle letti nel giro precedente dalle pagine partita + best bet dell'articolo di Natale; in questo giro la pagina elenco NBA mostrava solo una copia vecchia (ottobre)"
+     "count": 2,
+     "note": "pagina elenco con 2 pick del 26/12 (Pacers-Jazz, Pelicans-Nets)"
     },
     "cbs": {
-     "status": "ok",
-     "count": 5,
-     "note": "modello SportsLine (articoli gratuiti, quote non indicate) e gambe della multipla di Natale; expert-picks a pagamento"
+     "status": "pending",
+     "count": 0,
+     "note": "nessun articolo gratuito del modello SportsLine per il 26/12 2026; expert-picks a pagamento"
     }
    },
    "games": [
@@ -216,45 +216,114 @@
       }
      ],
      "consensus": "Disaccordo netto sullo spread: PickDawgz Warriors +4.5, Pickswise Nuggets -4.5 (4 stelle; nell'articolo -2.5, incoerente); CBS solo prop su Curry, in dubbio."
+    },
+    {
+     "start": "2026-12-26T22:00:00Z",
+     "comp": "NBA",
+     "home": "Utah Jazz",
+     "away": "Indiana Pacers",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Pacers -3.5",
+       "odds": 1.97,
+       "stars": 3,
+       "reason": "Indiana in forma (7 vittorie e 8 cover nelle ultime 10), Utah 3-12 in casa.",
+       "url": "https://www.pickswise.com/nba/games/utah-jazz-indiana-pacers-nba-2026-12-26-1700/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise (Pacers -3.5); PickDawgz e CBS non hanno ancora pubblicato pick per questa partita."
+    },
+    {
+     "start": "2026-12-26T23:00:00Z",
+     "comp": "NBA",
+     "home": "Brooklyn Nets",
+     "away": "New Orleans Pelicans",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Nets -2.5",
+       "odds": 1.95,
+       "stars": 3,
+       "reason": "Nets 6-4 nelle ultime 10 (7-3 ATS); Pelicans una sola vittoria in 10 e sotto i 100 punti nelle ultime 3.",
+       "url": "https://www.pickswise.com/nba/games/brooklyn-nets-new-orleans-pelicans-nba-2026-12-26-1800/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise (Nets -2.5); nessun pick di PickDawgz o CBS per ora."
     }
    ]
   },
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "pending",
      "count": 0,
-     "note": "nessun articolo NHL per 25-26/12: pausa natalizia"
+     "note": "nessun articolo NHL del 26/12 trovato"
     },
     "pickswise": {
      "status": "ok",
-     "count": 0,
-     "note": "pagina aggiornata: solo gare del 26/12 sera (Flames, Golden Knights 3-Way ML, solo tempi regolamentari), fuori finestra; nessuna partita NHL il 25/12"
+     "count": 2,
+     "note": "2 pick 3-Way Moneyline (validi solo nei tempi regolamentari)"
     },
     "cbs": {
-     "status": "ok",
+     "status": "pending",
      "count": 0,
-     "note": "nessuna partita NHL fino al 26/12; expert-picks a pagamento"
+     "note": "nessun articolo gratuito SportsLine per il 26/12; expert-picks a pagamento"
     }
    },
-   "games": []
+   "games": [
+    {
+     "start": "2026-12-27T03:00:00Z",
+     "comp": "NHL",
+     "home": "Calgary Flames",
+     "away": "Vancouver Canucks",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Flames vincente (3-Way Moneyline, solo tempi regolamentari)",
+       "odds": 2.0,
+       "stars": 4,
+       "reason": "Vancouver ultima in NHL e oltre 4 gol subiti a partita; Calgary torna in casa dopo 4 trasferte.",
+       "url": "https://www.pickswise.com/nhl/games/calgary-flames-vancouver-canucks-nhl-2026-12-26-2200/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise: Flames nei tempi regolamentari (il 3-Way Moneyline perde se si va all'overtime); quota +100 solo su DraftKings."
+    },
+    {
+     "start": "2026-12-27T03:00:00Z",
+     "comp": "NHL",
+     "home": "San Jose Sharks",
+     "away": "Vegas Golden Knights",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Golden Knights vincente (3-Way Moneyline, solo tempi regolamentari)",
+       "odds": 2.05,
+       "stars": 4,
+       "reason": "Vegas squadra superiore; San Jose concede quasi 3,7 gol a sera e fatica in inferiorità numerica.",
+       "url": "https://www.pickswise.com/nhl/games/san-jose-sharks-vegas-golden-knights-nhl-2026-12-26-2200/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise: Golden Knights nei tempi regolamentari (3-Way, il pareggio dopo 60' perde) nonostante i due successi stagionali dei Sharks."
+    }
+   ]
   },
   "nfl": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 3,
-     "note": "3 partite di Natale (Week 16)"
+     "count": 1,
+     "note": "solo Bengals-Colts per sabato 26/12; nessun articolo Commanders-Vikings"
     },
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "2 pick per ciascuna partita di Natale; le gare di sabato 26/12 sono fuori finestra"
+     "note": "3 pick per partita; per la NFL Pickswise usa etichette di fiducia (Max/Medium/Fair) e non stelle"
     },
     "cbs": {
      "status": "ok",
-     "count": 5,
-     "note": "maggioranze ATS Week 16 (7 esperti) lette nel giro precedente; in questo giro la pagina expert-picks è stata rifiutata da WebFetch; totali dal modello SportsLine (articoli gratuiti)"
+     "count": 2,
+     "note": "maggioranze ATS Week 16 (7 esperti, pagina gratuita); pick del modello SportsLine a pagamento"
     }
    },
    "games": [
@@ -477,6 +546,96 @@
       }
      ],
      "consensus": "Prevalgono i Rams: Pickswise (5 stelle) Rams +3.5 e 4 su 7 esperti CBS, ma CBS molto divisa (3 sui Seahawks -3.5). Sul totale PickDawgz Over 40.5 contro Pickswise Under 39; il 'sistema' PickDawgz non è verificabile e la sua tabella dà 38.5; sulla presenza di Davante Adams Pickswise lo dava in campo, ma PickDawgz e l'anteprima SportsLine/CBS (aggiornata il 25/12) lo danno fuori: il motivo del pick Pickswise potrebbe essere superato."
+    },
+    {
+     "start": "2026-12-26T21:30:00Z",
+     "comp": "NFL – Week 16",
+     "home": "Indianapolis Colts",
+     "away": "Cincinnati Bengals",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Bengals -7",
+       "odds": null,
+       "stars": null,
+       "reason": "Partita da vincere per i Bengals nella corsa AFC North; Colts 4-10 con 10 sconfitte in 14.",
+       "url": "https://pickdawgz.com/nfl-picks/bengals-vs-colts-prediction-12-26-2026-todays-nfl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Bengals -7",
+       "odds": 1.95,
+       "stars": null,
+       "reason": "Best bet (fiducia 'Max'): Colts senza obiettivi, linea scesa da -7.5 a -7.",
+       "url": "https://www.pickswise.com/nfl/games/indianapolis-colts-cincinnati-bengals-nfl-2026-12-29-1300/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 53.5",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Difesa Colts oltre 35 punti concessi contro attacchi forti; campo indoor veloce.",
+       "url": "https://www.pickswise.com/nfl/games/indianapolis-colts-cincinnati-bengals-nfl-2026-12-29-1300/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Joe Burrow segna un TD su corsa (prop)",
+       "odds": null,
+       "stars": null,
+       "reason": "Burrow usato vicino alla end zone con Chase Brown in dubbio; quota indicata 'quasi 4-1'.",
+       "url": "https://www.pickswise.com/nfl/games/indianapolis-colts-cincinnati-bengals-nfl-2026-12-29-1300/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "6 su 7 esperti: Bengals -7",
+       "odds": null,
+       "stars": null,
+       "reason": "Pick contro lo spread degli esperti CBS (Week 16); solo Prisco sceglie Colts +7.",
+       "url": "https://www.cbssports.com/nfl/picks/experts/"
+      }
+     ],
+     "consensus": "Accordo pieno sui Bengals -7 (PickDawgz, Pickswise e 6 esperti CBS su 7); la tabella di PickDawgz mostra però -8.5, linea da verificare. Pickswise aggiunge l'Over 53.5."
+    },
+    {
+     "start": "2026-12-27T01:00:00Z",
+     "comp": "NFL – Week 16",
+     "home": "Minnesota Vikings",
+     "away": "Washington Commanders",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Commanders +7",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Washington solida da sfavorita e sopra i 20 punti di recente.",
+       "url": "https://www.pickswise.com/nfl/games/minnesota-vikings-washington-commanders-nfl-2026-12-29-1300/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 42.5",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Difesa Vikings che limita le giocate esplosive; serie di Over in casa destinata a finire.",
+       "url": "https://www.pickswise.com/nfl/games/minnesota-vikings-washington-commanders-nfl-2026-12-29-1300/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Aaron Jones segna un TD (anytime, prop)",
+       "odds": 2.7,
+       "stars": null,
+       "reason": "Jones di nuovo titolare con il 61% degli snap.",
+       "url": "https://www.pickswise.com/nfl/games/minnesota-vikings-washington-commanders-nfl-2026-12-29-1300/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "5 su 7 esperti: Vikings -7",
+       "odds": null,
+       "stars": null,
+       "reason": "Pick contro lo spread degli esperti CBS (Week 16); Prisco e Wilson scelgono Commanders +7.",
+       "url": "https://www.cbssports.com/nfl/picks/experts/"
+      }
+     ],
+     "consensus": "Disaccordo: Pickswise prende i Commanders +7, la maggioranza degli esperti CBS i Vikings -7; Pickswise gioca anche l'Under 42.5 (SportsLine indica totale 43, pick del modello a pagamento). Nessun articolo PickDawgz."
     }
    ]
   }
