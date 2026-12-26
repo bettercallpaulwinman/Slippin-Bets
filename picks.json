@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-26T16:17:50Z",
+ "updatedAt": "2026-12-26T17:14:13Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "error",
      "count": 7,
-     "note": "lista NBA rifiutata da WebFetch in questo giro; mantenuti i 7 pick del 26/12 già letti"
+     "note": "lista NBA non letta: WebFetch bloccato (richiesta di permesso non approvata, sessione automatica); mantenuti i 7 pick del 26/12 già presenti"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 8,
-     "note": "pagina predictions NBA letta: 7 pick del 26/12 con stelle (+1 prop da articolo precedente); nessun pick per Grizzlies-Clippers"
+     "note": "pagina NBA picks non letta: WebFetch bloccato (richiesta di permesso non approvata, sessione automatica); mantenuti gli 8 pick già presenti"
     },
     "cbs": {
      "status": "pending",
      "count": 0,
-     "note": "nessun articolo gratuito del modello SportsLine per sabato 26/12/2026; expert-picks a pagamento"
+     "note": "nessun articolo gratuito del modello SportsLine per sabato 26/12/2026 (le ricerche trovano solo il 26/12/2025); expert-picks a pagamento"
     }
    },
    "games": [
@@ -416,12 +416,12 @@
     "pickdawgz": {
      "status": "error",
      "count": 9,
-     "note": "lista NHL rifiutata da WebFetch in questo giro; mantenuti i 9 pick del 26/12 già letti"
+     "note": "lista NHL non letta: WebFetch bloccato (richiesta di permesso non approvata, sessione automatica); mantenuti i 9 pick del 26/12 già presenti"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 10,
-     "note": "pagina NHL picks letta: 10 pick del 26/12 con stelle; 3-Way Moneyline vale solo nei tempi regolamentari"
+     "note": "pagina NHL picks non letta: WebFetch bloccato (richiesta di permesso non approvata, sessione automatica); mantenuti i 10 pick già presenti; 3-Way Moneyline vale solo nei tempi regolamentari"
     },
     "cbs": {
      "status": "locked",
@@ -693,12 +693,12 @@
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "pagina predictions NFL letta: 6 pick del 26/12 con stelle"
+     "note": "pagina predictions NFL letta: 6 pick del 26/12 con stelle; non riletta in questo giro (WebFetch bloccato), pick di oggi già completi"
     },
     "cbs": {
      "status": "ok",
      "count": 4,
-     "note": "pagina esperti Week 16 riletta: 6/7 Bengals -7, 5/7 Vikings -7; + 2 Over gratuiti del modello SportsLine; lati ATS del modello a pagamento"
+     "note": "pagina esperti Week 16 letta in un giro precedente: 6/7 Bengals -7, 5/7 Vikings -7; + 2 Over gratuiti del modello SportsLine; lati ATS del modello a pagamento; non riletta in questo giro (WebFetch bloccato), pick di oggi già completi"
     }
    },
    "games": [
