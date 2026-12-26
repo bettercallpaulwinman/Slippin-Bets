@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T11:17:20Z",
+ "updatedAt": "2026-12-26T12:14:31Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "pending",
+     "status": "error",
      "count": 0,
-     "note": "nessun articolo NBA del 26/12 ancora pubblicato (ultimi del 25/12)"
+     "note": "esiste l'articolo Trail Blazers-Wizards del 26/12 ma pagine elenco e articoli rifiutati da WebFetch (permesso non concesso, esecuzione non presidiata)"
     },
     "pickswise": {
      "status": "ok",
@@ -16,7 +16,7 @@
     "cbs": {
      "status": "pending",
      "count": 0,
-     "note": "nessun articolo gratuito del modello SportsLine per il 26/12 2026; expert-picks a pagamento"
+     "note": "nessun articolo gratuito del modello SportsLine per sabato 26/12/2026; expert-picks a pagamento"
     }
    },
    "games": [
@@ -256,19 +256,19 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "pending",
+     "status": "error",
      "count": 0,
-     "note": "nessun articolo NHL del 26/12 trovato"
+     "note": "pagine elenco e articoli rifiutati da WebFetch (permesso non concesso, esecuzione non presidiata)"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "2 pick 3-Way Moneyline (validi solo nei tempi regolamentari)"
+     "note": "WebFetch ha restituito solo una copia di ottobre della pagina NHL; mantenuti i 2 pick 3-Way Moneyline (solo tempi regolamentari) del giro precedente"
     },
     "cbs": {
      "status": "pending",
      "count": 0,
-     "note": "nessun articolo gratuito SportsLine per il 26/12; expert-picks a pagamento"
+     "note": "nessun articolo gratuito SportsLine per il 26/12/2026; expert-picks a pagamento"
     }
    },
    "games": [
@@ -311,19 +311,19 @@
   "nfl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 1,
-     "note": "solo Bengals-Colts per sabato 26/12; nessun articolo Commanders-Vikings"
+     "note": "pagine elenco e articoli rifiutati da WebFetch (permesso non concesso, esecuzione non presidiata); mantenuto il pick Bengals-Colts del giro precedente"
     },
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "3 pick per partita; per la NFL Pickswise usa etichette di fiducia (Max/Medium/Fair) e non stelle"
+     "note": "pagina elenco NFL rifiutata da WebFetch; pagina Commanders-Vikings riletta e confermata (3 pick); per la NFL Pickswise usa etichette di fiducia (Max/Medium/Fair) e non stelle"
     },
     "cbs": {
      "status": "ok",
      "count": 2,
-     "note": "maggioranze ATS Week 16 (7 esperti, pagina gratuita); pick del modello SportsLine a pagamento"
+     "note": "maggioranze ATS Week 16 (7 esperti, pagina gratuita); pick del modello SportsLine per le partite di sabato a pagamento"
     }
    },
    "games": [
