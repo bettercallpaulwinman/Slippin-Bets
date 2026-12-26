@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-26T12:14:31Z",
+ "updatedAt": "2026-12-26T13:17:09Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 0,
-     "note": "esiste l'articolo Trail Blazers-Wizards del 26/12 ma pagine elenco e articoli rifiutati da WebFetch (permesso non concesso, esecuzione non presidiata)"
+     "status": "ok",
+     "count": 5,
+     "note": "5 articoli del 26/12 letti"
     },
     "pickswise": {
      "status": "ok",
-     "count": 2,
-     "note": "pagina elenco con 2 pick del 26/12 (Pacers-Jazz, Pelicans-Nets)"
+     "count": 4,
+     "note": "articolo best bets del 26/12 (2 pick su partite coperte) + 2 pick del giro precedente; la pagina elenco WebFetch è una copia di ottobre"
     },
     "cbs": {
      "status": "pending",
@@ -218,6 +218,48 @@
      "consensus": "Disaccordo netto sullo spread: PickDawgz Warriors +4.5, Pickswise Nuggets -4.5 (4 stelle; nell'articolo -2.5, incoerente); CBS solo prop su Curry, in dubbio."
     },
     {
+     "start": "2026-12-26T18:00:00Z",
+     "comp": "NBA",
+     "home": "Washington Wizards",
+     "away": "Portland Trail Blazers",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Trail Blazers -5.5",
+       "odds": 1.89,
+       "stars": null,
+       "reason": "Portland rinfrancata dalla sconfitta di misura ai supplementari con Boston; Wizards con dubbi su George e Davis.",
+       "url": "https://pickdawgz.com/nba-picks/trailblazers-vs-wizards-prediction-12-26-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Deni Avdija Over 7.5 rimbalzi (prop)",
+       "odds": 1.76,
+       "stars": null,
+       "reason": "Media di 7.5 rimbalzi, linea superata in quasi tutte le gare di dicembre e Portland senza Lillard, Sharpe e Krejci.",
+       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-26-picks-predictions/"
+      }
+     ],
+     "consensus": "Fonti su mercati diversi ma compatibili: PickDawgz punta sulla copertura di Portland, Pickswise su un prop di Avdija favorito dalle assenze dei Blazers."
+    },
+    {
+     "start": "2026-12-26T20:30:00Z",
+     "comp": "NBA",
+     "home": "Atlanta Hawks",
+     "away": "Charlotte Hornets",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Hornets +5.5",
+       "odds": 1.85,
+       "stars": null,
+       "reason": "Hawks con diverse assenze; Charlotte 8-4 contro lo spread negli ultimi 12 confronti diretti.",
+       "url": "https://pickdawgz.com/nba-picks/hornets-vs-hawks-prediction-12-26-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Hornets +5.5); l'orario 15:30 ET dell'articolo contrasta con il testo che parla di 'sabato sera'."
+    },
+    {
      "start": "2026-12-26T22:00:00Z",
      "comp": "NBA",
      "home": "Utah Jazz",
@@ -230,9 +272,17 @@
        "stars": 3,
        "reason": "Indiana in forma (7 vittorie e 8 cover nelle ultime 10), Utah 3-12 in casa.",
        "url": "https://www.pickswise.com/nba/games/utah-jazz-indiana-pacers-nba-2026-12-26-1700/picks/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Pacers -3.5",
+       "odds": 1.97,
+       "stars": null,
+       "reason": "Indiana più costante e in forma migliore, Utah senza diversi giocatori chiave.",
+       "url": "https://pickdawgz.com/nba-picks/pacers-vs-jazz-prediction-12-26-2026-nba-picks-today/"
       }
      ],
-     "consensus": "Solo Pickswise (Pacers -3.5); PickDawgz e CBS non hanno ancora pubblicato pick per questa partita."
+     "consensus": "PickDawgz e Pickswise concordano: Pacers -3.5."
     },
     {
      "start": "2026-12-26T23:00:00Z",
@@ -247,31 +297,158 @@
        "stars": 3,
        "reason": "Nets 6-4 nelle ultime 10 (7-3 ATS); Pelicans una sola vittoria in 10 e sotto i 100 punti nelle ultime 3.",
        "url": "https://www.pickswise.com/nba/games/brooklyn-nets-new-orleans-pelicans-nba-2026-12-26-1800/picks/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Nets -2.5",
+       "odds": 1.94,
+       "stars": null,
+       "reason": "Brooklyn ha già battuto due volte New Orleans in stagione; Pelicans 1 vittoria nelle ultime 10.",
+       "url": "https://pickdawgz.com/nba-picks/pelicans-vs-nets-prediction-12-26-2026-nba-picks-today/"
       }
      ],
-     "consensus": "Solo Pickswise (Nets -2.5); nessun pick di PickDawgz o CBS per ora."
+     "consensus": "PickDawgz e Pickswise concordano: Nets -2.5."
+    },
+    {
+     "start": "2026-12-27T00:00:00Z",
+     "comp": "NBA",
+     "home": "Orlando Magic",
+     "away": "Toronto Raptors",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Magic -3.5",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Orlando attesa in crescita in casa, Toronto rimaneggiata e sotto le attese.",
+       "url": "https://pickdawgz.com/nba-picks/raptors-vs-magic-prediction-12-26-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Magic -3.5)."
+    },
+    {
+     "start": "2026-12-27T01:00:00Z",
+     "comp": "NBA",
+     "home": "Dallas Mavericks",
+     "away": "Phoenix Suns",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Mavericks -3.5",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Dallas ha coperto in tre vittorie di fila con Cooper Flagg; Suns senza Dillon Brooks e Mark Williams e deboli a rimbalzo.",
+       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-26-picks-predictions/"
+      }
+     ],
+     "consensus": "Solo Pickswise (Mavericks -3.5)."
     }
    ]
   },
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 0,
-     "note": "pagine elenco e articoli rifiutati da WebFetch (permesso non concesso, esecuzione non presidiata)"
+     "status": "ok",
+     "count": 8,
+     "note": "8 articoli del 26/12 letti"
     },
     "pickswise": {
      "status": "error",
      "count": 2,
-     "note": "WebFetch ha restituito solo una copia di ottobre della pagina NHL; mantenuti i 2 pick 3-Way Moneyline (solo tempi regolamentari) del giro precedente"
+     "note": "WebFetch restituisce solo una copia di ottobre della pagina NHL; mantenuti i 2 pick 3-Way Moneyline (solo tempi regolamentari) dei giri precedenti"
     },
     "cbs": {
-     "status": "pending",
+     "status": "locked",
      "count": 0,
-     "note": "nessun articolo gratuito SportsLine per il 26/12/2026; expert-picks a pagamento"
+     "note": "expert picks NHL 'Subscriber Content'; nessun articolo gratuito SportsLine per il 26/12"
     }
    },
    "games": [
+    {
+     "start": "2026-12-26T23:00:00Z",
+     "comp": "NHL",
+     "home": "Florida Panthers",
+     "away": "Tampa Bay Lightning",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Lightning vincente",
+       "odds": 2.05,
+       "stars": null,
+       "reason": "Il rientro di Vasilevskiy rende la quota di Tampa Bay troppo generosa.",
+       "url": "https://pickdawgz.com/nhl-picks/lightning-vs-panthers-prediction-12-26-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Lightning vincente); quote tra box del pick e tabella talvolta leggermente diverse."
+    },
+    {
+     "start": "2026-12-27T00:00:00Z",
+     "comp": "NHL",
+     "home": "Montreal Canadiens",
+     "away": "Toronto Maple Leafs",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Canadiens vincente",
+       "odds": 1.56,
+       "stars": null,
+       "reason": "Favorita di casa riposata in un derby di dicembre; Toronto con sei sconfitte di fila in trasferta.",
+       "url": "https://pickdawgz.com/nhl-picks/maple-leafs-vs-canadiens-prediction-12-26-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Canadiens); il 'sistema' citato (81-33 dal 2021) non è verificabile."
+    },
+    {
+     "start": "2026-12-27T00:00:00Z",
+     "comp": "NHL",
+     "home": "Boston Bruins",
+     "away": "New York Islanders",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Islanders vincente",
+       "odds": 2.15,
+       "stars": null,
+       "reason": "Difesa e portiere dei Bruins in difficoltà, attacco degli Islanders in crescita.",
+       "url": "https://pickdawgz.com/nhl-picks/islanders-vs-bruins-prediction-12-26-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Islanders vincente); quote tra box del pick e tabella talvolta leggermente diverse."
+    },
+    {
+     "start": "2026-12-27T00:00:00Z",
+     "comp": "NHL",
+     "home": "Nashville Predators",
+     "away": "Detroit Red Wings",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Red Wings vincente",
+       "odds": 2.15,
+       "stars": null,
+       "reason": "Buon momento del portiere Postava e quota di Nashville giudicata troppo alta per una gara a basso punteggio.",
+       "url": "https://pickdawgz.com/nhl-picks/red-wings-vs-predators-prediction-12-26-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Red Wings vincente); quote tra box del pick e tabella talvolta leggermente diverse."
+    },
+    {
+     "start": "2026-12-27T01:00:00Z",
+     "comp": "NHL",
+     "home": "Washington Capitals",
+     "away": "Columbus Blue Jackets",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Capitals vincente (solo tempi regolamentari)",
+       "odds": null,
+       "stars": null,
+       "reason": "Capitals riposati con buoni trend da favorita in casa; Columbus vince spesso ai supplementari o ai rigori.",
+       "url": "https://pickdawgz.com/nhl-picks/blue-jackets-vs-capitals-prediction-12-26-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Capitals vincenti nei tempi regolamentari, quota non indicata nell'articolo."
+    },
     {
      "start": "2026-12-27T03:00:00Z",
      "comp": "NHL",
@@ -285,9 +462,17 @@
        "stars": 4,
        "reason": "Vancouver ultima in NHL e oltre 4 gol subiti a partita; Calgary torna in casa dopo 4 trasferte.",
        "url": "https://www.pickswise.com/nhl/games/calgary-flames-vancouver-canucks-nhl-2026-12-26-2200/picks/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Flames -1.5 (puck line)",
+       "odds": 2.36,
+       "stars": null,
+       "reason": "Vancouver ha perso 12 delle ultime 14; Calgary superiore e di nuovo in casa dopo 18 giorni.",
+       "url": "https://pickdawgz.com/nhl-picks/canucks-vs-flames-prediction-12-26-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Solo Pickswise: Flames nei tempi regolamentari (il 3-Way Moneyline perde se si va all'overtime); quota +100 solo su DraftKings."
+     "consensus": "PickDawgz (Flames -1.5 puck line) e Pickswise (Flames vincente nei tempi regolamentari, 3-Way) concordano su Calgary."
     },
     {
      "start": "2026-12-27T03:00:00Z",
@@ -302,112 +487,56 @@
        "stars": 4,
        "reason": "Vegas squadra superiore; San Jose concede quasi 3,7 gol a sera e fatica in inferiorità numerica.",
        "url": "https://www.pickswise.com/nhl/games/san-jose-sharks-vegas-golden-knights-nhl-2026-12-26-2200/picks/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Sharks vincente",
+       "odds": 2.4,
+       "stars": null,
+       "reason": "Vegas 1-5 nelle ultime sei con soli 15 gol; San Jose ha vinto cinque di fila e i due precedenti stagionali.",
+       "url": "https://pickdawgz.com/nhl-picks/golden-knights-vs-sharks-prediction-12-26-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Solo Pickswise: Golden Knights nei tempi regolamentari (3-Way, il pareggio dopo 60' perde) nonostante i due successi stagionali dei Sharks."
+     "consensus": "Disaccordo: PickDawgz sugli Sharks vincenti, Pickswise sui Golden Knights nei tempi regolamentari (3-Way Moneyline)."
+    },
+    {
+     "start": "2026-12-27T03:00:00Z",
+     "comp": "NHL",
+     "home": "Los Angeles Kings",
+     "away": "Utah Mammoth",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Mammoth vincente",
+       "odds": 1.85,
+       "stars": null,
+       "reason": "Utah squadra migliore e attesa al riscatto dopo due ko esterni; Kings 2-5 nelle ultime 7.",
+       "url": "https://pickdawgz.com/nhl-picks/mammoth-vs-kings-prediction-12-26-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (Mammoth vincente); quote tra box del pick e tabella talvolta leggermente diverse."
     }
    ]
   },
   "nfl": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 1,
-     "note": "pagine elenco e articoli rifiutati da WebFetch (permesso non concesso, esecuzione non presidiata); mantenuto il pick Bengals-Colts del giro precedente"
-    },
-    "pickswise": {
-     "status": "ok",
-     "count": 6,
-     "note": "pagina elenco NFL rifiutata da WebFetch; pagina Commanders-Vikings riletta e confermata (3 pick); per la NFL Pickswise usa etichette di fiducia (Max/Medium/Fair) e non stelle"
-    },
-    "cbs": {
      "status": "ok",
      "count": 2,
-     "note": "maggioranze ATS Week 16 (7 esperti, pagina gratuita); pick del modello SportsLine per le partite di sabato a pagamento"
+     "note": "articoli delle 2 partite di sabato letti"
+    },
+    "pickswise": {
+     "status": "error",
+     "count": 6,
+     "note": "pagina NFL rifiutata da WebFetch in questo giro; mantenuti i pick del giro precedente (etichette di fiducia, non stelle)"
+    },
+    "cbs": {
+     "status": "error",
+     "count": 2,
+     "note": "pagina esperti rifiutata da WebFetch in questo giro; mantenute le maggioranze ATS lette nel giro precedente"
     }
    },
    "games": [
-    {
-     "start": "2026-12-25T01:15:00Z",
-     "comp": "NFL – Week 16",
-     "home": "Philadelphia Eagles",
-     "away": "Houston Texans",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Eagles +7",
-       "odds": 1.93,
-       "stars": null,
-       "reason": "Spot contrarian: casa sfavorita con totale basso, Texans con tre sconfitte di misura di fila; due 'sistemi' storici ATS citati a favore.",
-       "url": "https://pickdawgz.com/nfl-picks/texans-vs-eagles-prediction-12-24-2026-todays-nfl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Eagles +7",
-       "odds": 1.89,
-       "stars": 5,
-       "reason": "Best Bet (Max): Eagles in casa con orgoglio da difendere; Houston sottotono in attacco e difesa, non merita di dare un touchdown.",
-       "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 36.5",
-       "odds": 1.98,
-       "stars": 3,
-       "reason": "Pioggia prevista per tutta la partita e attacchi poco brillanti: lean sull'Under (giocabile fino a -115).",
-       "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Woody Marks Over 40.5 yard su corsa (prop)",
-       "odds": 1.89,
-       "stars": 3,
-       "reason": "Eagles tra i peggiori per yard su corsa concesse; Marks ha superato la linea in tutte le gare con 9+ portate. Linea DraftKings attuale (-112).",
-       "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Makai Lemon segna un TD (anytime, prop)",
-       "odds": 7.5,
-       "stars": 2,
-       "reason": "Rookie molto cercato in un attacco di riserve; alternativa a quota più alta rispetto a DeVonta Smith (+270).",
-       "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Woody Marks segna un TD (anytime, prop)",
-       "odds": 2.75,
-       "stars": 3,
-       "reason": "Ruolo più ampio per Marks con Montgomery assente, pioggia attesa e linea difensiva degli Eagles decimata. Quota ora +175.",
-       "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Makai Lemon Over 28.5 yard ricevute (prop)",
-       "odds": 1.91,
-       "stars": 3,
-       "reason": "McKee dovrebbe cercare spesso lo slot; Lemon con 4+ ricezioni in 4 delle ultime 5. Pick a 28.5, ora DraftKings o27.5 (-112).",
-       "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Over 36.5",
-       "odds": null,
-       "stars": null,
-       "reason": "Modello SportsLine: proiezione di 41 punti totali, Over nel 57% delle simulazioni; lato dello spread a pagamento.",
-       "url": "https://www.cbssports.com/betting/news/texans-eagles-prediction-odds-time-nfl-week-16-thursday-night-football-picks-bets/"
-      },
-      {
-       "src": "cbs",
-       "pick": "6 su 7 esperti: Eagles +7",
-       "odds": null,
-       "stars": null,
-       "reason": "Esperti CBS contro lo spread (Week 16): 6 su Philadelphia +7 (tra cui Dubin, Wilson, Breech, Sullivan, Eisenberg), solo Richard su Houston -7.",
-       "url": "https://www.cbssports.com/nfl/picks/experts/"
-      }
-     ],
-     "consensus": "Forte accordo su Eagles +7 (PickDawgz, Pickswise Best Bet, 6 su 7 esperti CBS); alcuni book offrono ora solo +6.5, verificare la linea. Sul totale disaccordo: Pickswise Under 36.5, modello SportsLine Over 36.5 (giro precedente) con totale di mercato sceso a 35-35.5. I prop TD su Marks presuppongono Texans offensivamente efficaci, in tensione con Eagles +7. PickDawgz incoerente sul totale (36.5 nel testo, 35.5 in tabella); i suoi 'sistemi' ATS non sono verificabili."
-    },
     {
      "start": "2026-12-25T18:00:00Z",
      "comp": "NFL – Week 16",
@@ -554,14 +683,6 @@
      "away": "Cincinnati Bengals",
      "picks": [
       {
-       "src": "pickdawgz",
-       "pick": "Bengals -7",
-       "odds": null,
-       "stars": null,
-       "reason": "Partita da vincere per i Bengals nella corsa AFC North; Colts 4-10 con 10 sconfitte in 14.",
-       "url": "https://pickdawgz.com/nfl-picks/bengals-vs-colts-prediction-12-26-2026-todays-nfl-picks/"
-      },
-      {
        "src": "pickswise",
        "pick": "Bengals -7",
        "odds": 1.95,
@@ -592,9 +713,17 @@
        "stars": null,
        "reason": "Pick contro lo spread degli esperti CBS (Week 16); solo Prisco sceglie Colts +7.",
        "url": "https://www.cbssports.com/nfl/picks/experts/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Bengals -7",
+       "odds": null,
+       "stars": null,
+       "reason": "Partita alla portata contro Colts 4-10; Cincinnati ha bisogno della vittoria nella corsa AFC North.",
+       "url": "https://pickdawgz.com/nfl-picks/bengals-vs-colts-prediction-12-26-2026-todays-nfl-picks/"
       }
      ],
-     "consensus": "Accordo pieno sui Bengals -7 (PickDawgz, Pickswise e 6 esperti CBS su 7); la tabella di PickDawgz mostra però -8.5, linea da verificare. Pickswise aggiunge l'Over 53.5."
+     "consensus": "Tutte le fonti su Cincinnati: PickDawgz e Pickswise Bengals -7, 6 su 7 esperti CBS Bengals -7; nell'articolo PickDawgz la tabella quote mostra però -8.5, linea forse cambiata."
     },
     {
      "start": "2026-12-27T01:00:00Z",
@@ -633,9 +762,17 @@
        "stars": null,
        "reason": "Pick contro lo spread degli esperti CBS (Week 16); Prisco e Wilson scelgono Commanders +7.",
        "url": "https://www.cbssports.com/nfl/picks/experts/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Commanders +7",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Trend di sistema a favore di Washington e attacco dei Vikings solo 28° per yard totali.",
+       "url": "https://pickdawgz.com/nfl-picks/commanders-vs-vikings-prediction-12-26-2026-todays-nfl-picks/"
       }
      ],
-     "consensus": "Disaccordo: Pickswise prende i Commanders +7, la maggioranza degli esperti CBS i Vikings -7; Pickswise gioca anche l'Under 42.5 (SportsLine indica totale 43, pick del modello a pagamento). Nessun articolo PickDawgz."
+     "consensus": "PickDawgz e Pickswise su Commanders +7, mentre 5 su 7 esperti CBS scelgono Vikings -7; il 'sistema' di trend PickDawgz non è verificabile."
     }
    ]
   }
