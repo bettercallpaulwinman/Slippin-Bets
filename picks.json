@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-26T14:14:17Z",
+ "updatedAt": "2026-12-26T15:15:51Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 5,
-     "note": "5 articoli del 26/12 letti"
+     "count": 7,
+     "note": "7 articoli del 26/12 letti (aggiunti Pistons-Bulls e Grizzlies-Clippers)"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 4,
-     "note": "pagina elenco non leggibile da WebFetch (accesso negato); mantenuti i 4 pick già letti dall'articolo best bets del 26/12 e dai giri precedenti"
+     "note": "pagina NBA rifiutata da WebFetch; mantenuti i pick già letti nei giri precedenti"
     },
     "cbs": {
      "status": "pending",
@@ -342,6 +342,40 @@
       }
      ],
      "consensus": "Solo Pickswise (Mavericks -3.5)."
+    },
+    {
+     "start": "2026-12-27T01:00:00Z",
+     "comp": "NBA",
+     "home": "Chicago Bulls",
+     "away": "Detroit Pistons",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Bulls +3.5",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Pistons senza Cunningham, Prince e Duren; Chicago ha vinto 9 delle ultime 14 da sfavorita.",
+       "url": "https://pickdawgz.com/nba-picks/pistons-vs-bulls-prediction-12-26-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Bulls +3.5 (suggerito anche un piccolo extra sul vincente Bulls a 2.35)."
+    },
+    {
+     "start": "2026-12-27T03:30:00Z",
+     "comp": "NBA",
+     "home": "Los Angeles Clippers",
+     "away": "Memphis Grizzlies",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Grizzlies -8.5",
+       "odds": 1.89,
+       "stars": null,
+       "reason": "Clippers 2 vinte nelle ultime 17 e 1-14 in trasferta; Grizzlies 21-11 e 12-3 fuori casa.",
+       "url": "https://pickdawgz.com/nba-picks/grizzlies-vs-clippers-prediction-12-26-2026-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Grizzlies -8.5 in trasferta."
     }
    ]
   },
@@ -349,13 +383,13 @@
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 8,
-     "note": "8 articoli del 26/12 letti"
+     "count": 9,
+     "note": "9 articoli del 26/12 letti (aggiunto Penguins-Hurricanes)"
     },
     "pickswise": {
-     "status": "error",
-     "count": 2,
-     "note": "pagina NHL non leggibile da WebFetch (accesso negato); mantenuti i 2 pick 3-Way Moneyline (solo tempi regolamentari) dei giri precedenti"
+     "status": "ok",
+     "count": 7,
+     "note": "pagina NHL picks letta: 7 pick del 26/12 con stelle; 3-Way Moneyline vale solo nei tempi regolamentari"
     },
     "cbs": {
      "status": "locked",
@@ -411,9 +445,17 @@
        "stars": null,
        "reason": "Difesa e portiere dei Bruins in difficoltà, attacco degli Islanders in crescita.",
        "url": "https://pickdawgz.com/nhl-picks/islanders-vs-bruins-prediction-12-26-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Islanders vincente",
+       "odds": 2.12,
+       "stars": 3,
+       "reason": "Boston tra le squadre più deboli prima della pausa natalizia e si prevede che continui così.",
+       "url": "https://www.pickswise.com/nhl/games/boston-bruins-new-york-islanders-nhl-2026-12-26-1900/"
       }
      ],
-     "consensus": "Solo PickDawgz (Islanders vincente); quote tra box del pick e tabella talvolta leggermente diverse."
+     "consensus": "Accordo: PickDawgz e Pickswise entrambe su Islanders vincenti (quote 2.15 e 2.12)."
     },
     {
      "start": "2026-12-27T00:00:00Z",
@@ -433,6 +475,65 @@
      "consensus": "Solo PickDawgz (Red Wings vincente); quote tra box del pick e tabella talvolta leggermente diverse."
     },
     {
+     "start": "2026-12-27T00:00:00Z",
+     "comp": "NHL",
+     "home": "Carolina Hurricanes",
+     "away": "Pittsburgh Penguins",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Hurricanes -1.5 (puck line), in parte anche vincente",
+       "odds": 1.77,
+       "stars": null,
+       "reason": "Carolina (27-6) nettamente superiore; Pittsburgh concede circa 3,4 gol a partita.",
+       "url": "https://pickdawgz.com/nhl-picks/penguins-vs-hurricanes-prediction-12-26-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Hurricanes -1.5 (puck line)",
+       "odds": 1.69,
+       "stars": 4,
+       "reason": "Carolina forte in attacco e difesa; Pittsburgh 26ª per gol subiti.",
+       "url": "https://www.pickswise.com/nhl/games/carolina-hurricanes-pittsburgh-penguins-nhl-2026-12-26-1900/"
+      }
+     ],
+     "consensus": "Accordo pieno: entrambe su Hurricanes -1.5 (puck line); quote diverse tra i book (1.77 vs 1.69). PickDawgz cita anche un 'sistema' su trend storici non verificabile."
+    },
+    {
+     "start": "2026-12-27T00:00:00Z",
+     "comp": "NHL",
+     "home": "Minnesota Wild",
+     "away": "Winnipeg Jets",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Under 6",
+       "odds": 1.88,
+       "stars": 3,
+       "reason": "Winnipeg 24ª per gol in trasferta; Minnesota non segna più di tre gol da cinque partite.",
+       "url": "https://www.pickswise.com/nhl/games/minnesota-wild-winnipeg-jets-nhl-2026-12-26-1900/"
+      }
+     ],
+     "consensus": "Solo Pickswise: Under 6 gol."
+    },
+    {
+     "start": "2026-12-27T00:00:00Z",
+     "comp": "NHL",
+     "home": "New Jersey Devils",
+     "away": "Buffalo Sabres",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Devils vincente",
+       "odds": 1.69,
+       "stars": 3,
+       "reason": "Devils attesi in rimbalzo in casa dopo due sconfitte di fila.",
+       "url": "https://www.pickswise.com/nhl/games/buffalo-sabres-new-jersey-devils-nhl-2026-12-26-1900/"
+      }
+     ],
+     "consensus": "Solo Pickswise: Devils vincenti (quota tra 1.57 e 1.69 secondo il book)."
+    },
+    {
      "start": "2026-12-27T01:00:00Z",
      "comp": "NHL",
      "home": "Washington Capitals",
@@ -445,9 +546,17 @@
        "stars": null,
        "reason": "Capitals riposati con buoni trend da favorita in casa; Columbus vince spesso ai supplementari o ai rigori.",
        "url": "https://pickdawgz.com/nhl-picks/blue-jackets-vs-capitals-prediction-12-26-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Capitals vincente (3-Way Moneyline, solo tempi regolamentari)",
+       "odds": 1.83,
+       "stars": 3,
+       "reason": "Washington ha vinto 8 degli ultimi 10 scontri diretti; Logan Thompson 7-3 nelle ultime 10 partenze.",
+       "url": "https://www.pickswise.com/nhl/games/washington-capitals-columbus-blue-jackets-nhl-2026-12-26-2000/"
       }
      ],
-     "consensus": "Solo PickDawgz: Capitals vincenti nei tempi regolamentari, quota non indicata nell'articolo."
+     "consensus": "Accordo: PickDawgz e Pickswise entrambe sui Capitals vincenti nei tempi regolamentari (3-Way Moneyline, quota Pickswise 1.83)."
     },
     {
      "start": "2026-12-27T03:00:00Z",
