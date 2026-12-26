@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-26T17:14:13Z",
+ "updatedAt": "2026-12-26T18:10:11Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 7,
-     "note": "lista NBA non letta: WebFetch bloccato (richiesta di permesso non approvata, sessione automatica); mantenuti i 7 pick del 26/12 già presenti"
+     "status": "ok",
+     "count": 8,
+     "note": "letto l'articolo Suns-Mavericks del 26/12; pagina elenco NBA servita in copia del 25/12, mantenuti gli altri 7 pick del 26/12"
     },
     "pickswise": {
-     "status": "error",
+     "status": "ok",
      "count": 8,
-     "note": "pagina NBA picks non letta: WebFetch bloccato (richiesta di permesso non approvata, sessione automatica); mantenuti gli 8 pick già presenti"
+     "note": "pagina NBA picks letta: 8 partite del 26/12 con quota e stelle"
     },
     "cbs": {
      "status": "pending",
@@ -242,7 +242,7 @@
       {
        "src": "pickswise",
        "pick": "Under 222.5",
-       "odds": 1.93,
+       "odds": 1.9,
        "stars": 4,
        "reason": "Entrambe tra le peggiori in attacco e tra le migliori in difesa di recente; tendenza stagionale verso l'Under.",
        "url": "https://www.pickswise.com/nba/games/washington-wizards-portland-trail-blazers-nba-2026-12-26-1300/picks/"
@@ -267,7 +267,7 @@
       {
        "src": "pickswise",
        "pick": "Hawks -5.5",
-       "odds": 1.89,
+       "odds": 1.93,
        "stars": 2,
        "reason": "Charlotte senza Coby White e Moussa Diabate; Atlanta ha vinto entrambi i confronti stagionali.",
        "url": "https://www.pickswise.com/nba/games/atlanta-hawks-charlotte-hornets-nba-2026-12-26-1530/picks/"
@@ -292,7 +292,7 @@
       {
        "src": "pickswise",
        "pick": "Pacers -2.5",
-       "odds": 1.91,
+       "odds": 1.87,
        "stars": 3,
        "reason": "Indiana in buona forma; Utah 3-12 in casa in stagione.",
        "url": "https://www.pickswise.com/nba/games/utah-jazz-indiana-pacers-nba-2026-12-26-1700/picks/"
@@ -342,7 +342,7 @@
       {
        "src": "pickswise",
        "pick": "Raptors +3.5",
-       "odds": 1.95,
+       "odds": 1.91,
        "stars": 3,
        "reason": "Toronto senza Barnes ma Orlando senza Franz Wagner e 3-9 in casa.",
        "url": "https://www.pickswise.com/nba/games/orlando-magic-toronto-raptors-nba-2026-12-26-1900/picks/"
@@ -357,15 +357,23 @@
      "away": "Phoenix Suns",
      "picks": [
       {
+       "src": "pickdawgz",
+       "pick": "Mavericks -3.5",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Dallas 6-1 nelle ultime sette e più solida in difesa nonostante gli infortuni; Phoenix tra le peggiori difese per punti e tiro da tre.",
+       "url": "https://pickdawgz.com/nba-picks/suns-vs-mavericks-prediction-12-26-2026-nba-picks-today/"
+      },
+      {
        "src": "pickswise",
        "pick": "Suns +2.5",
-       "odds": 1.95,
+       "odds": 1.91,
        "stars": 3,
        "reason": "Phoenix in buona forma in trasferta; Dallas senza Kyrie Irving.",
        "url": "https://www.pickswise.com/nba/games/dallas-mavericks-phoenix-suns-nba-2026-12-26-2000/picks/"
       }
      ],
-     "consensus": "Solo Pickswise: la pagina partita ora indica Suns +2.5 (3 stelle), mentre un articolo Pickswise precedente suggeriva Mavericks -3.5: indicazioni interne contrastanti."
+     "consensus": "Disaccordo: PickDawgz su Mavericks -3.5, Pickswise su Suns +2.5 (3 stelle); le linee diverse (3.5 vs 2.5) lasciano una piccola finestra in cui vincerebbero entrambe."
     },
     {
      "start": "2026-12-27T01:00:00Z",
@@ -384,7 +392,7 @@
       {
        "src": "pickswise",
        "pick": "Bulls +4.5",
-       "odds": 1.95,
+       "odds": 1.91,
        "stars": 4,
        "reason": "Detroit senza le sue due stelle, all'ultima gara di un viaggio di quattro trasferte.",
        "url": "https://www.pickswise.com/nba/games/chicago-bulls-detroit-pistons-nba-2026-12-26-2000/picks/"
@@ -405,9 +413,17 @@
        "stars": null,
        "reason": "Clippers 2 vinte nelle ultime 17 e 1-14 in trasferta; Grizzlies 21-11 e 12-3 fuori casa.",
        "url": "https://pickdawgz.com/nba-picks/grizzlies-vs-clippers-prediction-12-26-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Grizzlies -8.5",
+       "odds": 1.87,
+       "stars": 3,
+       "reason": "Memphis ha tenuto le ultime quattro avversarie in trasferta sotto i 104 punti; Clippers 6-23 e senza Darius Garland.",
+       "url": "https://www.pickswise.com/nba/games/los-angeles-clippers-memphis-grizzlies-nba-2026-12-26-2230/"
       }
      ],
-     "consensus": "Solo PickDawgz: Grizzlies -8.5 in trasferta."
+     "consensus": "PickDawgz e Pickswise (3 stelle) concordano: Grizzlies -8.5 contro dei Clippers in grande difficoltà."
     }
    ]
   },
@@ -416,12 +432,12 @@
     "pickdawgz": {
      "status": "error",
      "count": 9,
-     "note": "lista NHL non letta: WebFetch bloccato (richiesta di permesso non approvata, sessione automatica); mantenuti i 9 pick del 26/12 già presenti"
+     "note": "nessuna pagina NHL nuova letta in questo giro (ricerche senza articoli del 26/12 nuovi); mantenuti i 9 pick del 26/12 già presenti"
     },
     "pickswise": {
      "status": "error",
      "count": 10,
-     "note": "pagina NHL picks non letta: WebFetch bloccato (richiesta di permesso non approvata, sessione automatica); mantenuti i 10 pick già presenti; 3-Way Moneyline vale solo nei tempi regolamentari"
+     "note": "pagina NHL picks servita in una copia di ottobre 2026 (non aggiornata); mantenuti i 10 pick del 26/12 già presenti; 3-Way Moneyline vale solo nei tempi regolamentari"
     },
     "cbs": {
      "status": "locked",
