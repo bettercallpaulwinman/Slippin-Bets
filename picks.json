@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T13:17:09Z",
+ "updatedAt": "2026-12-26T14:14:17Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 4,
-     "note": "articolo best bets del 26/12 (2 pick su partite coperte) + 2 pick del giro precedente; la pagina elenco WebFetch è una copia di ottobre"
+     "note": "pagina elenco non leggibile da WebFetch (accesso negato); mantenuti i 4 pick già letti dall'articolo best bets del 26/12 e dai giri precedenti"
     },
     "cbs": {
      "status": "pending",
@@ -355,7 +355,7 @@
     "pickswise": {
      "status": "error",
      "count": 2,
-     "note": "WebFetch restituisce solo una copia di ottobre della pagina NHL; mantenuti i 2 pick 3-Way Moneyline (solo tempi regolamentari) dei giri precedenti"
+     "note": "pagina NHL non leggibile da WebFetch (accesso negato); mantenuti i 2 pick 3-Way Moneyline (solo tempi regolamentari) dei giri precedenti"
     },
     "cbs": {
      "status": "locked",
@@ -528,12 +528,12 @@
     "pickswise": {
      "status": "error",
      "count": 6,
-     "note": "pagina NFL rifiutata da WebFetch in questo giro; mantenuti i pick del giro precedente (etichette di fiducia, non stelle)"
+     "note": "pagina NFL non leggibile da WebFetch in questo giro; mantenuti i pick del giro precedente (etichette di fiducia, non stelle)"
     },
     "cbs": {
-     "status": "error",
-     "count": 2,
-     "note": "pagina esperti rifiutata da WebFetch in questo giro; mantenute le maggioranze ATS lette nel giro precedente"
+     "status": "ok",
+     "count": 4,
+     "note": "2 maggioranze ATS degli esperti (giro precedente, pagina esperti non riletta) + 2 Over gratuiti del modello SportsLine del 26/12; lati ATS del modello a pagamento"
     }
    },
    "games": [
@@ -721,9 +721,17 @@
        "stars": null,
        "reason": "Partita alla portata contro Colts 4-10; Cincinnati ha bisogno della vittoria nella corsa AFC North.",
        "url": "https://pickdawgz.com/nfl-picks/bengals-vs-colts-prediction-12-26-2026-todays-nfl-picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Over 53.5 (modello SportsLine)",
+       "odds": null,
+       "stars": null,
+       "reason": "Il modello SportsLine (10.000 simulazioni) indica l'Over 53.5; il lato contro lo spread è riservato agli abbonati.",
+       "url": "https://www.cbssports.com/betting/news/bengals-colts-prediction-odds-time-2026-week-16-nfl-saturday-picks-bets/"
       }
      ],
-     "consensus": "Tutte le fonti su Cincinnati: PickDawgz e Pickswise Bengals -7, 6 su 7 esperti CBS Bengals -7; nell'articolo PickDawgz la tabella quote mostra però -8.5, linea forse cambiata."
+     "consensus": "Bengals favoriti per tutti: Pickswise, PickDawgz e 6 esperti CBS su 7 con Bengals -7; Over concorde tra Pickswise (53.5) e modello SportsLine (53.5). Attenzione: CBS riporta lo spread a Bengals -8.5, più alto del -7 delle altre fonti; il 'quasi 60%' del lato nascosto del modello non è verificabile."
     },
     {
      "start": "2026-12-27T01:00:00Z",
@@ -770,9 +778,17 @@
        "stars": null,
        "reason": "Trend di sistema a favore di Washington e attacco dei Vikings solo 28° per yard totali.",
        "url": "https://pickdawgz.com/nfl-picks/commanders-vs-vikings-prediction-12-26-2026-todays-nfl-picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Over 43 (modello SportsLine)",
+       "odds": null,
+       "stars": null,
+       "reason": "Il modello SportsLine proietta circa 43 punti totali e vede valore sull'Over dove i book danno 42.5; lato ATS riservato agli abbonati.",
+       "url": "https://www.cbssports.com/betting/news/vikings-commanders-prediction-odds-time-2026-nfl-week-16-saturday-picks/"
       }
      ],
-     "consensus": "PickDawgz e Pickswise su Commanders +7, mentre 5 su 7 esperti CBS scelgono Vikings -7; il 'sistema' di trend PickDawgz non è verificabile."
+     "consensus": "Disaccordo: Pickswise e PickDawgz prendono Commanders +7, mentre 5 esperti CBS su 7 scelgono Vikings -7. Sul totale contrasto netto: Pickswise Under 42.5, modello SportsLine Over 43 (linea quasi identica). Il lato del modello SportsLine resta riservato e non verificabile."
     }
    ]
   }
