@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-27T13:14:25Z",
+ "updatedAt": "2026-12-27T14:15:36Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
+     "status": "ok",
      "count": 8,
-     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — letti gli 8 articoli del 27/12"
+     "note": "articoli del 27/12 confermati dalla ricerca; pick letti nel giro delle 12:17"
     },
     "pickswise": {
      "status": "error",
      "count": 2,
-     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — pagina NBA picks servita in copia di ottobre; usato l'articolo best bets del 27/12 (3 pick, senza stelle; omesso il prop su Mobley in Cavaliers-Wizards perché orario e campo non indicati)"
+     "note": "pagine NBA servite in copia di ottobre; mantenuti i pick dell'articolo best bets del 27/12"
     },
     "cbs": {
-     "status": "error",
+     "status": "locked",
      "count": 0,
-     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — nessun articolo gratuito del modello SportsLine per domenica 27/12/2026; expert-picks a pagamento"
+     "note": "expert-picks a pagamento; nessun articolo gratuito del modello SportsLine per il 27/12"
     }
    },
    "games": [
@@ -427,19 +427,19 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 4,
-     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — letti i 4 articoli del 27/12"
+     "status": "ok",
+     "count": 6,
+     "note": "articoli del 27/12: Flyers-Blackhawks, Rangers-Blues, Stars-Canadiens, Oilers-Blue Jackets, Senators-Islanders, Avalanche-Ducks"
     },
     "pickswise": {
-     "status": "error",
-     "count": 0,
-     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — pagine NHL picks/predictions/best bets servite solo in copie di ottobre; nessun articolo del 27/12 trovato; mantenuti i pick precedenti"
+     "status": "ok",
+     "count": 4,
+     "note": "pick da pagine partita del 27/12; nessuna stella mostrata (solo fiducia 'Medium')"
     },
     "cbs": {
      "status": "locked",
      "count": 0,
-     "note": "expert picks NHL 'Subscriber Content'; nessun articolo gratuito SportsLine per il 27/12"
+     "note": "expert-picks a pagamento; nessun articolo gratuito del modello SportsLine trovato per il 27/12"
     }
    },
    "games": [
@@ -715,9 +715,42 @@
        "stars": null,
        "reason": "Flyers 5-1 nelle ultime sei, Blackhawks con 7 sconfitte nelle ultime 8 e battuti due volte la scorsa stagione.",
        "url": "https://pickdawgz.com/nhl-picks/flyers-vs-blackhawks-prediction-12-27-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Flyers vincente (3-Way Moneyline, solo tempi regolamentari)",
+       "odds": 2.2,
+       "stars": null,
+       "reason": "Chicago ultima nella Central e senza Bedard (IR), Philadelphia in buona serie. Fiducia 'Medium', nessuna stella indicata.",
+       "url": "https://www.pickswise.com/nhl/games/chicago-blackhawks-philadelphia-flyers-nhl-2026-12-27-1500/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (moneyline classica, supplementari inclusi)."
+     "consensus": "PickDawgz e Pickswise concordano sui Flyers vincenti; attenzione: il pick Pickswise è 3-Way Moneyline (vale solo nei tempi regolamentari)."
+    },
+    {
+     "start": "2026-12-27T22:00:00Z",
+     "comp": "NHL",
+     "home": "St. Louis Blues",
+     "away": "New York Rangers",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Blues vincente",
+       "odds": 1.77,
+       "stars": null,
+       "reason": "Rangers deboli in trasferta, Blues con quattro vittorie di fila e solidi in casa; Hofer previsto in porta.",
+       "url": "https://pickdawgz.com/nhl-picks/rangers-vs-blues-prediction-12-27-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Blues vincente",
+       "odds": 1.77,
+       "stars": null,
+       "reason": "Hofer titolare con .920 di parate, Rangers senza Shesterkin e in difficoltà lontano da casa. Fiducia 'Medium', nessuna stella.",
+       "url": "https://www.pickswise.com/nhl/games/st-louis-blues-new-york-rangers-nhl-2026-12-27-1700/picks/"
+      }
+     ],
+     "consensus": "Accordo pieno sui Blues vincenti. Quote incoerenti nell'articolo PickDawgz (-130 in tabella, -105 nel pick, ~-125 nel testo); l'assenza di Shesterkin 'per la stagione' non è verificata."
     },
     {
      "start": "2026-12-27T23:00:00Z",
@@ -754,6 +787,48 @@
      "consensus": "Solo PickDawgz; quota del pick (-185) diversa dalla tabella (-198)."
     },
     {
+     "start": "2026-12-28T00:00:00Z",
+     "comp": "NHL",
+     "home": "New Jersey Devils",
+     "away": "Boston Bruins",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Devils vincente (3-Way Moneyline, solo tempi regolamentari)",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Boston al secondo match in due giorni, senza Swayman e con un portiere richiamato d'urgenza; Devils in casa e secondo attacco della lega. Fiducia 'Medium'.",
+       "url": "https://www.pickswise.com/nhl/games/new-jersey-devils-boston-bruins-nhl-2026-12-27-1900/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise (Devils, 3-Way Moneyline valido solo nei tempi regolamentari); quote incoerenti sulla pagina: -110 nel testo contro -210/-294 nel moneyline a 2 vie."
+    },
+    {
+     "start": "2026-12-28T00:00:00Z",
+     "comp": "NHL",
+     "home": "Montreal Canadiens",
+     "away": "Dallas Stars",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Canadiens vincente",
+       "odds": 1.95,
+       "stars": null,
+       "reason": "Fattore campo con portieri equivalenti; cita un 'sistema' sui favoriti casalinghi di dicembre (40-11) e ritiene -105 una quota di valore.",
+       "url": "https://pickdawgz.com/nhl-picks/stars-vs-canadiens-prediction-12-27-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Stars vincente",
+       "odds": 1.87,
+       "stars": null,
+       "reason": "Buon penalty kill di Dallas e Johnston in forma; Montreal al secondo match in due giorni e mediocre in casa. Fiducia 'Medium'.",
+       "url": "https://www.pickswise.com/nhl/games/montr-al-canadiens-dallas-stars-nhl-2026-12-27-1900/picks/"
+      }
+     ],
+     "consensus": "Disaccordo: PickDawgz Canadiens, Pickswise Stars. Il 'sistema' 40-11 di PickDawgz non è verificabile e l'articolo contiene errori (cita i Bruins)."
+    },
+    {
      "start": "2026-12-28T01:00:00Z",
      "comp": "NHL",
      "home": "Anaheim Ducks",
@@ -775,63 +850,22 @@
   "nfl": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
+     "status": "ok",
      "count": 8,
-     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — letti gli 8 articoli di domenica 27/12 (Giants-Lions di lunedì sera è fuori finestra)"
+     "note": "pick della Week 17 letti nei giri precedenti di oggi; non riletti in questo giro"
     },
     "pickswise": {
-     "status": "error",
+     "status": "ok",
      "count": 18,
-     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — pagina predictions NFL letta: 2 pick per ciascuna delle 9 partite di domenica, con stelle"
+     "note": "pick della Week 17 letti nei giri precedenti di oggi; non riletti in questo giro"
     },
     "cbs": {
-     "status": "error",
+     "status": "ok",
      "count": 12,
-     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — pagina esperti Week 16 (gratuita): maggioranza ATS per 9 partite; + 3 pick gratuiti dall'articolo SportsLine, altri a pagamento"
+     "note": "pick della Week 17 letti nei giri precedenti di oggi; non riletti in questo giro"
     }
    },
    "games": [
-    {
-     "start": "2026-12-26T01:15:00Z",
-     "comp": "NFL – Week 16",
-     "home": "Seattle Seahawks",
-     "away": "Los Angeles Rams",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Over 40.5",
-       "odds": null,
-       "stars": null,
-       "reason": "Rientra nel 'sistema' dell'autore sui totali bassi (28-8-2 dal 2021 nelle division); Seattle a 33 punti di media nelle ultime 3.",
-       "url": "https://pickdawgz.com/nfl-picks/rams-vs-seahawks-prediction-12-25-2026-todays-nfl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Rams +3.5",
-       "odds": 1.91,
-       "stars": 5,
-       "reason": "Rams in forma, Davante Adams atteso in campo, prevista gara equilibrata (best bet).",
-       "url": "https://www.pickswise.com/nfl/games/seattle-seahawks-los-angeles-rams-nfl-2026-12-25-2015/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 39",
-       "odds": 1.91,
-       "stars": 4,
-       "reason": "Due difese solide e Rams che tenderanno a far scorrere il cronometro.",
-       "url": "https://www.pickswise.com/nfl/games/seattle-seahawks-los-angeles-rams-nfl-2026-12-25-2015/"
-      },
-      {
-       "src": "cbs",
-       "pick": "4 su 7 esperti: Rams +3.5",
-       "odds": null,
-       "stars": null,
-       "reason": "Esperti CBS contro lo spread (Week 16): 4 su Los Angeles +3.5, 3 su Seattle -3.5.",
-       "url": "https://www.cbssports.com/nfl/picks/experts/against-the-spread/16/"
-      }
-     ],
-     "consensus": "Prevalgono i Rams: Pickswise (5 stelle) Rams +3.5 e 4 su 7 esperti CBS, ma CBS molto divisa (3 sui Seahawks -3.5). Sul totale PickDawgz Over 40.5 contro Pickswise Under 39; il 'sistema' PickDawgz non è verificabile e la sua tabella dà 38.5; sulla presenza di Davante Adams Pickswise lo dava in campo, ma PickDawgz e l'anteprima SportsLine/CBS (aggiornata il 25/12) lo danno fuori: il motivo del pick Pickswise potrebbe essere superato."
-    },
     {
      "start": "2026-12-26T21:30:00Z",
      "comp": "NFL – Week 16",
