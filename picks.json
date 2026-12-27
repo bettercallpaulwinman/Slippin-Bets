@@ -1,66 +1,25 @@
 {
- "updatedAt": "2026-12-27T11:17:41Z",
+ "updatedAt": "2026-12-27T13:14:25Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 8,
-     "note": "letti gli 8 articoli del 27/12"
+     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — letti gli 8 articoli del 27/12"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "pagina NBA picks servita in copia di ottobre; usato l'articolo best bets del 27/12 (3 pick, senza stelle; omesso il prop su Mobley in Cavaliers-Wizards perché orario e campo non indicati)"
+     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — pagina NBA picks servita in copia di ottobre; usato l'articolo best bets del 27/12 (3 pick, senza stelle; omesso il prop su Mobley in Cavaliers-Wizards perché orario e campo non indicati)"
     },
     "cbs": {
-     "status": "pending",
+     "status": "error",
      "count": 0,
-     "note": "nessun articolo gratuito del modello SportsLine per domenica 27/12/2026; expert-picks a pagamento"
+     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — nessun articolo gratuito del modello SportsLine per domenica 27/12/2026; expert-picks a pagamento"
     }
    },
    "games": [
-    {
-     "start": "2026-12-26T01:00:00Z",
-     "comp": "NBA",
-     "home": "Minnesota Timberwolves",
-     "away": "Oklahoma City Thunder",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Thunder +5.5",
-       "odds": 1.92,
-       "stars": null,
-       "reason": "Minnesota 2-8 ATS nelle ultime 10 e con infortuni: valore sui punti dei Thunder.",
-       "url": "https://pickdawgz.com/nba-picks/thunder-vs-timberwolves-prediction-12-25-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 223.5",
-       "odds": 1.91,
-       "stars": 4,
-       "reason": "Assenze nei Thunder e partita attesa ad alto punteggio.",
-       "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-oklahoma-city-thunder-nba-2026-12-25-2000/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Timberwolves -3.5",
-       "odds": 1.93,
-       "stars": null,
-       "reason": "Infortuni OKC, terza gara in quattro sere e buon tiro da tre di Minnesota.",
-       "url": "https://www.pickswise.com/nba/news/nba-christmas-day-best-bets-picks-and-predictions-for-2026/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Timberwolves vincente (gamba di multipla)",
-       "odds": null,
-       "stars": null,
-       "reason": "Una delle cinque gambe della multipla di Natale di CBS (+610 complessiva).",
-       "url": "https://www.cbssports.com/betting/news/best-nba-christmas-day-odds-parlay-unwrapping-a-600-five-legger-featuring-spurs-knicks-76ers-lakers/"
-      }
-     ],
-     "consensus": "Disaccordo: PickDawgz sui Thunder +5.5, mentre Pickswise (articolo) e CBS stanno con i Timberwolves; Pickswise indica anche Over 223.5 (4 stelle), linea riportata in modo ambiguo (223.5/225.5)."
-    },
     {
      "start": "2026-12-26T03:30:00Z",
      "comp": "NBA",
@@ -468,14 +427,14 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 4,
-     "note": "letti i 4 articoli del 27/12"
+     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — letti i 4 articoli del 27/12"
     },
     "pickswise": {
      "status": "error",
      "count": 0,
-     "note": "pagine NHL picks/predictions/best bets servite solo in copie di ottobre; nessun articolo del 27/12 trovato; mantenuti i pick precedenti"
+     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — pagine NHL picks/predictions/best bets servite solo in copie di ottobre; nessun articolo del 27/12 trovato; mantenuti i pick precedenti"
     },
     "cbs": {
      "status": "locked",
@@ -816,19 +775,19 @@
   "nfl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 8,
-     "note": "letti gli 8 articoli di domenica 27/12 (Giants-Lions di lunedì sera è fuori finestra)"
+     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — letti gli 8 articoli di domenica 27/12 (Giants-Lions di lunedì sera è fuori finestra)"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 18,
-     "note": "pagina predictions NFL letta: 2 pick per ciascuna delle 9 partite di domenica, con stelle"
+     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — pagina predictions NFL letta: 2 pick per ciascuna delle 9 partite di domenica, con stelle"
     },
     "cbs": {
-     "status": "ok",
+     "status": "error",
      "count": 12,
-     "note": "pagina esperti Week 16 (gratuita): maggioranza ATS per 9 partite; + 3 pick gratuiti dall'articolo SportsLine, altri a pagamento"
+     "note": "pagina rifiutata da WebFetch in questo giro (14:20); mantenuti i pick letti alle 12:17 — pagina esperti Week 16 (gratuita): maggioranza ATS per 9 partite; + 3 pick gratuiti dall'articolo SportsLine, altri a pagamento"
     }
    },
    "games": [
