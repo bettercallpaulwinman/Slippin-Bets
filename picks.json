@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T16:15:26Z",
+ "updatedAt": "2026-12-27T17:09:54Z",
  "sports": {
   "nba": {
    "sources": {
@@ -10,8 +10,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 9,
-     "note": "7 pick dalla pagina NBA picks del 27/12 (con stelle); Wolves-Warriors e Grizzlies-Lakers dall'articolo best bets del 27/12"
+     "count": 11,
+     "note": "9 pick dalla pagina NBA picks del 27/12 (con stelle; Jazz-Kings e Hawks-Spurs aggiunti in questo giro, pagine partita non apribili); Wolves-Warriors e Grizzlies-Lakers dall'articolo best bets del 27/12"
     },
     "cbs": {
      "status": "locked",
@@ -244,14 +244,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Rockets -16.5",
-       "odds": 1.9,
+       "pick": "Rockets -17.5",
+       "odds": 1.95,
        "stars": 2,
        "reason": "Houston in forma e al completo, mentre OKC è senza l'intero quintetto titolare e altri giocatori chiave.",
        "url": "https://www.pickswise.com/nba/games/houston-rockets-oklahoma-city-thunder-nba-2026-12-27-1530/picks/"
       }
      ],
-     "consensus": "Accordo: PickDawgz (Rockets -14.5) e Pickswise (Rockets -16.5, 2 stelle) puntano entrambi su Houston contro uno spread molto ampio."
+     "consensus": "Accordo: PickDawgz (Rockets -14.5) e Pickswise (Rockets -17.5, 2 stelle, linea salita da -16.5) puntano entrambi su Houston contro uno spread molto ampio."
     },
     {
      "start": "2026-12-27T23:00:00Z",
@@ -350,9 +350,17 @@
        "stars": null,
        "reason": "Jazz attesi in reazione dopo la rimonta sfiorata della sera prima; Kings in difficoltà da sfavoriti in casa.",
        "url": "https://pickdawgz.com/nba-picks/jazz-vs-kings-prediction-12-27-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Jazz -2.5",
+       "odds": 1.91,
+       "stars": 3,
+       "reason": "Pagina della partita non apribile; pick, quota e stelle presi dalla pagina NBA picks di Pickswise.",
+       "url": "https://www.pickswise.com/nba/games/sacramento-kings-utah-jazz-nba-2026-12-27-1800/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz."
+     "consensus": "Accordo pieno: PickDawgz e Pickswise (3 stelle) scelgono entrambi Jazz -2.5 in trasferta."
     },
     {
      "start": "2026-12-28T00:00:00Z",
@@ -392,9 +400,17 @@
        "stars": null,
        "reason": "Spurs in possibile calo dopo la vittoria di Natale e senza Wembanyama; record di 14-20 contro lo spread.",
        "url": "https://pickdawgz.com/nba-picks/hawks-vs-spurs-prediction-12-27-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Hawks +5.5",
+       "odds": 1.93,
+       "stars": 3,
+       "reason": "Pagina della partita non apribile; pick, quota e stelle presi dalla pagina NBA picks di Pickswise.",
+       "url": "https://www.pickswise.com/nba/games/san-antonio-spurs-atlanta-hawks-nba-2026-12-27-1900/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (Hawks +5.5); Pickswise non ha pubblicato un pick su questa partita."
+     "consensus": "Accordo pieno: PickDawgz e Pickswise (3 stelle) scelgono entrambi Hawks +5.5 contro gli Spurs senza Wembanyama."
     },
     {
      "start": "2026-12-28T01:00:00Z",
