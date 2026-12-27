@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-27T17:09:54Z",
+ "updatedAt": "2026-12-27T18:14:51Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 10,
-     "note": "articoli del 27/12; aggiunti Hawks-Spurs e 76ers-Clippers in questo giro"
+     "note": "articoli del 27/12 letti nei giri precedenti; in questo giro la pagina elenco risultava ferma al 26/12"
     },
     "pickswise": {
      "status": "ok",
-     "count": 11,
-     "note": "9 pick dalla pagina NBA picks del 27/12 (con stelle; Jazz-Kings e Hawks-Spurs aggiunti in questo giro, pagine partita non apribili); Wolves-Warriors e Grizzlies-Lakers dall'articolo best bets del 27/12"
+     "count": 12,
+     "note": "10 pick dalla pagina NBA picks del 27/12 (con stelle; linee Wizards e Heat aggiornate, aggiunto Under Grizzlies-Lakers in questo giro); Wolves-Warriors e Grizzlies-Lakers lato anche dall'articolo best bets del 27/12"
     },
     "cbs": {
      "status": "locked",
@@ -261,14 +261,14 @@
      "picks": [
       {
        "src": "pickswise",
-       "pick": "Wizards +11.5",
-       "odds": 1.91,
+       "pick": "Wizards +9.5",
+       "odds": 1.95,
        "stars": 3,
        "reason": "Possibili rientri di Anthony Davis e Kyshawn George; Cleveland è la peggiore della lega contro lo spread e la linea pare troppo ampia.",
        "url": "https://www.pickswise.com/nba/games/cleveland-cavaliers-washington-wizards-nba-2026-12-27-1800/picks/"
       }
      ],
-     "consensus": "Solo Pickswise (Wizards +11.5, 3 stelle): nessun confronto possibile con altre fonti."
+     "consensus": "Solo Pickswise (Wizards +9.5, 3 stelle; la linea è scesa da +11.5): nessun confronto possibile con altre fonti."
     },
     {
      "start": "2026-12-27T23:00:00Z",
@@ -286,14 +286,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Heat -9.5",
-       "odds": 1.91,
+       "pick": "Heat -10.5",
+       "odds": 1.95,
        "stars": 2,
        "reason": "Miami vuole rialzarsi dopo due sconfitte; Charlotte ha giocato ad Atlanta il giorno prima e può calare nel finale.",
        "url": "https://www.pickswise.com/nba/games/miami-heat-charlotte-hornets-nba-2026-12-27-1800/picks/"
       }
      ],
-     "consensus": "Disaccordo sulla stessa linea: PickDawgz prende Hornets +9.5, Pickswise Heat -9.5 (2 stelle, fiducia bassa)."
+     "consensus": "Disaccordo: PickDawgz prende Hornets +9.5, Pickswise Heat -10.5 (2 stelle, fiducia bassa); la linea si è allargata di un punto."
     },
     {
      "start": "2026-12-27T23:00:00Z",
@@ -500,9 +500,17 @@
        "stars": null,
        "reason": "Lakers vincenti in 9 degli ultimi 10 confronti, Memphis con assenze.",
        "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-27-picks-predictions/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 221.5",
+       "odds": 1.94,
+       "stars": 4,
+       "reason": "Attacco dei Lakers in netto calo senza Doncic; Memphis ha una difesa top-10 ed è alla seconda gara in due giorni.",
+       "url": "https://www.pickswise.com/nba/picks"
       }
      ],
-     "consensus": "Disaccordo netto: PickDawgz sui Grizzlies +2.5, Pickswise sui Lakers -2.5."
+     "consensus": "Disaccordo sul lato: PickDawgz Grizzlies +2.5, articolo Pickswise Lakers -2.5; la pagina pick di Pickswise punta invece sull'Under 221.5 (4 stelle), compatibile con una gara a basso punteggio senza Doncic."
     }
    ]
   },
