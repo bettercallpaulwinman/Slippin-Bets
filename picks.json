@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-27T18:14:51Z",
+ "updatedAt": "2026-12-27T19:09:28Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 10,
-     "note": "articoli del 27/12 letti nei giri precedenti; in questo giro la pagina elenco risultava ferma al 26/12"
+     "note": "articoli del 27/12 letti nei giri precedenti; nessun articolo trovato per Wolves-Warriors e Wizards-Cavaliers"
     },
     "pickswise": {
      "status": "ok",
-     "count": 12,
-     "note": "10 pick dalla pagina NBA picks del 27/12 (con stelle; linee Wizards e Heat aggiornate, aggiunto Under Grizzlies-Lakers in questo giro); Wolves-Warriors e Grizzlies-Lakers lato anche dall'articolo best bets del 27/12"
+     "count": 13,
+     "note": "11 pick dalla pagina NBA picks del 27/12 (con stelle; aggiunto Warriors vincente e linea Hawks aggiornata a +4.5 in questo giro); Wolves-Warriors e Grizzlies-Lakers lato anche dall'articolo best bets del 27/12; Nets-Knicks non presente"
     },
     "cbs": {
      "status": "locked",
@@ -403,14 +403,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Hawks +5.5",
-       "odds": 1.93,
+       "pick": "Hawks +4.5",
+       "odds": 1.95,
        "stars": 3,
        "reason": "Pagina della partita non apribile; pick, quota e stelle presi dalla pagina NBA picks di Pickswise.",
        "url": "https://www.pickswise.com/nba/games/san-antonio-spurs-atlanta-hawks-nba-2026-12-27-1900/picks/"
       }
      ],
-     "consensus": "Accordo pieno: PickDawgz e Pickswise (3 stelle) scelgono entrambi Hawks +5.5 contro gli Spurs senza Wembanyama."
+     "consensus": "Accordo pieno: PickDawgz (Hawks +5.5) e Pickswise (Hawks +4.5, linea scesa) puntano sulla copertura di Atlanta contro degli Spurs pieni di assenze."
     },
     {
      "start": "2026-12-28T01:00:00Z",
@@ -450,9 +450,17 @@
        "stars": null,
        "reason": "Warriors 10-4 in casa, Timberwolves con 4 sconfitte nelle ultime 5.",
        "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-27-picks-predictions/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Warriors vincente",
+       "odds": 2.0,
+       "stars": 3,
+       "reason": "Wolves in trasferta e decimati dagli infortuni, Golden State in casa con Curry: trasferta più dura del previsto.",
+       "url": "https://www.pickswise.com/nba/games/golden-state-warriors-minnesota-timberwolves-nba-2026-12-27-2030/picks/"
       }
      ],
-     "consensus": "Solo Pickswise (articolo best bets, senza stelle)."
+     "consensus": "Solo Pickswise su questa gara: Warriors +1.5 nell'articolo best bets e Warriors vincente (3 stelle) nella pagina pick; quota +100 su FanDuel ma altri book danno i Warriors favoriti, prezzo da verificare. Nessun articolo PickDawgz trovato."
     },
     {
      "start": "2026-12-28T02:00:00Z",
