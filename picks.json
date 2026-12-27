@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:15:36Z",
+ "updatedAt": "2026-12-27T15:14:41Z",
  "sports": {
   "nba": {
    "sources": {
@@ -9,9 +9,9 @@
      "note": "articoli del 27/12 confermati dalla ricerca; pick letti nel giro delle 12:17"
     },
     "pickswise": {
-     "status": "error",
-     "count": 2,
-     "note": "pagine NBA servite in copia di ottobre; mantenuti i pick dell'articolo best bets del 27/12"
+     "status": "ok",
+     "count": 7,
+     "note": "5 pick dalla pagina NBA picks del 27/12 (con stelle); Wolves-Warriors e Grizzlies-Lakers dall'articolo best bets del 27/12"
     },
     "cbs": {
      "status": "locked",
@@ -274,9 +274,17 @@
        "stars": null,
        "reason": "Rockets riposati e in gran forma, Thunder con diverse assenze: difficile che tengano il ritmo.",
        "url": "https://pickdawgz.com/nba-picks/thunder-vs-rockets-prediction-12-27-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Rockets -16.5",
+       "odds": 1.91,
+       "stars": 2,
+       "reason": "Houston in forma e al completo, mentre OKC è senza l'intero quintetto titolare e altri giocatori chiave.",
+       "url": "https://www.pickswise.com/nba/games/houston-rockets-oklahoma-city-thunder-nba-2026-12-27-1530/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz; la linea del pick (-14.5) non coincide con la tabella quote (-15.5) e il testo è incoerente sulla presenza di Gilgeous-Alexander."
+     "consensus": "Accordo: PickDawgz (Rockets -14.5) e Pickswise (Rockets -16.5, 2 stelle) puntano entrambi su Houston contro uno spread molto ampio."
     },
     {
      "start": "2026-12-27T23:00:00Z",
@@ -308,9 +316,17 @@
        "stars": null,
        "reason": "Magic in forma (9 vinte su 13) contro Bucks con nove sconfitte di fila; linea giudicata bassa.",
        "url": "https://pickdawgz.com/nba-picks/bucks-vs-magic-prediction-12-27-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Magic -8.5",
+       "odds": 1.88,
+       "stars": 3,
+       "reason": "Bucks falcidiati dagli infortuni, nove sconfitte di fila e difesa in difficoltà; Orlando forte in difesa e sotto canestro.",
+       "url": "https://www.pickswise.com/nba/games/orlando-magic-milwaukee-bucks-nba-2026-12-27-1800/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz."
+     "consensus": "Accordo: PickDawgz (Magic -7.5) e Pickswise (Magic -8.5, 3 stelle) scelgono Orlando; la linea Pickswise è un punto più alta."
     },
     {
      "start": "2026-12-27T23:00:00Z",
@@ -325,9 +341,17 @@
        "stars": null,
        "reason": "Hornets caldissimi (7 vinte su 8), Heat reduci da due sconfitte pesanti: 9.5 punti sembrano troppi.",
        "url": "https://pickdawgz.com/nba-picks/hornets-vs-heat-prediction-12-27-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Heat -9.5",
+       "odds": 1.91,
+       "stars": 2,
+       "reason": "Miami vuole rialzarsi dopo due sconfitte; Charlotte ha giocato ad Atlanta il giorno prima e può calare nel finale.",
+       "url": "https://www.pickswise.com/nba/games/miami-heat-charlotte-hornets-nba-2026-12-27-1800/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz; l'articolo elenca soprattutto argomenti pro Heat pur scegliendo gli Hornets col vantaggio."
+     "consensus": "Disaccordo sulla stessa linea: PickDawgz prende Hornets +9.5, Pickswise Heat -9.5 (2 stelle, fiducia bassa)."
     },
     {
      "start": "2026-12-27T23:00:00Z",
@@ -345,6 +369,23 @@
       }
      ],
      "consensus": "Solo PickDawgz."
+    },
+    {
+     "start": "2026-12-27T23:00:00Z",
+     "comp": "NBA",
+     "home": "Cleveland Cavaliers",
+     "away": "Washington Wizards",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Wizards +11.5",
+       "odds": 1.91,
+       "stars": 3,
+       "reason": "Possibili rientri di Anthony Davis e Kyshawn George; Cleveland è la peggiore della lega contro lo spread e la linea pare troppo ampia.",
+       "url": "https://www.pickswise.com/nba/games/cleveland-cavaliers-washington-wizards-nba-2026-12-27-1800/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise (Wizards +11.5, 3 stelle): nessun confronto possibile con altre fonti."
     },
     {
      "start": "2026-12-28T00:00:00Z",
@@ -376,9 +417,17 @@
        "stars": null,
        "reason": "Dubbi sulla difesa e la continuità dei Nuggets; l'attacco Pacers può restare in partita nonostante back-to-back e assenza di Haliburton.",
        "url": "https://pickdawgz.com/nba-picks/pacers-vs-nuggets-prediction-12-27-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Nuggets -9.5",
+       "odds": 1.87,
+       "stars": 3,
+       "reason": "Indiana alla seconda sera di un back-to-back; Denver ha vinto 4 degli ultimi 5 scontri diretti con Jokic e Murray in forma.",
+       "url": "https://www.pickswise.com/nba/games/denver-nuggets-indiana-pacers-nba-2026-12-27-2000/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz."
+     "consensus": "Disaccordo sulla stessa linea: PickDawgz prende Pacers +9.5, Pickswise Nuggets -9.5 (3 stelle)."
     },
     {
      "start": "2026-12-28T01:30:00Z",
