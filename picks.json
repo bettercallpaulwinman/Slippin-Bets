@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T11:17:12Z",
+ "updatedAt": "2026-12-28T12:14:38Z",
  "sports": {
   "nba": {
    "sources": {
@@ -9,9 +9,9 @@
      "note": "articoli del 28/12: Pelicans-Raptors, Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 2,
-     "note": "pagina NBA picks con card del 28/12 (Warriors +9.5, Nuggets -5.5), con stelle"
+     "note": "pagina elenco servita come copia ferma a ottobre 2026; mantenuti i pick del 28/12 letti nel giro precedente"
     },
     "cbs": {
      "status": "locked",
@@ -20,31 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-27T00:00:00Z",
-     "comp": "NBA",
-     "home": "Orlando Magic",
-     "away": "Toronto Raptors",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Magic -3.5",
-       "odds": 1.91,
-       "stars": null,
-       "reason": "Orlando attesa in crescita in casa, Toronto rimaneggiata e sotto le attese.",
-       "url": "https://pickdawgz.com/nba-picks/raptors-vs-magic-prediction-12-26-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Raptors +3.5",
-       "odds": 1.91,
-       "stars": 3,
-       "reason": "Toronto senza Barnes ma Orlando senza Franz Wagner e 3-9 in casa.",
-       "url": "https://www.pickswise.com/nba/games/orlando-magic-toronto-raptors-nba-2026-12-26-1900/picks/"
-      }
-     ],
-     "consensus": "Disaccordo sulla stessa linea: PickDawgz Magic -3.5, Pickswise Raptors +3.5."
-    },
     {
      "start": "2026-12-27T01:00:00Z",
      "comp": "NBA",
@@ -514,9 +489,9 @@
      "note": "articoli del 28/12: Kings-Canucks, Sharks-Jets, Predators-Panthers"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 3,
-     "note": "pagina NHL picks con card del 28/12, con stelle"
+     "note": "pagina elenco servita come copia ferma a ottobre 2026; mantenuti i pick del 28/12 letti nel giro precedente"
     },
     "cbs": {
      "status": "locked",
@@ -525,140 +500,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-27T00:00:00Z",
-     "comp": "NHL",
-     "home": "Boston Bruins",
-     "away": "New York Islanders",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Islanders vincente",
-       "odds": 2.15,
-       "stars": null,
-       "reason": "Difesa e portiere dei Bruins in difficoltà, attacco degli Islanders in crescita.",
-       "url": "https://pickdawgz.com/nhl-picks/islanders-vs-bruins-prediction-12-26-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Islanders vincente",
-       "odds": 2.12,
-       "stars": 3,
-       "reason": "Boston tra le peggiori squadre della lega prima della pausa.",
-       "url": "https://www.pickswise.com/nhl/games/boston-bruins-new-york-islanders-nhl-2026-12-26-1900/picks/"
-      }
-     ],
-     "consensus": "PickDawgz e Pickswise concordano: Islanders vincente."
-    },
-    {
-     "start": "2026-12-27T00:00:00Z",
-     "comp": "NHL",
-     "home": "Carolina Hurricanes",
-     "away": "Pittsburgh Penguins",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Hurricanes -1.5 (puck line), in parte anche vincente",
-       "odds": 1.77,
-       "stars": null,
-       "reason": "Carolina (27-6) nettamente superiore; Pittsburgh concede circa 3,4 gol a partita.",
-       "url": "https://pickdawgz.com/nhl-picks/penguins-vs-hurricanes-prediction-12-26-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Hurricanes -1.5 (puck line)",
-       "odds": 1.69,
-       "stars": 4,
-       "reason": "Carolina solida nei due reparti; Pittsburgh 26ª per gol subiti (3.41 a partita).",
-       "url": "https://www.pickswise.com/nhl/games/carolina-hurricanes-pittsburgh-penguins-nhl-2026-12-26-1900/picks/"
-      }
-     ],
-     "consensus": "PickDawgz e Pickswise concordano: Hurricanes -1.5 (puck line)."
-    },
-    {
-     "start": "2026-12-27T00:00:00Z",
-     "comp": "NHL",
-     "home": "Minnesota Wild",
-     "away": "Winnipeg Jets",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Under 6",
-       "odds": 1.88,
-       "stars": 3,
-       "reason": "Winnipeg 2.85 gol a partita in trasferta; Minnesota mai oltre 3 gol nelle ultime 5.",
-       "url": "https://www.pickswise.com/nhl/games/minnesota-wild-winnipeg-jets-nhl-2026-12-26-1900/picks/"
-      }
-     ],
-     "consensus": "Solo Pickswise: Under 6."
-    },
-    {
-     "start": "2026-12-27T00:00:00Z",
-     "comp": "NHL",
-     "home": "Montreal Canadiens",
-     "away": "Toronto Maple Leafs",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Canadiens vincente",
-       "odds": 1.56,
-       "stars": null,
-       "reason": "Favorita di casa riposata in un derby di dicembre; Toronto con sei sconfitte di fila in trasferta.",
-       "url": "https://pickdawgz.com/nhl-picks/maple-leafs-vs-canadiens-prediction-12-26-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 6.5",
-       "odds": 1.77,
-       "stars": 2,
-       "reason": "Due attacchi poco prolifici e portieri altalenanti.",
-       "url": "https://www.pickswise.com/nhl/games/montr-al-canadiens-toronto-maple-leafs-nhl-2026-12-26-1900/picks/"
-      }
-     ],
-     "consensus": "PickDawgz Canadiens vincente, Pickswise Under 6.5 (2 stelle): mercati diversi, compatibili."
-    },
-    {
-     "start": "2026-12-27T00:00:00Z",
-     "comp": "NHL",
-     "home": "Nashville Predators",
-     "away": "Detroit Red Wings",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Red Wings vincente",
-       "odds": 2.15,
-       "stars": null,
-       "reason": "Buon momento del portiere Postava e quota di Nashville giudicata troppo alta per una gara a basso punteggio.",
-       "url": "https://pickdawgz.com/nhl-picks/red-wings-vs-predators-prediction-12-26-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 6.5",
-       "odds": 1.74,
-       "stars": 4,
-       "reason": "Portiere rookie dei Red Wings e buona difesa sui tiri, Nashville fatica a segnare.",
-       "url": "https://www.pickswise.com/nhl/games/nashville-predators-detroit-red-wings-nhl-2026-12-26-1900/picks/"
-      }
-     ],
-     "consensus": "PickDawgz Red Wings vincente, Pickswise Under 6.5 (4 stelle): mercati diversi, compatibili con una gara a basso punteggio."
-    },
-    {
-     "start": "2026-12-27T00:00:00Z",
-     "comp": "NHL",
-     "home": "New Jersey Devils",
-     "away": "Buffalo Sabres",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Devils vincente",
-       "odds": 1.69,
-       "stars": 3,
-       "reason": "New Jersey attesa in reazione dopo due sconfitte di fila prima della pausa.",
-       "url": "https://www.pickswise.com/nhl/games/buffalo-sabres-new-jersey-devils-nhl-2026-12-26-1900/picks/"
-      }
-     ],
-     "consensus": "Solo Pickswise: Devils vincente (moneyline)."
-    },
     {
      "start": "2026-12-27T01:00:00Z",
      "comp": "NHL",
