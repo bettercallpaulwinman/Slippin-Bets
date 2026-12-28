@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-28T14:15:08Z",
+ "updatedAt": "2026-12-28T15:14:04Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 4,
-     "note": "articoli del 28/12: Pelicans-Raptors, Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets"
+     "note": "articoli del 28/12: Pelicans-Raptors, Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets; giro 16:08 non riletta (pagina non aperta da WebFetch), restano i pick del giro precedente"
     },
     "pickswise": {
      "status": "ok",
      "count": 3,
-     "note": "pagina elenco aggiornata al 28/12: Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets (Pelicans-Raptors assente)"
+     "note": "pagina elenco aggiornata al 28/12: Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets (Pelicans-Raptors assente); giro 16:08 non riletta (pagina non aperta da WebFetch), restano i pick del giro precedente"
     },
     "cbs": {
      "status": "locked",
@@ -444,7 +444,7 @@
     "pickdawgz": {
      "status": "ok",
      "count": 4,
-     "note": "articoli del 28/12: Red Wings-Sabres, Kings-Canucks, Sharks-Jets, Predators-Panthers"
+     "note": "articoli del 28/12: Red Wings-Sabres, Kings-Canucks, Sharks-Jets, Predators-Panthers; giro 16:08 non riletta (pagina non aperta da WebFetch), restano i pick del giro precedente"
     },
     "pickswise": {
      "status": "ok",
@@ -458,81 +458,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-27T03:00:00Z",
-     "comp": "NHL",
-     "home": "Calgary Flames",
-     "away": "Vancouver Canucks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Flames -1.5 (puck line)",
-       "odds": 2.36,
-       "stars": null,
-       "reason": "Vancouver ha perso 12 delle ultime 14; Calgary superiore e di nuovo in casa dopo 18 giorni.",
-       "url": "https://pickdawgz.com/nhl-picks/canucks-vs-flames-prediction-12-26-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Flames vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 2.0,
-       "stars": 4,
-       "reason": "Vancouver ultima in NHL con oltre 4 gol subiti a partita.",
-       "url": "https://www.pickswise.com/nhl/games/calgary-flames-vancouver-canucks-nhl-2026-12-26-2200/picks/"
-      }
-     ],
-     "consensus": "Concordano sui Flames: Pickswise vincente nei regolamentari (3-Way), PickDawgz Flames -1.5 (puck line)."
-    },
-    {
-     "start": "2026-12-27T03:00:00Z",
-     "comp": "NHL",
-     "home": "Los Angeles Kings",
-     "away": "Utah Mammoth",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Mammoth vincente",
-       "odds": 1.85,
-       "stars": null,
-       "reason": "Utah squadra migliore e attesa al riscatto dopo due ko esterni; Kings 2-5 nelle ultime 7.",
-       "url": "https://pickdawgz.com/nhl-picks/mammoth-vs-kings-prediction-12-26-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 6",
-       "odds": 2.0,
-       "stars": 3,
-       "reason": "Power play di Utah in trasferta al 31%: attesi gol da entrambe le parti.",
-       "url": "https://www.pickswise.com/nhl/games/los-angeles-kings-utah-mammoth-nhl-2026-12-26-2200/picks/"
-      }
-     ],
-     "consensus": "PickDawgz Mammoth vincente, Pickswise Over 6: mercati diversi, non in contrasto."
-    },
-    {
-     "start": "2026-12-27T03:00:00Z",
-     "comp": "NHL",
-     "home": "San Jose Sharks",
-     "away": "Vegas Golden Knights",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Sharks vincente",
-       "odds": 2.4,
-       "stars": null,
-       "reason": "Vegas 1-5 nelle ultime sei con soli 15 gol; San Jose ha vinto cinque di fila e i due precedenti stagionali.",
-       "url": "https://pickdawgz.com/nhl-picks/golden-knights-vs-sharks-prediction-12-26-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Golden Knights vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 2.0,
-       "stars": 4,
-       "reason": "Vegas superiore; San Jose concede quasi 3.7 gol a sera e soffre in inferiorità.",
-       "url": "https://www.pickswise.com/nhl/games/san-jose-sharks-vegas-golden-knights-nhl-2026-12-26-2200/picks/"
-      }
-     ],
-     "consensus": "Disaccordo: Pickswise Golden Knights vincente nei regolamentari (3-Way, 4 stelle), PickDawgz Sharks vincente."
-    },
     {
      "start": "2026-12-27T20:00:00Z",
      "comp": "NHL",
