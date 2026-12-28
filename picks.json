@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T19:10:23Z",
+ "updatedAt": "2026-12-28T22:09:43Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 4,
-     "note": "pagina elenco del 28/12 riletta alle 20:10: nessun cambio di pick (tabella stelle con linee diverse di mezzo punto per Pelicans-Raptors e Celtics)"
+     "note": "pick del 28/12 letti nei giri precedenti e mantenuti; alle 23:08 WebFetch ha restituito una copia vecchia (ottobre) della pagina elenco"
     },
     "cbs": {
      "status": "ok",
@@ -456,7 +456,7 @@
     "pickswise": {
      "status": "ok",
      "count": 7,
-     "note": "pick del 28/12 letti nei giri precedenti e mantenuti; alle 20:10 WebFetch ha restituito una copia vecchia della pagina elenco"
+     "note": "pagina elenco del 28/12 riletta alle 23:08: stessi 6 pick serali, aggiornate le quote di Red Wings-Sabres (Over 6) e Lightning-Hurricanes"
     },
     "cbs": {
      "status": "ok",
@@ -682,7 +682,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6",
-       "odds": 1.98,
+       "odds": 1.96,
        "stars": 3,
        "reason": "Almeno sette gol in quattro delle ultime cinque di Buffalo; entrambe concedono più di tre gol a partita.",
        "url": "https://www.pickswise.com/nhl/games/buffalo-sabres-detroit-red-wings-nhl-2026-12-28-1900/picks/"
@@ -765,7 +765,7 @@
       {
        "src": "pickswise",
        "pick": "Hurricanes vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 1.74,
+       "odds": 1.69,
        "stars": 4,
        "reason": "Carolina concede solo 22,8 tiri a partita ed è 14-2-2 in casa.",
        "url": "https://www.pickswise.com/nhl/games/carolina-hurricanes-tampa-bay-lightning-nhl-2026-12-28-1900/"
@@ -859,7 +859,7 @@
     "pickswise": {
      "status": "ok",
      "count": 2,
-     "note": "pagina partita Giants-Lions (stelle non indicate); la pagina elenco NFL letta era una copia vecchia"
+     "note": "pick Giants-Lions dei giri precedenti mantenuti; alle 23:08 la pagina partita non si è aperta"
     },
     "cbs": {
      "status": "ok",
