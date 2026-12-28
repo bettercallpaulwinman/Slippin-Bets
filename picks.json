@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T13:14:48Z",
+ "updatedAt": "2026-12-28T14:15:08Z",
  "sports": {
   "nba": {
    "sources": {
@@ -404,7 +404,7 @@
       {
        "src": "pickswise",
        "pick": "Warriors +9.5",
-       "odds": 1.91,
+       "odds": 1.93,
        "stars": 3,
        "reason": "Phoenix con poco riposo dopo due sconfitte e senza Curry (in attesa di risonanza al ginocchio): difficile che vinca di 10+.",
        "url": "https://www.pickswise.com/nba/games/phoenix-suns-golden-state-warriors-nba-2026-12-28-2100/picks/"
@@ -443,13 +443,13 @@
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 3,
-     "note": "articoli del 28/12: Kings-Canucks, Sharks-Jets, Predators-Panthers"
+     "count": 4,
+     "note": "articoli del 28/12: Red Wings-Sabres, Kings-Canucks, Sharks-Jets, Predators-Panthers"
     },
     "pickswise": {
      "status": "ok",
-     "count": 3,
-     "note": "pagina elenco aggiornata al 28/12: Golden Knights-Wild, Red Wings-Sabres, Kings-Canucks"
+     "count": 6,
+     "note": "pagina elenco del 28/12: Golden Knights-Wild, Red Wings-Sabres, Oilers-Capitals, Sharks-Jets, Lightning-Hurricanes, Kings-Canucks"
     },
     "cbs": {
      "status": "locked",
@@ -734,13 +734,21 @@
       {
        "src": "pickswise",
        "pick": "Over 6",
-       "odds": 1.93,
+       "odds": 1.97,
        "stars": 3,
        "reason": "Almeno sette gol in quattro delle ultime cinque di Buffalo; entrambe concedono più di tre gol a partita.",
        "url": "https://www.pickswise.com/nhl/games/buffalo-sabres-detroit-red-wings-nhl-2026-12-28-1900/picks/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Sabres vincente",
+       "odds": 1.7,
+       "stars": null,
+       "reason": "Buffalo è 6-0 nelle ultime sei partite serali; Detroit da sfavorita in trasferta non copre la puck line da 4 gare su 5.",
+       "url": "https://pickdawgz.com/nhl-picks/red-wings-vs-sabres-prediction-12-28-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Solo Pickswise: Over 6."
+     "consensus": "Fonti compatibili su mercati diversi: PickDawgz punta sui Sabres vincenti, Pickswise sull'Over 6 (Sabres con 7+ gol totali in 4 delle ultime 5)."
     },
     {
      "start": "2026-12-29T00:00:00Z",
@@ -760,6 +768,40 @@
      "consensus": "Solo PickDawgz: Predators sfavoriti vincenti."
     },
     {
+     "start": "2026-12-29T00:00:00Z",
+     "comp": "NHL",
+     "home": "Washington Capitals",
+     "away": "Edmonton Oilers",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Capitals vincente",
+       "odds": 1.65,
+       "stars": 3,
+       "reason": "I Capitals hanno vinto 7 delle ultime 10 e sono il quarto attacco della lega.",
+       "url": "https://www.pickswise.com/nhl/games/washington-capitals-edmonton-oilers-nhl-2026-12-28-1900/"
+      }
+     ],
+     "consensus": "Solo Pickswise ha un pronostico su questa partita."
+    },
+    {
+     "start": "2026-12-29T00:00:00Z",
+     "comp": "NHL",
+     "home": "Carolina Hurricanes",
+     "away": "Tampa Bay Lightning",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Hurricanes vincente (3-Way Moneyline, solo tempi regolamentari)",
+       "odds": 1.77,
+       "stars": 4,
+       "reason": "Carolina concede solo 22,8 tiri a partita ed è 14-2-2 in casa.",
+       "url": "https://www.pickswise.com/nhl/games/carolina-hurricanes-tampa-bay-lightning-nhl-2026-12-28-1900/"
+      }
+     ],
+     "consensus": "Solo Pickswise ha un pronostico su questa partita. Il 3-Way Moneyline vale solo nei tempi regolamentari."
+    },
+    {
      "start": "2026-12-29T01:00:00Z",
      "comp": "NHL",
      "home": "Winnipeg Jets",
@@ -772,9 +814,17 @@
        "stars": null,
        "reason": "Sharks con sei vittorie di fila e gli ultimi tre scontri diretti vinti: valore sullo sfavorito in trasferta.",
        "url": "https://pickdawgz.com/nhl-picks/sharks-vs-jets-prediction-12-28-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Jets vincente",
+       "odds": 1.69,
+       "stars": 4,
+       "reason": "I Sharks sono 29° per gol subiti (3,63 a gara) e 9-11-2 in trasferta.",
+       "url": "https://www.pickswise.com/nhl/games/winnipeg-jets-san-jose-sharks-nhl-2026-12-28-1900/"
       }
      ],
-     "consensus": "Solo PickDawgz: Sharks sfavoriti vincenti."
+     "consensus": "Disaccordo netto: PickDawgz punta sui Sharks vincenti da sfavoriti, Pickswise (4 stelle) sui Jets vincenti."
     },
     {
      "start": "2026-12-29T02:30:00Z",
