@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-28T17:10:01Z",
+ "updatedAt": "2026-12-28T18:09:41Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 4,
-     "note": "articoli del 28/12: Pelicans-Raptors, Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets (giro 18:10: pick dei giri precedenti mantenuti)"
+     "note": "articoli del 28/12: Pelicans-Raptors, Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets (giro 19:10: pick dei giri precedenti mantenuti)"
     },
     "pickswise": {
      "status": "ok",
-     "count": 3,
-     "note": "pagina elenco del 28/12 riletta alle 18:10: Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets (Pelicans-Raptors assente)"
+     "count": 4,
+     "note": "pagina elenco del 28/12 riletta alle 19:10: ora anche Pelicans-Raptors (Under, 4 stelle)"
     },
     "cbs": {
      "status": "ok",
@@ -335,15 +335,23 @@
        "url": "https://pickdawgz.com/nba-picks/pelicans-vs-raptors-prediction-12-28-2026-nba-picks-today/"
       },
       {
+       "src": "pickswise",
+       "pick": "Under 222.5",
+       "odds": 1.95,
+       "stars": 4,
+       "reason": "Pick dalla pagina elenco Pickswise (fiducia 'High'); la motivazione dell'articolo non è stata letta. Linea indicata tra 222.5 e 223.5.",
+       "url": "https://www.pickswise.com/nba/games/toronto-raptors-new-orleans-pelicans-nba-2026-12-28-1930/"
+      },
+      {
        "src": "cbs",
        "pick": "Graves Over 5.5 rimbalzi",
        "odds": 2.18,
        "stars": null,
-       "reason": "Prop gratuita dell'esperto CBS \"Prop Bet Guy\" sul giocatore dei Raptors; motivazione non riportata.",
+       "reason": "Graves ha preso 6+ rimbalzi in 10 delle 15 gare con 20+ minuti e Scottie Barnes è assente (esperto CBS Prop Bet Guy).",
        "url": "https://www.cbssports.com/nba/picks/"
       }
      ],
-     "consensus": "PickDawgz su Pelicans +5.5; CBS solo una prop sui rimbalzi di Graves (Raptors), nessuna indicazione sull'esito; Pickswise non elenca questa partita."
+     "consensus": "Mercati diversi: PickDawgz su Pelicans +5.5, Pickswise (4 stelle) su Under 222.5, CBS una prop sui rimbalzi di Graves; nessun contrasto diretto, ma nessun accordo sullo stesso esito. Pickswise riporta 222.5 e 223.5 in punti diversi della scheda."
     },
     {
      "start": "2026-12-29T01:00:00Z",
@@ -840,7 +848,7 @@
     "cbs": {
      "status": "ok",
      "count": 2,
-     "note": "esperti ATS Week 16 (gratuito) + articolo modello SportsLine (solo totale; spread a pagamento)"
+     "note": "esperti ATS Week 16 (gratuito) + articolo modello SportsLine (totale; spread a pagamento). Articolo SportsLine MNF aggiornato: linea Lions -7, totale 50.5"
     }
    },
    "games": [
