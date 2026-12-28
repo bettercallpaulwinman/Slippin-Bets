@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-28T18:09:41Z",
+ "updatedAt": "2026-12-28T19:10:23Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 4,
-     "note": "articoli del 28/12: Pelicans-Raptors, Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets (giro 19:10: pick dei giri precedenti mantenuti)"
+     "note": "articoli del 28/12: Pelicans-Raptors, Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets (pick dei giri precedenti mantenuti)"
     },
     "pickswise": {
      "status": "ok",
      "count": 4,
-     "note": "pagina elenco del 28/12 riletta alle 19:10: ora anche Pelicans-Raptors (Under, 4 stelle)"
+     "note": "pagina elenco del 28/12 riletta alle 20:10: nessun cambio di pick (tabella stelle con linee diverse di mezzo punto per Pelicans-Raptors e Celtics)"
     },
     "cbs": {
      "status": "ok",
@@ -456,12 +456,12 @@
     "pickswise": {
      "status": "ok",
      "count": 7,
-     "note": "pagina elenco del 28/12 riletta alle 18:10: tutte e 7 le partite"
+     "note": "pick del 28/12 letti nei giri precedenti e mantenuti; alle 20:10 WebFetch ha restituito una copia vecchia della pagina elenco"
     },
     "cbs": {
      "status": "ok",
-     "count": 2,
-     "note": "pagina gratuita cbssports.com/nhl/picks: 2 prop di esperti SportsLine; expert-picks a pagamento"
+     "count": 4,
+     "note": "pagina gratuita cbssports.com/nhl/picks: 4 pick di esperti del 28/12 (prop e puck line); expert-picks a pagamento"
     }
    },
    "games": [
@@ -661,9 +661,17 @@
        "stars": null,
        "reason": "Vegas in calo, Minnesota ha battuto i Knights di recente ed è solida in casa con un buon portiere; orario pomeridiano a favore.",
        "url": "https://pickdawgz.com/nhl-picks/golden-knights-vs-wild-prediction-12-28-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Eichel segna (marcatore in qualsiasi momento)",
+       "odds": 2.7,
+       "stars": null,
+       "reason": "Eichel è tornato a segnare dopo la pausa natalizia e Vegas dovrebbe trovare la rete spesso contro Gustavsson (3.58 gol subiti a partita).",
+       "url": "https://www.cbssports.com/nhl/picks/"
       }
      ],
-     "consensus": "Accordo pieno: PickDawgz e Pickswise (3 stelle) sui Wild vincenti; quote tra -145 e -150, con Bet365 molto più bassa (-200)."
+     "consensus": "PickDawgz e Pickswise (3 stelle) concordano sui Wild vincenti (quote tra -145 e -150, Bet365 a -200); l'esperto CBS punta invece su un gol di Eichel, prop che va nella direzione opposta."
     },
     {
      "start": "2026-12-29T00:00:00Z",
@@ -769,9 +777,17 @@
        "stars": null,
        "reason": "Basato su un 'sistema' per sfavorite in trasferta reduci da sconfitta con una rivale di division (28-14 secondo l'autore).",
        "url": "https://pickdawgz.com/nhl-picks/lightning-vs-hurricanes-prediction-12-28-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Hurricanes -1.5 (puck line)",
+       "odds": 2.21,
+       "stars": null,
+       "reason": "Carolina in forma vince spesso con due o più gol di scarto, mentre Tampa ha perso con quel margine la maggior parte delle gare.",
+       "url": "https://www.cbssports.com/nhl/picks/"
       }
      ],
-     "consensus": "Disaccordo: Pickswise (4 stelle) sugli Hurricanes nel 3-Way Moneyline (vale solo nei tempi regolamentari), PickDawgz sui Lightning sfavoriti per un 'sistema' storico non verificabile; quota PickDawgz incoerente (+180 in tabella, +166 nel pick)."
+     "consensus": "Pickswise (4 stelle, 3-Way Moneyline: vale solo nei tempi regolamentari) e l'esperto CBS (Hurricanes -1.5) concordano su Carolina; PickDawgz in disaccordo sui Lightning sfavoriti per un 'sistema' storico non verificabile, con quota incoerente (+180 in tabella, +166 nel pick)."
     },
     {
      "start": "2026-12-29T01:00:00Z",
