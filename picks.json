@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-28T15:14:04Z",
+ "updatedAt": "2026-12-28T16:15:21Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 4,
-     "note": "articoli del 28/12: Pelicans-Raptors, Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets; giro 16:08 non riletta (pagina non aperta da WebFetch), restano i pick del giro precedente"
+     "note": "articoli del 28/12: Pelicans-Raptors, Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets; giro 17:08 pagina elenco NBA rifiutata da WebFetch, restano i pick dei giri precedenti"
     },
     "pickswise": {
      "status": "ok",
      "count": 3,
-     "note": "pagina elenco aggiornata al 28/12: Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets (Pelicans-Raptors assente); giro 16:08 non riletta (pagina non aperta da WebFetch), restano i pick del giro precedente"
+     "note": "pagina elenco del 28/12 riletta alle 17:08: Cavaliers-Celtics, Warriors-Suns, Timberwolves-Nuggets (Pelicans-Raptors assente)"
     },
     "cbs": {
      "status": "locked",
@@ -20,31 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-27T03:30:00Z",
-     "comp": "NBA",
-     "home": "Los Angeles Clippers",
-     "away": "Memphis Grizzlies",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Grizzlies -8.5",
-       "odds": 1.89,
-       "stars": null,
-       "reason": "Clippers 2 vinte nelle ultime 17 e 1-14 in trasferta; Grizzlies 21-11 e 12-3 fuori casa.",
-       "url": "https://pickdawgz.com/nba-picks/grizzlies-vs-clippers-prediction-12-26-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Grizzlies -8.5",
-       "odds": 1.87,
-       "stars": 3,
-       "reason": "Memphis ha tenuto le ultime quattro avversarie in trasferta sotto i 104 punti; Clippers 6-23 e senza Darius Garland.",
-       "url": "https://www.pickswise.com/nba/games/los-angeles-clippers-memphis-grizzlies-nba-2026-12-26-2230/"
-      }
-     ],
-     "consensus": "PickDawgz e Pickswise (3 stelle) concordano: Grizzlies -8.5 contro dei Clippers in grande difficoltà."
-    },
     {
      "start": "2026-12-27T20:30:00Z",
      "comp": "NBA",
@@ -379,7 +354,7 @@
       {
        "src": "pickswise",
        "pick": "Celtics -10.5",
-       "odds": 1.95,
+       "odds": 1.96,
        "stars": 3,
        "reason": "Cavaliers alla seconda sera di un back-to-back, Celtics riposati e in striscia di 12 vittorie: attesa una vittoria larga in casa.",
        "url": "https://www.pickswise.com/nba/games/boston-celtics-cleveland-cavaliers-nba-2026-12-28-2000/picks/"
@@ -410,7 +385,7 @@
        "url": "https://www.pickswise.com/nba/games/phoenix-suns-golden-state-warriors-nba-2026-12-28-2100/picks/"
       }
      ],
-     "consensus": "Accordo pieno: entrambe le fonti su Warriors +9.5 (3 stelle Pickswise), quote 1.96 e 1.91."
+     "consensus": "Accordo pieno: entrambe le fonti su Warriors +9.5 (3 stelle Pickswise), quote 1.96 e 1.93."
     },
     {
      "start": "2026-12-29T03:30:00Z",
@@ -429,7 +404,7 @@
       {
        "src": "pickswise",
        "pick": "Nuggets -5.5",
-       "odds": 1.95,
+       "odds": 1.93,
        "stars": 5,
        "reason": "Wolves reduci da una sconfitta di un punto con rotazione corta; Nuggets in serie positiva e favoriti a staccarsi in casa.",
        "url": "https://www.pickswise.com/nba/games/denver-nuggets-minnesota-timberwolves-nba-2026-12-28-2230/picks/"
@@ -443,13 +418,13 @@
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 4,
-     "note": "articoli del 28/12: Red Wings-Sabres, Kings-Canucks, Sharks-Jets, Predators-Panthers; giro 16:08 non riletta (pagina non aperta da WebFetch), restano i pick del giro precedente"
+     "count": 7,
+     "note": "articoli del 28/12: Golden Knights-Wild, Red Wings-Sabres, Predators-Panthers, Oilers-Capitals, Lightning-Hurricanes, Sharks-Jets, Kings-Canucks"
     },
     "pickswise": {
      "status": "ok",
-     "count": 6,
-     "note": "pagina elenco del 28/12: Golden Knights-Wild, Red Wings-Sabres, Oilers-Capitals, Sharks-Jets, Lightning-Hurricanes, Kings-Canucks"
+     "count": 7,
+     "note": "pagina elenco del 28/12: tutte e 7 le partite"
     },
     "cbs": {
      "status": "locked",
@@ -646,9 +621,17 @@
        "stars": 3,
        "reason": "Minnesota reduce da tre sconfitte ma solida in casa; Vegas fatica a chiudere le partite.",
        "url": "https://www.pickswise.com/nhl/games/minnesota-wild-vegas-golden-knights-nhl-2026-12-28-1400/picks/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Wild vincente",
+       "odds": 1.69,
+       "stars": null,
+       "reason": "Vegas in calo, Minnesota ha battuto i Knights di recente ed è solida in casa con un buon portiere; orario pomeridiano a favore.",
+       "url": "https://pickdawgz.com/nhl-picks/golden-knights-vs-wild-prediction-12-28-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Solo Pickswise: Wild vincente; quote dei book molto diverse (-150 DraftKings contro -192 Bet365)."
+     "consensus": "Accordo pieno: PickDawgz e Pickswise (3 stelle) sui Wild vincenti; quote tra -145 e -150, con Bet365 molto più bassa (-200)."
     },
     {
      "start": "2026-12-29T00:00:00Z",
@@ -688,9 +671,17 @@
        "stars": null,
        "reason": "Nashville ha vinto quattro trasferte di fila, buona difesa e penalty kill, e quattro delle ultime cinque visite in Florida.",
        "url": "https://pickdawgz.com/nhl-picks/predators-vs-panthers-prediction-12-28-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 6.5",
+       "odds": 1.83,
+       "stars": 3,
+       "reason": "Nashville viene da partite a basso punteggio; entrambe hanno portieri sopra la media e difese solide.",
+       "url": "https://www.pickswise.com/nhl/games/florida-panthers-nashville-predators-nhl-2026-12-28-1900/"
       }
      ],
-     "consensus": "Solo PickDawgz: Predators sfavoriti vincenti."
+     "consensus": "Fonti compatibili su mercati diversi: PickDawgz sui Predators vincenti da sfavoriti, Pickswise (3 stelle) su Under 6.5; entrambe vedono una gara chiusa e difensiva."
     },
     {
      "start": "2026-12-29T00:00:00Z",
@@ -701,13 +692,21 @@
       {
        "src": "pickswise",
        "pick": "Capitals vincente",
-       "odds": 1.65,
+       "odds": 1.67,
        "stars": 3,
        "reason": "I Capitals hanno vinto 7 delle ultime 10 e sono il quarto attacco della lega.",
        "url": "https://www.pickswise.com/nhl/games/washington-capitals-edmonton-oilers-nhl-2026-12-28-1900/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Oilers vincente",
+       "odds": 2.33,
+       "stars": null,
+       "reason": "Basato su un 'sistema' per sfavorite in trasferta (29-25 dal 2021 secondo l'autore), non sull'analisi della partita.",
+       "url": "https://pickdawgz.com/nhl-picks/oilers-vs-capitals-prediction-12-28-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Solo Pickswise ha un pronostico su questa partita."
+     "consensus": "Disaccordo: Pickswise (3 stelle) sui Capitals, PickDawgz sugli Oilers sfavoriti in base a un 'sistema' storico non verificabile; quota Oilers incoerente nella pagina (+130 in tabella, +133 nel pick)."
     },
     {
      "start": "2026-12-29T00:00:00Z",
@@ -722,9 +721,17 @@
        "stars": 4,
        "reason": "Carolina concede solo 22,8 tiri a partita ed è 14-2-2 in casa.",
        "url": "https://www.pickswise.com/nhl/games/carolina-hurricanes-tampa-bay-lightning-nhl-2026-12-28-1900/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Lightning vincente",
+       "odds": 2.66,
+       "stars": null,
+       "reason": "Basato su un 'sistema' per sfavorite in trasferta reduci da sconfitta con una rivale di division (28-14 secondo l'autore).",
+       "url": "https://pickdawgz.com/nhl-picks/lightning-vs-hurricanes-prediction-12-28-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Solo Pickswise ha un pronostico su questa partita. Il 3-Way Moneyline vale solo nei tempi regolamentari."
+     "consensus": "Disaccordo: Pickswise (4 stelle) sugli Hurricanes nel 3-Way Moneyline (vale solo nei tempi regolamentari), PickDawgz sui Lightning sfavoriti per un 'sistema' storico non verificabile; quota PickDawgz incoerente (+180 in tabella, +166 nel pick)."
     },
     {
      "start": "2026-12-29T01:00:00Z",
