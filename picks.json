@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T15:14:23Z",
+ "updatedAt": "2026-12-29T16:14:47Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 7,
-     "note": "pagina elenco del 29/12: 7 pick con stelle (aggiunti Spurs-Grizzlies e Bucks-Thunder)"
+     "note": "pagina elenco del 29/12 riletta alle 17:15: 7 pick con stelle, aggiornate linee e quote (Grizzlies ora +3.5, Under 226.5, Over 228.5)"
     },
     "cbs": {
      "status": "ok",
@@ -161,7 +161,7 @@
       {
        "src": "pickswise",
        "pick": "Hawks -5.5",
-       "odds": 1.95,
+       "odds": 1.93,
        "stars": 3,
        "reason": "Atlanta sottovalutata contro una difesa dei Bulls molto permeabile, nonostante il buon record ATS di Chicago.",
        "url": "https://www.pickswise.com/nba/games/atlanta-hawks-chicago-bulls-nba-2026-12-29-1900/picks/"
@@ -194,7 +194,7 @@
       {
        "src": "pickswise",
        "pick": "Hornets -1.5",
-       "odds": 1.95,
+       "odds": 1.98,
        "stars": 3,
        "reason": "Totale basso (205) indica una gara difensiva che favorisce difesa e rimbalzi di Charlotte.",
        "url": "https://www.pickswise.com/nba/games/charlotte-hornets-orlando-magic-nba-2026-12-29-1900/picks/"
@@ -251,14 +251,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Grizzlies +4.5",
-       "odds": 1.95,
+       "pick": "Grizzlies +3.5",
+       "odds": 1.91,
        "stars": 2,
        "reason": "Wembanyama in dubbio e Spurs senza Fox e Johnson: Memphis dovrebbe restare in partita.",
        "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-san-antonio-spurs-nba-2026-12-29-2000/picks/"
       }
      ],
-     "consensus": "Accordo su Memphis: PickDawgz e Pickswise (2 stelle) prendono i Grizzlies +4.5; la prop CBS (Under di Harper) è compatibile. Il 'miglior cover team' di PickDawgz si basa su statistiche interne non verificabili."
+     "consensus": "Accordo su Memphis: PickDawgz prende i Grizzlies +4.5, Pickswise (2 stelle) +3.5 dopo il movimento della linea; la prop CBS (Under di Harper) è compatibile. Il 'miglior cover team' di PickDawgz si basa su statistiche interne non verificabili."
     },
     {
      "start": "2026-12-30T01:00:00Z",
@@ -276,14 +276,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Under 225.5",
-       "odds": 1.95,
+       "pick": "Under 226.5",
+       "odds": 1.93,
        "stars": 3,
        "reason": "Milwaukee fatica a segnare e OKC è senza alcuni creatori di gioco: punteggio atteso contenuto.",
        "url": "https://www.pickswise.com/nba/games/oklahoma-city-thunder-milwaukee-bucks-nba-2026-12-29-2000/picks/"
       }
      ],
-     "consensus": "Mercati diversi e compatibili: PickDawgz Thunder -12.5 (pick tiepido), Pickswise Under 225.5; la scheda Pickswise mostra linee incoerenti (225.5 sulla card, 226.5 in tabella)."
+     "consensus": "Mercati diversi e compatibili: PickDawgz Thunder -12.5 (pick tiepido), Pickswise Under 226.5; la scheda Pickswise mostra linee incoerenti (225.5 sulla card, 226.5 in tabella)."
     },
     {
      "start": "2026-12-30T01:00:00Z",
@@ -302,7 +302,7 @@
       {
        "src": "pickswise",
        "pick": "Mavericks vincente",
-       "odds": 2.02,
+       "odds": 2.08,
        "stars": 3,
        "reason": "Dallas ha vinto 7 delle ultime 8 con un ottimo Flagg, Miami ha perso 3 di fila e difende male sul perimetro.",
        "url": "https://www.pickswise.com/nba/games/dallas-mavericks-miami-heat-nba-2026-12-29-2000/picks/"
@@ -351,14 +351,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Over 227.5",
-       "odds": 1.93,
+       "pick": "Over 228.5",
+       "odds": 1.91,
        "stars": 2,
        "reason": "Ritmo alto dei Kings contro dei 76ers in trasferta: attesi molti punti.",
        "url": "https://www.pickswise.com/nba/games/sacramento-kings-philadelphia-76ers-nba-2026-12-29-2200/picks/"
       }
      ],
-     "consensus": "Mercati diversi e compatibili: Kings +8.5 (PickDawgz) e Over 227.5 (Pickswise, solo 2 stelle)."
+     "consensus": "Mercati diversi e compatibili: Kings +8.5 (PickDawgz) e Over 228.5 (Pickswise, solo 2 stelle; la scheda indica totali incoerenti tra 227.5 e 229)."
     },
     {
      "start": "2026-12-30T03:30:00Z",
@@ -392,12 +392,12 @@
     "pickdawgz": {
      "status": "ok",
      "count": 6,
-     "note": "articoli del 29/12: Red Wings-Rangers, Golden Knights-Blackhawks, Devils-Mammoth, Blues-Avalanche, Flyers-Kraken, Maple Leafs-Ducks; pagina elenco NHL rifiutata da WebFetch anche nel giro delle 16:08, mantenuti i pick precedenti"
+     "note": "articoli del 29/12: Red Wings-Rangers, Golden Knights-Blackhawks, Devils-Mammoth, Blues-Avalanche, Flyers-Kraken, Maple Leafs-Ducks; pagina elenco NHL rifiutata da WebFetch anche alle 17:15, mantenuti i pick precedenti"
     },
     "pickswise": {
      "status": "ok",
      "count": 8,
-     "note": "pagina elenco del 29/12 (5 pick con stelle) + articolo best bets del 29/12 (3 Over 6.5, senza stelle)"
+     "note": "pick del 29/12 letti in un giro precedente (5 con stelle + 3 Over 6.5 dall'articolo best bets); alle 17:15 WebFetch ha restituito una copia vecchia (ottobre) della pagina elenco, mantenuti i pick"
     },
     "cbs": {
      "status": "ok",
