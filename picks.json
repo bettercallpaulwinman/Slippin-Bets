@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T20:14:47Z",
+ "updatedAt": "2026-12-29T21:09:32Z",
  "sports": {
   "nba": {
    "sources": {
@@ -439,8 +439,8 @@
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 6,
-     "note": "articoli del 29/12: Red Wings-Rangers, Golden Knights-Blackhawks, Devils-Mammoth, Blues-Avalanche, Flyers-Kraken, Maple Leafs-Ducks; nessun articolo trovato via ricerca (ricontrollato alle 21:15) per Predators-Lightning, Hurricanes-Penguins, Blue Jackets-Canadiens, Stars-Senators, Sharks-Flames; pagina elenco rifiutata da WebFetch"
+     "count": 11,
+     "note": "articoli del 29/12 per tutte le 11 partite (i 5 mancanti trovati alle 22:10); pagina elenco rifiutata da WebFetch"
     },
     "pickswise": {
      "status": "ok",
@@ -674,9 +674,17 @@
        "stars": 5,
        "reason": "Hildeby e Saros in buona forma: Saros ha concesso al massimo 2 gol in 7 delle ultime 9 partenze.",
        "url": "https://www.pickswise.com/nhl/games/tampa-bay-lightning-nashville-predators-nhl-2026-12-29-1900/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Predators vincente",
+       "odds": 2.2,
+       "stars": null,
+       "reason": "Nashville ha concesso al massimo 2 gol in 19 gare vincendone 18: l'autore prevede un attacco dei Lightning contenuto.",
+       "url": "https://pickdawgz.com/nhl-picks/predators-vs-lightning-prediction-12-29-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Solo Pickswise (best bet 5 stelle) sull'Under 6.5."
+     "consensus": "Nessun contrasto: Pickswise (5 stelle) punta sull'Under 6.5 e PickDawgz sui Predators vincenti, entrambi prevedono una gara a basso punteggio. PickDawgz riporta quote incoerenti (+120 nel titolo, +140 nel testo; puck line -170 vs -198)."
     },
     {
      "start": "2026-12-30T00:00:00Z",
@@ -732,9 +740,17 @@
        "stars": null,
        "reason": "Il modello di machine learning SportsLine proietta 3,1 tiri in porta per Caufield.",
        "url": "https://www.cbssports.com/nhl/picks/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Over 5.5",
+       "odds": 1.83,
+       "stars": null,
+       "reason": "Entrambe arrivano da partite con molti gol, Columbus va spesso ai supplementari e il portiere di Montreal è incostante.",
+       "url": "https://pickdawgz.com/nhl-picks/blue-jackets-vs-canadiens-prediction-12-29-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Accordo su Montreal: Pickswise (3 stelle) e CBS (Severance) scelgono i Canadiens vincenti, e la prop SportsLine sui tiri di Caufield va nella stessa direzione; quote diverse tra i book (-135/-200)."
+     "consensus": "Pickswise e CBS concordano sui Canadiens vincenti (CBS anche Caufield Over 2.5 tiri); PickDawgz sceglie l'Over 5.5, mercato diverso e compatibile."
     },
     {
      "start": "2026-12-30T00:00:00Z",
@@ -757,9 +773,17 @@
        "stars": 3,
        "reason": "Due squadre che vincono con difesa e portiere: Dallas seconda per gol subiti, Ottawa ha il peggior power play della lega.",
        "url": "https://www.pickswise.com/nhl/games/ottawa-senators-dallas-stars-nhl-2026-12-29-1900/picks/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Stars vincente",
+       "odds": 2.25,
+       "stars": null,
+       "reason": "Dallas rientra in un 'sistema' per sfavorite in trasferta e ha il vantaggio tra i pali con Oettinger e negli special team.",
+       "url": "https://pickdawgz.com/nhl-picks/stars-vs-senators-prediction-12-29-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Concordano sul poco attacco: Pickswise Under 5.5 (3 stelle) e il modello SportsLine Under 2.5 tiri di Cozens; mercati diversi ma stessa lettura di partita chiusa."
+     "consensus": "Pickswise (Under 5.5) e CBS/SportsLine (Cozens Under 2.5 tiri) prevedono poca offesa; PickDawgz va sugli Stars vincenti. L'articolo PickDawgz ha errori (titolo cita i 'Predators', quote +119/+124/+125) e un sistema dichiarato 29-25 (+9.8 unità) non verificabile."
     },
     {
      "start": "2026-12-30T00:00:00Z",
@@ -774,9 +798,17 @@
        "stars": 4,
        "reason": "Pick dalla pagina elenco Pickswise; la motivazione dell'articolo non è stata letta (pagina della partita non apribile).",
        "url": "https://www.pickswise.com/nhl/games/pittsburgh-penguins-carolina-hurricanes-nhl-2026-12-29-1900/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Hurricanes vincente",
+       "odds": 1.48,
+       "stars": null,
+       "reason": "Carolina ha più talento e profondità; il riposo e la voglia di rivincita di Pittsburgh non bastano con un portiere poco affidabile.",
+       "url": "https://pickdawgz.com/nhl-picks/hurricanes-vs-penguins-prediction-12-29-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Solo Pickswise (4 stelle) sugli Hurricanes nei tempi regolamentari: il 3-Way Moneyline non vale in caso di supplementari o rigori."
+     "consensus": "Accordo sugli Hurricanes: Pickswise (4 stelle) con 3-Way Moneyline (vale solo nei tempi regolamentari), PickDawgz con il moneyline normale a -210 (tabella -218)."
     },
     {
      "start": "2026-12-30T01:00:00Z",
@@ -824,9 +856,17 @@
        "stars": 4,
        "reason": "Pick dalla pagina elenco Pickswise; la motivazione dell'articolo non è stata letta (pagina della partita non apribile).",
        "url": "https://www.pickswise.com/nhl/games/calgary-flames-san-jose-sharks-nhl-2026-12-29-2000/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Sharks vincente",
+       "odds": 2.15,
+       "stars": null,
+       "reason": "Calgary non segna più di 2 gol da tre gare e i Sharks sono in forma, pur giocando la seconda sera di un back-to-back.",
+       "url": "https://pickdawgz.com/nhl-picks/sharks-vs-flames-prediction-12-29-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Solo Pickswise: Sharks vincenti (4 stelle) e, dall'articolo best bets, Over 6.5; quote Sharks diverse tra bookmaker (+110 / -110)."
+     "consensus": "Accordo sugli Sharks vincenti tra Pickswise (4 stelle) e PickDawgz; Pickswise aggiunge l'Over 6.5. PickDawgz indica +115 nel titolo ma +105 in tabella."
     },
     {
      "start": "2026-12-30T02:00:00Z",
