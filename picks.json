@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T14:14:32Z",
+ "updatedAt": "2026-12-29T15:14:23Z",
  "sports": {
   "nba": {
    "sources": {
@@ -10,8 +10,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 5,
-     "note": "pagina elenco del 29/12: 5 pick con stelle (aggiunto Heat-Mavericks)"
+     "count": 7,
+     "note": "pagina elenco del 29/12: 7 pick con stelle (aggiunti Spurs-Grizzlies e Bucks-Thunder)"
     },
     "cbs": {
      "status": "ok",
@@ -248,9 +248,17 @@
        "stars": null,
        "reason": "Il modello SportsLine proietta 27,1 tra punti, assist e rimbalzi per Dylan Harper.",
        "url": "https://www.cbssports.com/nba/picks/prop-bets/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Grizzlies +4.5",
+       "odds": 1.95,
+       "stars": 2,
+       "reason": "Wembanyama in dubbio e Spurs senza Fox e Johnson: Memphis dovrebbe restare in partita.",
+       "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-san-antonio-spurs-nba-2026-12-29-2000/picks/"
       }
      ],
-     "consensus": "PickDawgz sui Grizzlies +4.5, CBS (modello SportsLine) sull'Under di Harper: compatibili; il 'miglior cover team' di PickDawgz si basa su statistiche interne non verificabili."
+     "consensus": "Accordo su Memphis: PickDawgz e Pickswise (2 stelle) prendono i Grizzlies +4.5; la prop CBS (Under di Harper) è compatibile. Il 'miglior cover team' di PickDawgz si basa su statistiche interne non verificabili."
     },
     {
      "start": "2026-12-30T01:00:00Z",
@@ -265,9 +273,17 @@
        "stars": null,
        "reason": "Bucks tra le peggiori squadre per attacco e difesa e con 10 sconfitte di fila; Thunder in cerca di rivincita.",
        "url": "https://pickdawgz.com/nba-picks/bucks-vs-thunder-prediction-12-29-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 225.5",
+       "odds": 1.95,
+       "stars": 3,
+       "reason": "Milwaukee fatica a segnare e OKC è senza alcuni creatori di gioco: punteggio atteso contenuto.",
+       "url": "https://www.pickswise.com/nba/games/oklahoma-city-thunder-milwaukee-bucks-nba-2026-12-29-2000/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz, pick tiepido: l'autore stesso scrive 'Thunder o niente' e non ama le linee alte."
+     "consensus": "Mercati diversi e compatibili: PickDawgz Thunder -12.5 (pick tiepido), Pickswise Under 225.5; la scheda Pickswise mostra linee incoerenti (225.5 sulla card, 226.5 in tabella)."
     },
     {
      "start": "2026-12-30T01:00:00Z",
@@ -376,12 +392,12 @@
     "pickdawgz": {
      "status": "ok",
      "count": 6,
-     "note": "articoli del 29/12: Red Wings-Rangers, Golden Knights-Blackhawks, Devils-Mammoth, Blues-Avalanche, Flyers-Kraken, Maple Leafs-Ducks; nessun articolo per Predators-Lightning e Blue Jackets-Canadiens; pagina elenco NHL rifiutata da WebFetch nel giro delle 15:08, mantenuti i pick precedenti"
+     "note": "articoli del 29/12: Red Wings-Rangers, Golden Knights-Blackhawks, Devils-Mammoth, Blues-Avalanche, Flyers-Kraken, Maple Leafs-Ducks; pagina elenco NHL rifiutata da WebFetch anche nel giro delle 16:08, mantenuti i pick precedenti"
     },
     "pickswise": {
      "status": "ok",
-     "count": 6,
-     "note": "pagina elenco del 29/12 (3 pick con stelle) + articolo best bets del 29/12 (3 Over 6.5, senza stelle)"
+     "count": 8,
+     "note": "pagina elenco del 29/12 (5 pick con stelle) + articolo best bets del 29/12 (3 Over 6.5, senza stelle)"
     },
     "cbs": {
      "status": "ok",
@@ -608,7 +624,7 @@
        "pick": "Under 6.5",
        "odds": 1.74,
        "stars": 5,
-       "reason": "Entrambi i portieri titolari in forma: Saros ha concesso al massimo 2 gol in 7 delle 9 partenze di dicembre.",
+       "reason": "Hildeby e Saros in buona forma: Saros ha concesso al massimo 2 gol in 7 delle ultime 9 partenze.",
        "url": "https://www.pickswise.com/nhl/games/tampa-bay-lightning-nashville-predators-nhl-2026-12-29-1900/picks/"
       }
      ],
@@ -646,6 +662,14 @@
      "away": "Columbus Blue Jackets",
      "picks": [
       {
+       "src": "pickswise",
+       "pick": "Canadiens vincente",
+       "odds": 1.74,
+       "stars": 3,
+       "reason": "Columbus segna e subisce molto, Montreal ha una difesa solida e il portiere Fowler in forma.",
+       "url": "https://www.pickswise.com/nhl/games/montr-al-canadiens-columbus-blue-jackets-nhl-2026-12-29-1900/picks/"
+      },
+      {
        "src": "cbs",
        "pick": "Canadiens vincente",
        "odds": 1.68,
@@ -662,7 +686,7 @@
        "url": "https://www.cbssports.com/nhl/picks/"
       }
      ],
-     "consensus": "Solo CBS: Severance sceglie i Canadiens vincenti e il modello SportsLine l'Over tiri di Caufield, due giocate coerenti a favore di Montreal."
+     "consensus": "Accordo su Montreal: Pickswise (3 stelle) e CBS (Severance) scelgono i Canadiens vincenti, e la prop SportsLine sui tiri di Caufield va nella stessa direzione; quote diverse tra i book (-135/-200)."
     },
     {
      "start": "2026-12-30T00:00:00Z",
@@ -694,9 +718,17 @@
        "stars": null,
        "reason": "Chicago tra le peggiori per gol fatti, tiri e gol subiti; Vegas ha vinto 5 degli ultimi 6 confronti.",
        "url": "https://pickdawgz.com/nhl-picks/golden-knights-vs-blackhawks-prediction-12-29-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Golden Knights vincente (3-Way Moneyline, solo tempi regolamentari)",
+       "odds": 2.0,
+       "stars": 5,
+       "reason": "Chicago ha il secondo peggior attacco e la seconda peggior difesa della lega; Vegas vuole chiudere la striscia negativa.",
+       "url": "https://www.pickswise.com/nhl/games/chicago-blackhawks-vegas-golden-knights-nhl-2026-12-29-2000/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz, sulla puck line di Vegas (rischio più alto del semplice vincente)."
+     "consensus": "Accordo su Vegas: PickDawgz sulla puck line -1.5, Pickswise (5 stelle) sul 3-Way Moneyline, valido solo nei tempi regolamentari; altri book mostrano -110 forse su un mercato diverso."
     },
     {
      "start": "2026-12-30T01:00:00Z",
