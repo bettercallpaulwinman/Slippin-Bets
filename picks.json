@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T16:14:47Z",
+ "updatedAt": "2026-12-29T17:14:20Z",
  "sports": {
   "nba": {
    "sources": {
@@ -10,8 +10,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 7,
-     "note": "pagina elenco del 29/12 riletta alle 17:15: 7 pick con stelle, aggiornate linee e quote (Grizzlies ora +3.5, Under 226.5, Over 228.5)"
+     "count": 9,
+     "note": "pagina elenco del 29/12 riletta alle 18:15: 9 pick con stelle; nuovi Clippers +8.5 e Nets +8.5 (4 stelle), Over salito a 231.5"
     },
     "cbs": {
      "status": "ok",
@@ -159,20 +159,20 @@
        "url": "https://pickdawgz.com/nba-picks/bulls-vs-hawks-prediction-12-29-2026-nba-picks-today/"
       },
       {
-       "src": "pickswise",
-       "pick": "Hawks -5.5",
-       "odds": 1.93,
-       "stars": 3,
-       "reason": "Atlanta sottovalutata contro una difesa dei Bulls molto permeabile, nonostante il buon record ATS di Chicago.",
-       "url": "https://www.pickswise.com/nba/games/atlanta-hawks-chicago-bulls-nba-2026-12-29-1900/picks/"
-      },
-      {
        "src": "cbs",
        "pick": "McCollum Over 2.5 assist (modello SportsLine)",
        "odds": 1.78,
        "stars": null,
        "reason": "Prop gratuita del modello SportsLine sulla pagina pick CBS; nessun esperto nominato.",
        "url": "https://www.cbssports.com/nba/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Hawks -5.5",
+       "odds": 1.93,
+       "stars": 3,
+       "reason": "L'attacco di Atlanta può sfruttare la difesa di Chicago; Hawks sottovalutati.",
+       "url": "https://www.pickswise.com/nba/games/atlanta-hawks-chicago-bulls-nba-2026-12-29-1900/picks/"
       }
      ],
      "consensus": "Disaccordo netto sullo spread: PickDawgz prende i Bulls +5.5, Pickswise gli Hawks -5.5; la prop CBS è un mercato diverso."
@@ -192,20 +192,20 @@
        "url": "https://pickdawgz.com/nba-picks/magic-vs-hornets-prediction-12-29-2026-nba-picks-today/"
       },
       {
-       "src": "pickswise",
-       "pick": "Hornets -1.5",
-       "odds": 1.98,
-       "stars": 3,
-       "reason": "Totale basso (205) indica una gara difensiva che favorisce difesa e rimbalzi di Charlotte.",
-       "url": "https://www.pickswise.com/nba/games/charlotte-hornets-orlando-magic-nba-2026-12-29-1900/picks/"
-      },
-      {
        "src": "cbs",
        "pick": "Diabate Over 8.5 rimbalzi (modello SportsLine)",
        "odds": 2.04,
        "stars": null,
        "reason": "Prop gratuita del modello SportsLine sulla pagina pick CBS; nessun esperto nominato.",
        "url": "https://www.cbssports.com/nba/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Hornets -1.5",
+       "odds": 1.95,
+       "stars": 3,
+       "reason": "Totale basso (205) che promette una gara difensiva, adatta a Charlotte.",
+       "url": "https://www.pickswise.com/nba/games/charlotte-hornets-orlando-magic-nba-2026-12-29-1900/picks/"
       }
      ],
      "consensus": "Accordo pieno: PickDawgz e Pickswise su Hornets -1.5 alla stessa quota; la prop CBS sui rimbalzi di Diabate va nella stessa direzione."
@@ -223,9 +223,17 @@
        "stars": null,
        "reason": "Clippers in crisi (17 sconfitte nelle ultime 19) e Pacers 7-3 ATS nelle ultime 10 in casa contro di loro.",
        "url": "https://pickdawgz.com/nba-picks/clippers-vs-pacers-prediction-12-29-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Clippers +8.5",
+       "odds": 1.93,
+       "stars": 2,
+       "reason": "Clippers più in salute: dovrebbero restare a contatto.",
+       "url": "https://www.pickswise.com/nba/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz: attenzione, il pick dice -6.5 ma la tabella quote dello stesso articolo indica Pacers -7.5 (-103); linea da verificare."
+     "consensus": "In disaccordo: PickDawgz Pacers -6.5, Pickswise Clippers +8.5 (2 stelle). Linee incoerenti: PickDawgz scrive -6.5 ma la sua tabella quote e Pickswise indicano 7.5-8.5."
     },
     {
      "start": "2026-12-30T01:00:00Z",
@@ -300,20 +308,20 @@
        "url": "https://pickdawgz.com/nba-picks/heat-vs-mavericks-prediction-12-29-2026-nba-picks-today/"
       },
       {
-       "src": "pickswise",
-       "pick": "Mavericks vincente",
-       "odds": 2.08,
-       "stars": 3,
-       "reason": "Dallas ha vinto 7 delle ultime 8 con un ottimo Flagg, Miami ha perso 3 di fila e difende male sul perimetro.",
-       "url": "https://www.pickswise.com/nba/games/dallas-mavericks-miami-heat-nba-2026-12-29-2000/picks/"
-      },
-      {
        "src": "cbs",
        "pick": "M. Johnson Jr. Under 21.5 punti+assist+rimbalzi (modello SportsLine)",
        "odds": 1.82,
        "stars": null,
        "reason": "Prop gratuita del modello SportsLine sulla pagina pick CBS; nessun esperto nominato.",
        "url": "https://www.cbssports.com/nba/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Mavericks vincente",
+       "odds": 2.08,
+       "stars": 3,
+       "reason": "Flagg in gran forma, Dallas 7-1 nelle ultime 8 e Miami in difficoltà sulla difesa perimetrale.",
+       "url": "https://www.pickswise.com/nba/games/dallas-mavericks-miami-heat-nba-2026-12-29-2000/picks/"
       }
      ],
      "consensus": "PickDawgz (Mavericks +1.5) e Pickswise (Mavericks vincente) concordano su Dallas; la prop CBS è su un mercato diverso."
@@ -331,9 +339,17 @@
        "stars": null,
        "reason": "Portland 2-8 nelle ultime 10 con Lillard in dubbio, Nets con 5 cover di fila; pick da confermare col report infortuni.",
        "url": "https://pickdawgz.com/nba-picks/nets-vs-trail-blazers-prediction-12-29-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Nets +8.5",
+       "odds": 1.91,
+       "stars": 4,
+       "reason": "Portland in difficoltà: vincere con più possessi di scarto è improbabile.",
+       "url": "https://www.pickswise.com/nba/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz, pick provvisorio legato alle condizioni di Lillard."
+     "consensus": "Concordano sui Nets: PickDawgz +6.5, Pickswise +8.5 con 4 stelle (pick più forte del listino Pickswise); attenzione a Lillard in dubbio."
     },
     {
      "start": "2026-12-30T03:00:00Z",
@@ -351,14 +367,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Over 228.5",
-       "odds": 1.91,
+       "pick": "Over 231.5",
+       "odds": 1.93,
        "stars": 2,
        "reason": "Ritmo alto dei Kings contro dei 76ers in trasferta: attesi molti punti.",
        "url": "https://www.pickswise.com/nba/games/sacramento-kings-philadelphia-76ers-nba-2026-12-29-2200/picks/"
       }
      ],
-     "consensus": "Mercati diversi e compatibili: Kings +8.5 (PickDawgz) e Over 228.5 (Pickswise, solo 2 stelle; la scheda indica totali incoerenti tra 227.5 e 229)."
+     "consensus": "Mercati diversi e compatibili: Kings +8.5 (PickDawgz) e Over 231.5 (Pickswise, solo 2 stelle); la scheda Pickswise mostra totali incoerenti (227.5 vs 231.5)."
     },
     {
      "start": "2026-12-30T03:30:00Z",
@@ -379,7 +395,7 @@
        "pick": "Rockets -2.5",
        "odds": 1.97,
        "stars": 3,
-       "reason": "Houston più in salute, mentre i Lakers potrebbero essere senza Doncic e con Reaves malato.",
+       "reason": "Lakers forse senza Doncic e con Reaves reduce da malattia; Houston più in salute.",
        "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-houston-rockets-nba-2026-12-29-2230/picks/"
       }
      ],
@@ -397,7 +413,7 @@
     "pickswise": {
      "status": "ok",
      "count": 8,
-     "note": "pick del 29/12 letti in un giro precedente (5 con stelle + 3 Over 6.5 dall'articolo best bets); alle 17:15 WebFetch ha restituito una copia vecchia (ottobre) della pagina elenco, mantenuti i pick"
+     "note": "pick del 29/12 letti in un giro precedente (5 con stelle + 3 Over 6.5 dall'articolo best bets); alle 18:15 la pagina elenco NHL non si è aperta (WebFetch), mantenuti i pick"
     },
     "cbs": {
      "status": "ok",
