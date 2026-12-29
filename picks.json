@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T12:10:58Z",
+ "updatedAt": "2026-12-29T13:09:38Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,40 +11,15 @@
     "pickswise": {
      "status": "ok",
      "count": 4,
-     "note": "pagina elenco del 29/12: 4 pick"
+     "note": "pagina elenco del 29/12: 4 pick (nel giro delle 14:08 la pagina restituiva una copia vecchia, mantenuti i pick precedenti)"
     },
     "cbs": {
      "status": "ok",
-     "count": 3,
-     "note": "3 prop gratuite del modello SportsLine su cbssports.com/nba/picks; expert-picks a pagamento, nessun pick esperto gratuito per il 29/12"
+     "count": 4,
+     "note": "4 prop gratuite del modello SportsLine su cbssports.com/nba/picks; expert-picks a pagamento, nessun pick esperto gratuito per il 29/12"
     }
    },
    "games": [
-    {
-     "start": "2026-12-28T01:00:00Z",
-     "comp": "NBA",
-     "home": "Denver Nuggets",
-     "away": "Indiana Pacers",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Pacers +9.5",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Dubbi sulla difesa e la continuità dei Nuggets; l'attacco Pacers può restare in partita nonostante back-to-back e assenza di Haliburton.",
-       "url": "https://pickdawgz.com/nba-picks/pacers-vs-nuggets-prediction-12-27-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Nuggets -11.5",
-       "odds": 1.88,
-       "stars": 3,
-       "reason": "Pacers al secondo giorno consecutivo senza riposo; Denver ha vinto quattro degli ultimi cinque confronti diretti.",
-       "url": "https://www.pickswise.com/nba/games/denver-nuggets-indiana-pacers-nba-2026-12-27-2000/picks/"
-      }
-     ],
-     "consensus": "Disaccordo: PickDawgz prende i Pacers +9.5, Pickswise i Nuggets -11.5 (linee diverse tra le due fonti)."
-    },
     {
      "start": "2026-12-28T01:30:00Z",
      "comp": "NBA",
@@ -348,9 +323,17 @@
        "stars": null,
        "reason": "Linee degli Spurs considerate gonfiate (15-20 ATS), Wembanyama in dubbio e Grizzlies tra le squadre che coprono di più.",
        "url": "https://pickdawgz.com/nba-picks/spurs-vs-grizzlies-prediction-12-29-2026-nba-picks-today/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Harper Under 30.5 punti+assist+rimbalzi (modello SportsLine)",
+       "odds": 1.94,
+       "stars": null,
+       "reason": "Il modello SportsLine proietta 27,1 tra punti, assist e rimbalzi per Dylan Harper.",
+       "url": "https://www.cbssports.com/nba/picks/prop-bets/"
       }
      ],
-     "consensus": "Solo PickDawgz: il 'miglior cover team' si basa sulle statistiche interne del sito, non verificabili."
+     "consensus": "PickDawgz sui Grizzlies +4.5, CBS (modello SportsLine) sull'Under di Harper: compatibili; il 'miglior cover team' di PickDawgz si basa su statistiche interne non verificabili."
     },
     {
      "start": "2026-12-30T01:00:00Z",
@@ -477,36 +460,11 @@
     },
     "cbs": {
      "status": "ok",
-     "count": 2,
-     "note": "2 pick gratuiti di esperti su cbssports.com/nhl/picks; expert-picks a pagamento"
+     "count": 4,
+     "note": "2 pick gratuiti di esperti + 2 prop del modello SportsLine su cbssports.com/nhl/picks; expert-picks a pagamento"
     }
    },
    "games": [
-    {
-     "start": "2026-12-28T01:00:00Z",
-     "comp": "NHL",
-     "home": "Anaheim Ducks",
-     "away": "Colorado Avalanche",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Avalanche vincente",
-       "odds": 1.57,
-       "stars": null,
-       "reason": "Avalanche 6-1 negli ultimi sette confronti; portiere dei Ducks in grande difficoltà contro uno dei migliori attacchi.",
-       "url": "https://pickdawgz.com/nhl-picks/avalanche-vs-ducks-prediction-12-27-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Ducks vincente",
-       "odds": 2.65,
-       "stars": 2,
-       "reason": "Colorado segna meno in trasferta e arriva da una settimana di stop.",
-       "url": "https://www.pickswise.com/nhl/games/anaheim-ducks-colorado-avalanche-nhl-2026-12-27-2000/picks/"
-      }
-     ],
-     "consensus": "Disaccordo: PickDawgz Avalanche vincenti, Pickswise Ducks (2 stelle). Quota Pickswise molto diversa tra i book (+165 Bet365, +130 DraftKings)."
-    },
     {
      "start": "2026-12-28T19:00:00Z",
      "comp": "NHL",
@@ -769,9 +727,34 @@
        "stars": null,
        "reason": "Matt Severance: Montreal vuole vendicare il recente k.o. ai supplementari, Columbus viene da due sconfitte in trasferta.",
        "url": "https://www.cbssports.com/nhl/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Caufield Over 2.5 tiri in porta (modello SportsLine)",
+       "odds": 1.68,
+       "stars": null,
+       "reason": "Il modello di machine learning SportsLine proietta 3,1 tiri in porta per Caufield.",
+       "url": "https://www.cbssports.com/nhl/picks/"
       }
      ],
-     "consensus": "Solo CBS (pick gratuito di un esperto)."
+     "consensus": "Solo CBS: Severance sceglie i Canadiens vincenti e il modello SportsLine l'Over tiri di Caufield, due giocate coerenti a favore di Montreal."
+    },
+    {
+     "start": "2026-12-30T00:00:00Z",
+     "comp": "NHL",
+     "home": "Ottawa Senators",
+     "away": "Dallas Stars",
+     "picks": [
+      {
+       "src": "cbs",
+       "pick": "Cozens Under 2.5 tiri in porta (modello SportsLine)",
+       "odds": 1.48,
+       "stars": null,
+       "reason": "Il modello SportsLine proietta 2,5 tiri per Cozens, sulla linea: margine minimo per una quota -210.",
+       "url": "https://www.cbssports.com/nhl/picks/"
+      }
+     ],
+     "consensus": "Solo CBS (prop del modello SportsLine); proiezione pari alla linea, valore dubbio a quota bassa."
     },
     {
      "start": "2026-12-30T01:00:00Z",
