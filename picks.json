@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T19:10:02Z",
+ "updatedAt": "2026-12-29T20:14:47Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 9,
-     "note": "pagina elenco del 29/12 riletta alle 20:15: 9 pick con stelle; linee aggiornate (76ers-Kings Over 228.5, Rockets -1.5), alcune linee incoerenti sulla pagina"
+     "note": "pagina elenco del 29/12 riletta alle 21:15: 9 pick con stelle; quote aggiornate (Hawks -110, Over 228.5 -106, Rockets -105), alcune linee incoerenti sulla pagina"
     },
     "cbs": {
      "status": "ok",
@@ -169,7 +169,7 @@
       {
        "src": "pickswise",
        "pick": "Hawks -5.5",
-       "odds": 1.92,
+       "odds": 1.91,
        "stars": 3,
        "reason": "L'attacco di Atlanta può sfruttare la difesa di Chicago; Hawks sottovalutati.",
        "url": "https://www.pickswise.com/nba/games/atlanta-hawks-chicago-bulls-nba-2026-12-29-1900/picks/"
@@ -392,7 +392,7 @@
       {
        "src": "pickswise",
        "pick": "Over 228.5",
-       "odds": 1.93,
+       "odds": 1.94,
        "stars": 2,
        "reason": "Ritmo alto dei Kings contro dei 76ers in trasferta: attesi molti punti.",
        "url": "https://www.pickswise.com/nba/games/sacramento-kings-philadelphia-76ers-nba-2026-12-29-2200/picks/"
@@ -425,7 +425,7 @@
       {
        "src": "pickswise",
        "pick": "Rockets -1.5",
-       "odds": 1.93,
+       "odds": 1.95,
        "stars": 3,
        "reason": "Lakers forse senza Doncic e con Reaves reduce da malattia; Houston più in salute.",
        "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-houston-rockets-nba-2026-12-29-2230/picks/"
@@ -440,12 +440,12 @@
     "pickdawgz": {
      "status": "ok",
      "count": 6,
-     "note": "articoli del 29/12: Red Wings-Rangers, Golden Knights-Blackhawks, Devils-Mammoth, Blues-Avalanche, Flyers-Kraken, Maple Leafs-Ducks; nessun articolo trovato via ricerca (ricontrollato alle 20:15) per Predators-Lightning, Hurricanes-Penguins, Blue Jackets-Canadiens, Stars-Senators, Sharks-Flames"
+     "note": "articoli del 29/12: Red Wings-Rangers, Golden Knights-Blackhawks, Devils-Mammoth, Blues-Avalanche, Flyers-Kraken, Maple Leafs-Ducks; nessun articolo trovato via ricerca (ricontrollato alle 21:15) per Predators-Lightning, Hurricanes-Penguins, Blue Jackets-Canadiens, Stars-Senators, Sharks-Flames; pagina elenco rifiutata da WebFetch"
     },
     "pickswise": {
      "status": "ok",
      "count": 14,
-     "note": "pagina elenco NHL del 29/12 riletta alle 20:15: 11 pick con stelle (quote aggiornate) + 3 Over 6.5 dall'articolo best bets"
+     "note": "pick del 29/12 letti nei giri precedenti (11 con stelle + 3 Over 6.5 dall'articolo best bets); alle 21:15 la pagina elenco era servita solo in una copia vecchia (ottobre), pick non aggiornati"
     },
     "cbs": {
      "status": "ok",
