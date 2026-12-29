@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T18:15:37Z",
+ "updatedAt": "2026-12-29T19:10:02Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 9,
-     "note": "pagina elenco del 29/12 riletta alle 19:15: 9 pick con stelle; Clippers e Nets ora +9.5"
+     "note": "pagina elenco del 29/12 riletta alle 20:15: 9 pick con stelle; linee aggiornate (76ers-Kings Over 228.5, Rockets -1.5), alcune linee incoerenti sulla pagina"
     },
     "cbs": {
      "status": "ok",
@@ -169,7 +169,7 @@
       {
        "src": "pickswise",
        "pick": "Hawks -5.5",
-       "odds": 1.93,
+       "odds": 1.92,
        "stars": 3,
        "reason": "L'attacco di Atlanta può sfruttare la difesa di Chicago; Hawks sottovalutati.",
        "url": "https://www.pickswise.com/nba/games/atlanta-hawks-chicago-bulls-nba-2026-12-29-1900/picks/"
@@ -227,7 +227,7 @@
       {
        "src": "pickswise",
        "pick": "Clippers +9.5",
-       "odds": 1.91,
+       "odds": 1.93,
        "stars": 2,
        "reason": "Clippers più in salute: dovrebbero restare a contatto.",
        "url": "https://www.pickswise.com/nba/games/indiana-pacers-los-angeles-clippers-nba-2026-12-29-1900/"
@@ -260,7 +260,7 @@
       {
        "src": "pickswise",
        "pick": "Grizzlies +3.5",
-       "odds": 1.91,
+       "odds": 1.95,
        "stars": 2,
        "reason": "Wembanyama in dubbio e Spurs senza Fox e Johnson: Memphis dovrebbe restare in partita.",
        "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-san-antonio-spurs-nba-2026-12-29-2000/picks/"
@@ -367,7 +367,7 @@
       {
        "src": "pickswise",
        "pick": "Nets +9.5",
-       "odds": 1.92,
+       "odds": 1.96,
        "stars": 4,
        "reason": "Portland in difficoltà: vincere con più possessi di scarto è improbabile.",
        "url": "https://www.pickswise.com/nba/games/portland-trail-blazers-brooklyn-nets-nba-2026-12-29-2200/"
@@ -391,7 +391,7 @@
       },
       {
        "src": "pickswise",
-       "pick": "Over 231.5",
+       "pick": "Over 228.5",
        "odds": 1.93,
        "stars": 2,
        "reason": "Ritmo alto dei Kings contro dei 76ers in trasferta: attesi molti punti.",
@@ -406,7 +406,7 @@
        "url": "https://cbssports.com/nba/picks"
       }
      ],
-     "consensus": "Leggera coerenza: PickDawgz Kings +8.5, Pickswise (2 stelle) Over e CBS Over punti di Maxey puntano su una gara offensiva; la linea dell'Over Pickswise è incoerente sulla pagina (227.5 / 230.5 / 231.5)."
+     "consensus": "Leggera coerenza: PickDawgz Kings +8.5, Pickswise (2 stelle) Over e CBS Over punti di Maxey puntano su una gara offensiva; la linea dell'Over Pickswise è incoerente sulla pagina (227.5 / 228.5 / 229.5)."
     },
     {
      "start": "2026-12-30T03:30:00Z",
@@ -424,14 +424,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Rockets -2.5",
-       "odds": 1.97,
+       "pick": "Rockets -1.5",
+       "odds": 1.93,
        "stars": 3,
        "reason": "Lakers forse senza Doncic e con Reaves reduce da malattia; Houston più in salute.",
        "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-houston-rockets-nba-2026-12-29-2230/picks/"
       }
      ],
-     "consensus": "Accordo: entrambe sui Rockets (PickDawgz -3.5, Pickswise -2.5); Pickswise mostra linee incoerenti tra -2.5 e -3.5 nella stessa scheda."
+     "consensus": "Accordo: entrambe sui Rockets (PickDawgz -3.5, Pickswise -1.5 in tabella); Pickswise mostra linee incoerenti tra -1.5 e -2.5 nella stessa scheda."
     }
    ]
   },
@@ -440,12 +440,12 @@
     "pickdawgz": {
      "status": "ok",
      "count": 6,
-     "note": "articoli del 29/12: Red Wings-Rangers, Golden Knights-Blackhawks, Devils-Mammoth, Blues-Avalanche, Flyers-Kraken, Maple Leafs-Ducks; nessun articolo trovato via ricerca per le altre 5 partite"
+     "note": "articoli del 29/12: Red Wings-Rangers, Golden Knights-Blackhawks, Devils-Mammoth, Blues-Avalanche, Flyers-Kraken, Maple Leafs-Ducks; nessun articolo trovato via ricerca (ricontrollato alle 20:15) per Predators-Lightning, Hurricanes-Penguins, Blue Jackets-Canadiens, Stars-Senators, Sharks-Flames"
     },
     "pickswise": {
      "status": "ok",
      "count": 14,
-     "note": "pagina elenco NHL del 29/12 riletta alle 19:15: 11 pick con stelle (nuovi Hurricanes, Senators Under 5.5, Sharks, Avalanche, Kraken, Maple Leafs) + 3 Over 6.5 dall'articolo best bets"
+     "note": "pagina elenco NHL del 29/12 riletta alle 20:15: 11 pick con stelle (quote aggiornate) + 3 Over 6.5 dall'articolo best bets"
     },
     "cbs": {
      "status": "ok",
@@ -795,7 +795,7 @@
       {
        "src": "pickswise",
        "pick": "Golden Knights vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 2.0,
+       "odds": 2.05,
        "stars": 5,
        "reason": "Chicago ha il secondo peggior attacco e la seconda peggior difesa della lega; Vegas vuole chiudere la striscia negativa.",
        "url": "https://www.pickswise.com/nhl/games/chicago-blackhawks-vegas-golden-knights-nhl-2026-12-29-2000/picks/"
@@ -845,7 +845,7 @@
       {
        "src": "pickswise",
        "pick": "Mammoth vincente",
-       "odds": 1.86,
+       "odds": 1.91,
        "stars": 3,
        "reason": "I Devils hanno perso 4 di fila e i cambi di linee recenti non hanno funzionato.",
        "url": "https://www.pickswise.com/nhl/games/utah-mammoth-new-jersey-devils-nhl-2026-12-29-2100/picks/"
@@ -878,7 +878,7 @@
       {
        "src": "pickswise",
        "pick": "Avalanche vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 1.77,
+       "odds": 1.8,
        "stars": 3,
        "reason": "Pick dalla pagina elenco Pickswise; la motivazione dell'articolo non è stata letta (pagina della partita non apribile).",
        "url": "https://www.pickswise.com/nhl/games/colorado-avalanche-st-louis-blues-nhl-2026-12-29-2100/"
@@ -952,7 +952,7 @@
       {
        "src": "pickswise",
        "pick": "Maple Leafs vincente",
-       "odds": 1.83,
+       "odds": 1.87,
        "stars": 3,
        "reason": "Pick dalla pagina elenco Pickswise; la motivazione dell'articolo non è stata letta (pagina della partita non apribile).",
        "url": "https://www.pickswise.com/nhl/games/anaheim-ducks-toronto-maple-leafs-nhl-2026-12-29-2200/"
