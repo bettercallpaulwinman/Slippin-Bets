@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T13:09:38Z",
+ "updatedAt": "2026-12-29T14:14:32Z",
  "sports": {
   "nba": {
    "sources": {
@@ -10,8 +10,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 4,
-     "note": "pagina elenco del 29/12: 4 pick (nel giro delle 14:08 la pagina restituiva una copia vecchia, mantenuti i pick precedenti)"
+     "count": 5,
+     "note": "pagina elenco del 29/12: 5 pick con stelle (aggiunto Heat-Mavericks)"
     },
     "cbs": {
      "status": "ok",
@@ -20,89 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-28T01:30:00Z",
-     "comp": "NBA",
-     "home": "Golden State Warriors",
-     "away": "Minnesota Timberwolves",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Warriors +1.5",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Warriors 10-4 in casa, Timberwolves con 4 sconfitte nelle ultime 5.",
-       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-27-picks-predictions/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Warriors vincente",
-       "odds": 1.94,
-       "stars": 3,
-       "reason": "Wolves in trasferta e decimati dagli infortuni, Golden State in casa con Curry: trasferta più dura del previsto.",
-       "url": "https://www.pickswise.com/nba/games/golden-state-warriors-minnesota-timberwolves-nba-2026-12-27-2030/picks/"
-      }
-     ],
-     "consensus": "Solo Pickswise su questa gara: Warriors +1.5 nell'articolo best bets e Warriors vincente (3 stelle, ora a -106) nella pagina pick. Nessun articolo PickDawgz trovato."
-    },
-    {
-     "start": "2026-12-28T02:00:00Z",
-     "comp": "NBA",
-     "home": "Los Angeles Clippers",
-     "away": "Philadelphia 76ers",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "76ers -8.5",
-       "odds": 1.91,
-       "stars": null,
-       "reason": "Clippers al secondo giorno consecutivo e in svantaggio di riposo; i 76ers vengono da un giorno libero.",
-       "url": "https://pickdawgz.com/nba-picks/76ers-vs-clippers-prediction-12-27-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Clippers +8.5",
-       "odds": 1.91,
-       "stars": 3,
-       "reason": "76ers con 2 vittorie nelle ultime otto e un attacco molto sotto la media stagionale.",
-       "url": "https://www.pickswise.com/nba/games/los-angeles-clippers-philadelphia-76ers-nba-2026-12-27-2100/picks/"
-      }
-     ],
-     "consensus": "Disaccordo netto sullo spread: PickDawgz 76ers -8.5, Pickswise Clippers +8.5 (3 stelle, linea scesa da +9.5). L'articolo PickDawgz elenca anche motivi pro-Clippers."
-    },
-    {
-     "start": "2026-12-28T02:00:00Z",
-     "comp": "NBA",
-     "home": "Los Angeles Lakers",
-     "away": "Memphis Grizzlies",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Grizzlies +2.5",
-       "odds": 1.9,
-       "stars": null,
-       "reason": "Grizzlies tra le squadre che coprono di più e solidi in trasferta; Lakers deboli in difesa con Doncic in dubbio.",
-       "url": "https://pickdawgz.com/nba-picks/grizzlies-vs-lakers-prediction-12-27-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Lakers -2.5",
-       "odds": 1.91,
-       "stars": null,
-       "reason": "Lakers vincenti in 9 degli ultimi 10 confronti, Memphis con assenze.",
-       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-27-picks-predictions/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 222.5",
-       "odds": 1.9,
-       "stars": 4,
-       "reason": "Attacco dei Lakers in netto calo senza Doncic; Memphis ha una difesa top-10 ed è alla seconda gara in due giorni.",
-       "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-memphis-grizzlies-nba-2026-12-27-2100/picks/"
-      }
-     ],
-     "consensus": "Disaccordo sul lato: PickDawgz Grizzlies +2.5, articolo Pickswise Lakers -2.5; la pagina pick di Pickswise punta invece sull'Under 222.5 (4 stelle), compatibile con una gara a basso punteggio senza Doncic."
-    },
     {
      "start": "2026-12-29T00:30:00Z",
      "comp": "NBA",
@@ -277,7 +194,7 @@
       {
        "src": "pickswise",
        "pick": "Hornets -1.5",
-       "odds": 1.96,
+       "odds": 1.95,
        "stars": 3,
        "reason": "Totale basso (205) indica una gara difensiva che favorisce difesa e rimbalzi di Charlotte.",
        "url": "https://www.pickswise.com/nba/games/charlotte-hornets-orlando-magic-nba-2026-12-29-1900/picks/"
@@ -367,6 +284,14 @@
        "url": "https://pickdawgz.com/nba-picks/heat-vs-mavericks-prediction-12-29-2026-nba-picks-today/"
       },
       {
+       "src": "pickswise",
+       "pick": "Mavericks vincente",
+       "odds": 2.02,
+       "stars": 3,
+       "reason": "Dallas ha vinto 7 delle ultime 8 con un ottimo Flagg, Miami ha perso 3 di fila e difende male sul perimetro.",
+       "url": "https://www.pickswise.com/nba/games/dallas-mavericks-miami-heat-nba-2026-12-29-2000/picks/"
+      },
+      {
        "src": "cbs",
        "pick": "M. Johnson Jr. Under 21.5 punti+assist+rimbalzi (modello SportsLine)",
        "odds": 1.82,
@@ -375,7 +300,7 @@
        "url": "https://www.cbssports.com/nba/picks/"
       }
      ],
-     "consensus": "PickDawgz sui Mavericks +1.5; la prop CBS è su un mercato diverso, nessun confronto diretto."
+     "consensus": "PickDawgz (Mavericks +1.5) e Pickswise (Mavericks vincente) concordano su Dallas; la prop CBS è su un mercato diverso."
     },
     {
      "start": "2026-12-30T03:00:00Z",
@@ -411,7 +336,7 @@
       {
        "src": "pickswise",
        "pick": "Over 227.5",
-       "odds": 1.91,
+       "odds": 1.93,
        "stars": 2,
        "reason": "Ritmo alto dei Kings contro dei 76ers in trasferta: attesi molti punti.",
        "url": "https://www.pickswise.com/nba/games/sacramento-kings-philadelphia-76ers-nba-2026-12-29-2200/picks/"
@@ -451,7 +376,7 @@
     "pickdawgz": {
      "status": "ok",
      "count": 6,
-     "note": "articoli del 29/12: Red Wings-Rangers, Golden Knights-Blackhawks, Devils-Mammoth, Blues-Avalanche, Flyers-Kraken, Maple Leafs-Ducks; nessun articolo per Predators-Lightning e Blue Jackets-Canadiens"
+     "note": "articoli del 29/12: Red Wings-Rangers, Golden Knights-Blackhawks, Devils-Mammoth, Blues-Avalanche, Flyers-Kraken, Maple Leafs-Ducks; nessun articolo per Predators-Lightning e Blue Jackets-Canadiens; pagina elenco NHL rifiutata da WebFetch nel giro delle 15:08, mantenuti i pick precedenti"
     },
     "pickswise": {
      "status": "ok",
@@ -706,7 +631,7 @@
       {
        "src": "pickswise",
        "pick": "Rangers vincente",
-       "odds": 1.65,
+       "odds": 1.67,
        "stars": 5,
        "reason": "Detroit debole in trasferta, al secondo match di un back-to-back e con incertezza in porta.",
        "url": "https://www.pickswise.com/nhl/games/new-york-rangers-detroit-red-wings-nhl-2026-12-29-1900/picks/"
@@ -911,47 +836,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-28T01:20:00Z",
-     "comp": "NFL – Week 16",
-     "home": "Dallas Cowboys",
-     "away": "Jacksonville Jaguars",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Jaguars -3.5",
-       "odds": 1.88,
-       "stars": null,
-       "reason": "Lawrence atteso in campo, Dallas eliminata e con 30+ punti concessi in cinque gare di fila; l'autore però probabilmente non la gioca.",
-       "url": "https://pickdawgz.com/nfl-picks/jaguars-vs-cowboys-prediction-12-27-2026-todays-nfl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Jaguars -3.5",
-       "odds": 1.99,
-       "stars": 4,
-       "reason": "Jacksonville squadra migliore, Dallas fuori dai playoff.",
-       "url": "https://www.pickswise.com/nfl/games/dallas-cowboys-jacksonville-jaguars-nfl-2026-12-27-2020/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 54.5",
-       "odds": 1.91,
-       "stars": 4,
-       "reason": "Attacchi forti e difesa Cowboys in difficoltà.",
-       "url": "https://www.pickswise.com/nfl/games/dallas-cowboys-jacksonville-jaguars-nfl-2026-12-27-2020/"
-      },
-      {
-       "src": "cbs",
-       "pick": "5 su 7 esperti: Jaguars -3.5",
-       "odds": null,
-       "stars": null,
-       "reason": "Maggioranza degli esperti CBS sui Jaguars.",
-       "url": "https://www.cbssports.com/nfl/picks/experts/against-the-spread/16/"
-      }
-     ],
-     "consensus": "Consenso pieno sui Jaguars -3.5 (4 stelle Pickswise)."
-    },
     {
      "start": "2026-12-29T01:15:00Z",
      "comp": "NFL – Week 16",
