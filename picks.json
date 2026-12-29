@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:14:20Z",
+ "updatedAt": "2026-12-29T18:15:37Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,12 +11,12 @@
     "pickswise": {
      "status": "ok",
      "count": 9,
-     "note": "pagina elenco del 29/12 riletta alle 18:15: 9 pick con stelle; nuovi Clippers +8.5 e Nets +8.5 (4 stelle), Over salito a 231.5"
+     "note": "pagina elenco del 29/12 riletta alle 19:15: 9 pick con stelle; Clippers e Nets ora +9.5"
     },
     "cbs": {
      "status": "ok",
-     "count": 4,
-     "note": "4 prop gratuite del modello SportsLine su cbssports.com/nba/picks; expert-picks a pagamento, nessun pick esperto gratuito per il 29/12"
+     "count": 8,
+     "note": "4 prop gratuite di esperti CBS + prop del modello SportsLine su cbssports.com/nba/picks; expert-picks a pagamento"
     }
    },
    "games": [
@@ -226,14 +226,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Clippers +8.5",
-       "odds": 1.93,
+       "pick": "Clippers +9.5",
+       "odds": 1.91,
        "stars": 2,
        "reason": "Clippers più in salute: dovrebbero restare a contatto.",
-       "url": "https://www.pickswise.com/nba/picks/"
+       "url": "https://www.pickswise.com/nba/games/indiana-pacers-los-angeles-clippers-nba-2026-12-29-1900/"
       }
      ],
-     "consensus": "In disaccordo: PickDawgz Pacers -6.5, Pickswise Clippers +8.5 (2 stelle). Linee incoerenti: PickDawgz scrive -6.5 ma la sua tabella quote e Pickswise indicano 7.5-8.5."
+     "consensus": "Disaccordo: PickDawgz Pacers -6.5, Pickswise (2 stelle) Clippers +9.5; la linea è salita (scheda Pickswise indica sia +8.5 che +9.5), quindi entrambi vincono con Pacers avanti di 7-9."
     },
     {
      "start": "2026-12-30T01:00:00Z",
@@ -289,9 +289,25 @@
        "stars": 3,
        "reason": "Milwaukee fatica a segnare e OKC è senza alcuni creatori di gioco: punteggio atteso contenuto.",
        "url": "https://www.pickswise.com/nba/games/oklahoma-city-thunder-milwaukee-bucks-nba-2026-12-29-2000/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "McCain Over 17.5 punti",
+       "odds": 1.98,
+       "stars": null,
+       "reason": "McCain ha segnato 18+ in 5 delle ultime 6 e Milwaukee gioca veloce con difesa perimetrale debole (Prop Bet Guy e Mike Barner).",
+       "url": "https://cbssports.com/nba/picks"
+      },
+      {
+       "src": "cbs",
+       "pick": "Rollins Over 13.5 punti",
+       "odds": 1.89,
+       "stars": null,
+       "reason": "Atteso rimbalzo dopo una gara opaca: ha già fatto bene contro OKC (esperto Larry Hartstein).",
+       "url": "https://cbssports.com/nba/picks"
       }
      ],
-     "consensus": "Mercati diversi e compatibili: PickDawgz Thunder -12.5 (pick tiepido), Pickswise Under 226.5; la scheda Pickswise mostra linee incoerenti (225.5 sulla card, 226.5 in tabella)."
+     "consensus": "Mercati diversi: PickDawgz Thunder -12.5, Pickswise (3 stelle) Under 226.5, esperti CBS su prop di McCain e Rollins; Pickswise indica 225.5 e 226.5 in punti diversi."
     },
     {
      "start": "2026-12-30T01:00:00Z",
@@ -322,9 +338,17 @@
        "stars": 3,
        "reason": "Flagg in gran forma, Dallas 7-1 nelle ultime 8 e Miami in difficoltà sulla difesa perimetrale.",
        "url": "https://www.pickswise.com/nba/games/dallas-mavericks-miami-heat-nba-2026-12-29-2000/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Flagg Over 29.5 punti",
+       "odds": 1.83,
+       "stars": null,
+       "reason": "Senza Irving e Washington Flagg avrà molti tiri; Miami ha concesso 129+ punti in tre gare di fila (esperto Larry Hartstein).",
+       "url": "https://cbssports.com/nba/picks"
       }
      ],
-     "consensus": "PickDawgz (Mavericks +1.5) e Pickswise (Mavericks vincente) concordano su Dallas; la prop CBS è su un mercato diverso."
+     "consensus": "Accordo sui Mavericks: PickDawgz +1.5 e Pickswise vincente (3 stelle); CBS ha una prop Over su Flagg (esperto) e una Under su M. Johnson Jr. (modello SportsLine)."
     },
     {
      "start": "2026-12-30T03:00:00Z",
@@ -342,14 +366,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Nets +8.5",
-       "odds": 1.91,
+       "pick": "Nets +9.5",
+       "odds": 1.92,
        "stars": 4,
        "reason": "Portland in difficoltà: vincere con più possessi di scarto è improbabile.",
-       "url": "https://www.pickswise.com/nba/picks/"
+       "url": "https://www.pickswise.com/nba/games/portland-trail-blazers-brooklyn-nets-nba-2026-12-29-2200/"
       }
      ],
-     "consensus": "Concordano sui Nets: PickDawgz +6.5, Pickswise +8.5 con 4 stelle (pick più forte del listino Pickswise); attenzione a Lillard in dubbio."
+     "consensus": "Accordo sui Nets coi punti: PickDawgz +6.5, Pickswise (4 stelle) +9.5 (la scheda riporta anche +8.5)."
     },
     {
      "start": "2026-12-30T03:00:00Z",
@@ -372,9 +396,17 @@
        "stars": 2,
        "reason": "Ritmo alto dei Kings contro dei 76ers in trasferta: attesi molti punti.",
        "url": "https://www.pickswise.com/nba/games/sacramento-kings-philadelphia-76ers-nba-2026-12-29-2200/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Maxey Over 23.5 punti",
+       "odds": 1.79,
+       "stars": null,
+       "reason": "Embiid e LeBron in dubbio nel back-to-back: più palloni per Maxey contro la difesa debole dei Kings (esperto Mike Barner).",
+       "url": "https://cbssports.com/nba/picks"
       }
      ],
-     "consensus": "Mercati diversi e compatibili: Kings +8.5 (PickDawgz) e Over 231.5 (Pickswise, solo 2 stelle); la scheda Pickswise mostra totali incoerenti (227.5 vs 231.5)."
+     "consensus": "Leggera coerenza: PickDawgz Kings +8.5, Pickswise (2 stelle) Over e CBS Over punti di Maxey puntano su una gara offensiva; la linea dell'Over Pickswise è incoerente sulla pagina (227.5 / 230.5 / 231.5)."
     },
     {
      "start": "2026-12-30T03:30:00Z",
@@ -408,17 +440,17 @@
     "pickdawgz": {
      "status": "ok",
      "count": 6,
-     "note": "articoli del 29/12: Red Wings-Rangers, Golden Knights-Blackhawks, Devils-Mammoth, Blues-Avalanche, Flyers-Kraken, Maple Leafs-Ducks; pagina elenco NHL rifiutata da WebFetch anche alle 17:15, mantenuti i pick precedenti"
+     "note": "articoli del 29/12: Red Wings-Rangers, Golden Knights-Blackhawks, Devils-Mammoth, Blues-Avalanche, Flyers-Kraken, Maple Leafs-Ducks; nessun articolo trovato via ricerca per le altre 5 partite"
     },
     "pickswise": {
      "status": "ok",
-     "count": 8,
-     "note": "pick del 29/12 letti in un giro precedente (5 con stelle + 3 Over 6.5 dall'articolo best bets); alle 18:15 la pagina elenco NHL non si è aperta (WebFetch), mantenuti i pick"
+     "count": 14,
+     "note": "pagina elenco NHL del 29/12 riletta alle 19:15: 11 pick con stelle (nuovi Hurricanes, Senators Under 5.5, Sharks, Avalanche, Kraken, Maple Leafs) + 3 Over 6.5 dall'articolo best bets"
     },
     "cbs": {
      "status": "ok",
-     "count": 4,
-     "note": "2 pick gratuiti di esperti + 2 prop del modello SportsLine su cbssports.com/nhl/picks; expert-picks a pagamento"
+     "count": 5,
+     "note": "3 pick gratuiti di esperti + 2 prop del modello SportsLine su cbssports.com/nhl/picks; expert-picks a pagamento"
     }
    },
    "games": [
@@ -641,7 +673,7 @@
        "odds": 1.74,
        "stars": 5,
        "reason": "Hildeby e Saros in buona forma: Saros ha concesso al massimo 2 gol in 7 delle ultime 9 partenze.",
-       "url": "https://www.pickswise.com/nhl/games/tampa-bay-lightning-nashville-predators-nhl-2026-12-29-1900/picks/"
+       "url": "https://www.pickswise.com/nhl/games/tampa-bay-lightning-nashville-predators-nhl-2026-12-29-1900/"
       }
      ],
      "consensus": "Solo Pickswise (best bet 5 stelle) sull'Under 6.5."
@@ -663,10 +695,10 @@
       {
        "src": "pickswise",
        "pick": "Rangers vincente",
-       "odds": 1.67,
+       "odds": 1.65,
        "stars": 5,
        "reason": "Detroit debole in trasferta, al secondo match di un back-to-back e con incertezza in porta.",
-       "url": "https://www.pickswise.com/nhl/games/new-york-rangers-detroit-red-wings-nhl-2026-12-29-1900/picks/"
+       "url": "https://www.pickswise.com/nhl/games/new-york-rangers-detroit-red-wings-nhl-2026-12-29-1900/"
       }
      ],
      "consensus": "Accordo pieno: entrambe sui Rangers vincenti (moneyline, overtime incluso) a -155; Pickswise lo dà come best bet 5 stelle."
@@ -680,10 +712,10 @@
       {
        "src": "pickswise",
        "pick": "Canadiens vincente",
-       "odds": 1.74,
+       "odds": 1.71,
        "stars": 3,
        "reason": "Columbus segna e subisce molto, Montreal ha una difesa solida e il portiere Fowler in forma.",
-       "url": "https://www.pickswise.com/nhl/games/montr-al-canadiens-columbus-blue-jackets-nhl-2026-12-29-1900/picks/"
+       "url": "https://www.pickswise.com/nhl/games/montr-al-canadiens-columbus-blue-jackets-nhl-2026-12-29-1900/"
       },
       {
        "src": "cbs",
@@ -717,9 +749,34 @@
        "stars": null,
        "reason": "Il modello SportsLine proietta 2,5 tiri per Cozens, sulla linea: margine minimo per una quota -210.",
        "url": "https://www.cbssports.com/nhl/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 5.5",
+       "odds": 1.81,
+       "stars": 3,
+       "reason": "Due squadre che vincono con difesa e portiere: Dallas seconda per gol subiti, Ottawa ha il peggior power play della lega.",
+       "url": "https://www.pickswise.com/nhl/games/ottawa-senators-dallas-stars-nhl-2026-12-29-1900/picks/"
       }
      ],
-     "consensus": "Solo CBS (prop del modello SportsLine); proiezione pari alla linea, valore dubbio a quota bassa."
+     "consensus": "Concordano sul poco attacco: Pickswise Under 5.5 (3 stelle) e il modello SportsLine Under 2.5 tiri di Cozens; mercati diversi ma stessa lettura di partita chiusa."
+    },
+    {
+     "start": "2026-12-30T00:00:00Z",
+     "comp": "NHL",
+     "home": "Pittsburgh Penguins",
+     "away": "Carolina Hurricanes",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Hurricanes vincente (3-Way Moneyline, solo tempi regolamentari)",
+       "odds": 1.69,
+       "stars": 4,
+       "reason": "Pick dalla pagina elenco Pickswise; la motivazione dell'articolo non è stata letta (pagina della partita non apribile).",
+       "url": "https://www.pickswise.com/nhl/games/pittsburgh-penguins-carolina-hurricanes-nhl-2026-12-29-1900/"
+      }
+     ],
+     "consensus": "Solo Pickswise (4 stelle) sugli Hurricanes nei tempi regolamentari: il 3-Way Moneyline non vale in caso di supplementari o rigori."
     },
     {
      "start": "2026-12-30T01:00:00Z",
@@ -759,9 +816,17 @@
        "stars": null,
        "reason": "San Jose gioca il secondo match in due sere dopo Winnipeg ed entrambe le difese concedono molto (Calgary 18 gol subiti nelle ultime 5).",
        "url": "https://www.pickswise.com/nhl/news/nhl-best-bets-today-december-29-picks-predictions-including-maple-leafs-vs-ducks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Sharks vincente",
+       "odds": 2.1,
+       "stars": 4,
+       "reason": "Pick dalla pagina elenco Pickswise; la motivazione dell'articolo non è stata letta (pagina della partita non apribile).",
+       "url": "https://www.pickswise.com/nhl/games/calgary-flames-san-jose-sharks-nhl-2026-12-29-2000/"
       }
      ],
-     "consensus": "Solo Pickswise (articolo best bets, senza stelle): Over 6.5. Orario indicato come 20:00 ET da fonte terza, da verificare; l'articolo parla di 'home ice' per San Jose ma la partita risulta a Calgary."
+     "consensus": "Solo Pickswise: Sharks vincenti (4 stelle) e, dall'articolo best bets, Over 6.5; quote Sharks diverse tra bookmaker (+110 / -110)."
     },
     {
      "start": "2026-12-30T02:00:00Z",
@@ -809,9 +874,25 @@
        "stars": null,
        "reason": "Avalanche sopravvalutati in casa (2-5 nelle ultime 7), Blues con 4 vittorie di fila in trasferta.",
        "url": "https://pickdawgz.com/nhl-picks/blues-vs-avalanche-prediction-12-29-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Avalanche vincente (3-Way Moneyline, solo tempi regolamentari)",
+       "odds": 1.77,
+       "stars": 3,
+       "reason": "Pick dalla pagina elenco Pickswise; la motivazione dell'articolo non è stata letta (pagina della partita non apribile).",
+       "url": "https://www.pickswise.com/nhl/games/colorado-avalanche-st-louis-blues-nhl-2026-12-29-2100/"
+      },
+      {
+       "src": "cbs",
+       "pick": "MacKinnon Over 3.5 tiri in porta",
+       "odds": 1.88,
+       "stars": null,
+       "reason": "MacKinnon tira di più in casa e i Blues concedono molti tiri, anche se il portiere Hofer è in forma (esperto Angelo Magliocca).",
+       "url": "https://cbssports.com/nhl/picks"
       }
      ],
-     "consensus": "Solo PickDawgz; articolo incoerente: dice Blackwood assente ma lo indica come portiere titolare di Colorado."
+     "consensus": "Disaccordo: PickDawgz prende i Blues +1.5, Pickswise (3 stelle) gli Avalanche vincenti nei tempi regolamentari (3-Way); CBS su una prop di MacKinnon. Compatibili solo con vittoria Avalanche di un gol."
     },
     {
      "start": "2026-12-30T02:40:00Z",
@@ -826,9 +907,17 @@
        "stars": null,
        "reason": "Seattle 1-7 nelle ultime 8, con difesa e penalty kill tra i peggiori; Flyers 5-2 nelle ultime 7.",
        "url": "https://pickdawgz.com/nhl-picks/flyers-vs-kraken-prediction-12-29-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Kraken vincente",
+       "odds": 2.15,
+       "stars": 4,
+       "reason": "Pick dalla pagina elenco Pickswise; la motivazione dell'articolo non è stata letta (pagina della partita non apribile).",
+       "url": "https://www.pickswise.com/nhl/games/seattle-kraken-philadelphia-flyers-nhl-2026-12-29-2140/"
       }
      ],
-     "consensus": "Solo PickDawgz (moneyline, overtime incluso)."
+     "consensus": "Disaccordo netto: PickDawgz sui Flyers vincenti, Pickswise (4 stelle) sui Kraken vincenti; quote Kraken diverse tra bookmaker (+115 / +100)."
     },
     {
      "start": "2026-12-30T03:00:00Z",
@@ -859,9 +948,17 @@
        "stars": null,
        "reason": "Toronto in crisi (7 KO di fila) e Anaheim segna e subisce circa 3,6 gol a partita con un portiere poco affidabile.",
        "url": "https://www.pickswise.com/nhl/news/nhl-best-bets-today-december-29-picks-predictions-including-maple-leafs-vs-ducks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Maple Leafs vincente",
+       "odds": 1.83,
+       "stars": 3,
+       "reason": "Pick dalla pagina elenco Pickswise; la motivazione dell'articolo non è stata letta (pagina della partita non apribile).",
+       "url": "https://www.pickswise.com/nhl/games/anaheim-ducks-toronto-maple-leafs-nhl-2026-12-29-2200/"
       }
      ],
-     "consensus": "Disaccordo sul vincente: CBS (Fuhrman) sceglie i Maple Leafs, PickDawgz i Ducks; Pickswise (articolo, senza stelle) gioca l'Over 6.5. Quote coerenti con un match quasi alla pari."
+     "consensus": "Maggioranza sui Maple Leafs: Pickswise (3 stelle) e l'esperto CBS Todd Fuhrman li danno vincenti, PickDawgz invece sceglie i Ducks; Pickswise ha anche Over 6.5."
     }
    ]
   },
