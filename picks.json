@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-30T18:14:51Z",
+ "updatedAt": "2026-12-30T21:14:46Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 6,
-     "note": "letti i 6 articoli del 30/12"
+     "note": "pagina elenco non leggibile in questo giro (rifiutata da WebFetch); restano i pick dagli articoli letti in precedenza"
     },
     "pickswise": {
      "status": "ok",
@@ -530,7 +530,7 @@
     "pickdawgz": {
      "status": "ok",
      "count": 4,
-     "note": "letti i 4 articoli del 30/12"
+     "note": "pagina elenco non leggibile in questo giro (rifiutata da WebFetch); restano i pick dagli articoli letti in precedenza"
     },
     "pickswise": {
      "status": "ok",
@@ -539,7 +539,7 @@
     },
     "cbs": {
      "status": "ok",
-     "count": 6,
+     "count": 7,
      "note": "pick gratuiti su cbssports.com/nhl/picks (modello SportsLine ed esperti); expert-picks a pagamento"
     }
    },
@@ -1011,9 +1011,17 @@
        "stars": 4,
        "reason": "Seattle in back-to-back e quarta per gol concessi, Vancouver la peggiore della lega: attese molte reti.",
        "url": "https://www.pickswise.com/nhl/games/vancouver-canucks-seattle-kraken-nhl-2026-12-30-2130/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "L. Karlsson Under 1.5 tiri in porta",
+       "odds": 2.22,
+       "stars": null,
+       "reason": "Prop gratuita del modello SportsLine: proiezione 1.2 tiri, sotto la linea.",
+       "url": "https://www.cbssports.com/nhl/picks/"
       }
      ],
-     "consensus": "Mercati diversi e compatibili: PickDawgz Kraken vincente (moneyline con supplementari), Pickswise Over (4 stelle). Linea incoerente su Pickswise: la scheda dice Over 6, la tabella Over 6.5 (+112); verificare."
+     "consensus": "Mercati diversi e compatibili: PickDawgz Kraken vincente (moneyline con supplementari), Pickswise Over (4 stelle). Linea incoerente su Pickswise: la scheda dice Over 6, la tabella Over 6.5 (+112); verificare. La prop CBS su Karlsson (Under tiri) è su un altro mercato."
     },
     {
      "start": "2026-12-31T03:00:00Z",
