@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-30T14:10:47Z",
+ "updatedAt": "2026-12-30T15:15:36Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 3,
-     "note": "elenco del 30/12 letto: 3 partite (Pelicans-Pistons, Wizards-Raptors, Celtics-Bulls), pick dagli articoli"
+     "note": "pagina elenco rifiutata da WebFetch in questo giro; mantenuti i pick del giro precedente"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 4,
-     "note": "elenco letto: 4 partite del 30/12 con pick"
+     "note": "pagina elenco rifiutata da WebFetch in questo giro; mantenuti i pick del giro precedente"
     },
     "cbs": {
      "status": "ok",
      "count": 5,
-     "note": "prop gratuite su cbssports.com/nba/picks (modello SportsLine ed esperti Cohen/Barner); expert-picks a pagamento"
+     "note": "prop gratuite su cbssports.com/nba/picks (modello SportsLine ed esperti Cohen/Barner); expert-picks a pagamento; non riletta in questo giro"
     }
    },
    "games": [
@@ -482,53 +482,20 @@
     "pickdawgz": {
      "status": "error",
      "count": 2,
-     "note": "elenco NHL non trovato nelle ricerche in questo giro; mantenuti i pick già letti (Kraken-Canucks, Maple Leafs-Kings)"
+     "note": "elenco NHL rifiutato da WebFetch in questo giro; mantenuti i pick già letti (Kraken-Canucks, Maple Leafs-Kings)"
     },
     "pickswise": {
-     "status": "error",
-     "count": 0,
-     "note": "WebFetch restituisce una copia in cache di ottobre delle pagine NHL; nel giro precedente le gare del 30/12 erano 'Coming Soon'"
+     "status": "ok",
+     "count": 4,
+     "note": "letta la pagina pickswise.com/nhl/predictions (pick del 30/12); la pagina /nhl/picks dà ancora una copia di ottobre"
     },
     "cbs": {
      "status": "ok",
-     "count": 3,
-     "note": "3 prop gratuite del modello SportsLine su cbssports.com/nhl/picks; expert picks a pagamento"
+     "count": 5,
+     "note": "pick gratuiti su cbssports.com/nhl/picks: 3 prop modello SportsLine + 2 esperti (Severance, Magliocca); expert-picks a pagamento"
     }
    },
    "games": [
-    {
-     "start": "2026-12-29T02:30:00Z",
-     "comp": "NHL",
-     "home": "Vancouver Canucks",
-     "away": "Los Angeles Kings",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Kings -1.5 (puck line)",
-       "odds": 2.1,
-       "stars": null,
-       "reason": "Canucks tra i peggiori della lega in attacco e difesa: unica giocata i Kings con handicap.",
-       "url": "https://pickdawgz.com/nhl-picks/kings-vs-canucks-prediction-12-28-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Kings vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 1.71,
-       "stars": 3,
-       "reason": "Kings con due vittorie di fila e prima linea in forma; Vancouver in fondo alla classifica.",
-       "url": "https://www.pickswise.com/nhl/games/vancouver-canucks-los-angeles-kings-nhl-2026-12-28-2130/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Laferriere Over 2.5 tiri in porta",
-       "odds": 1.77,
-       "stars": null,
-       "reason": "Prop gratuita dell'esperto SportsLine Angelo Magliocca sull'attaccante dei Kings; motivazione non riportata.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      }
-     ],
-     "consensus": "Accordo sui Kings con mercati diversi: puck line -1.5 (PickDawgz) e 3-Way Moneyline (Pickswise, vale solo nei tempi regolamentari); la prop CBS sui tiri di Laferriere (Kings) è coerente con un attacco Kings dominante."
-    },
     {
      "start": "2026-12-30T00:00:00Z",
      "comp": "NHL",
@@ -881,9 +848,25 @@
        "stars": null,
        "reason": "Prop gratuita del modello SportsLine (machine learning): proiezione 2.1 tiri, sotto la linea.",
        "url": "https://www.cbssports.com/nhl/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "Under 6.5",
+       "odds": 1.74,
+       "stars": null,
+       "reason": "Esperto CBS Matt Severance: portieri confermati presto, si aspetta una gara con pochi gol.",
+       "url": "https://www.cbssports.com/nhl/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 5.5",
+       "odds": 1.74,
+       "stars": 3,
+       "reason": "Capitals su 2 vittorie di fila e oltre 5.5 gol in 3 delle ultime 5; Sorokin non ancora rientrato, total basso battibile.",
+       "url": "https://www.pickswise.com/nhl/games/new-york-islanders-washington-capitals-nhl-2026-12-30-1600/picks/"
       }
      ],
-     "consensus": "Solo una prop gratuita del modello CBS/SportsLine sui tiri in porta; PickDawgz e Pickswise non letti per questa partita. La pagina CBS non riporta la data dei pick."
+     "consensus": "Disaccordo sul total: Pickswise (3 stelle) Over 5.5, l'esperto CBS Severance Under 6.5 (linee diverse, entrambe vincenti con 6 gol); la prop del modello CBS su Leonard è su un altro mercato."
     },
     {
      "start": "2026-12-31T00:00:00Z",
@@ -898,9 +881,17 @@
        "stars": null,
        "reason": "Prop gratuita del modello SportsLine (machine learning): proiezione 1.9 tiri, sotto la linea.",
        "url": "https://www.cbssports.com/nhl/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Panthers vincente (3-Way, solo tempi regolamentari)",
+       "odds": 1.95,
+       "stars": 3,
+       "reason": "Florida 12-5-0 in casa; difesa e portiere di Buffalo più deboli.",
+       "url": "https://www.pickswise.com/nhl/games/florida-panthers-buffalo-sabres-nhl-2026-12-30-1900/picks/"
       }
      ],
-     "consensus": "Solo una prop gratuita del modello CBS/SportsLine sui tiri in porta; PickDawgz e Pickswise non letti per questa partita. La pagina CBS non riporta la data dei pick."
+     "consensus": "Pickswise (3 stelle) sui Panthers nel 3-Way Moneyline, valido solo nei tempi regolamentari; la prop CBS su Doan è su un altro mercato. Nessun pick PickDawgz letto."
     },
     {
      "start": "2026-12-31T00:30:00Z",
@@ -932,9 +923,17 @@
        "stars": null,
        "reason": "Seattle in crisi (4 sconfitte), ma Vancouver è 8-31, piena di infortuni e 3-16 in casa: Kraken a buon prezzo.",
        "url": "https://pickdawgz.com/nhl-picks/kraken-vs-canucks-prediction-12-30-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 6.5",
+       "odds": 2.12,
+       "stars": 4,
+       "reason": "Seattle in back-to-back e quarta per gol concessi, Vancouver la peggiore della lega: attese molte reti.",
+       "url": "https://www.pickswise.com/nhl/games/vancouver-canucks-seattle-kraken-nhl-2026-12-30-2130/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (moneyline normale, supplementari inclusi); Pickswise ha la partita in 'Coming Soon'. Seattle gioca la seconda sera di un back-to-back."
+     "consensus": "Mercati diversi e compatibili: PickDawgz Kraken vincente (moneyline con supplementari), Pickswise Over (4 stelle). Linea incoerente su Pickswise: la scheda dice Over 6, la tabella Over 6.5 (+112); verificare."
     },
     {
      "start": "2026-12-31T03:00:00Z",
@@ -949,9 +948,25 @@
        "stars": null,
        "reason": "Toronto al secondo match di un back-to-back in trasferta con Bobrovsky in porta; Kings su 3 vittorie di fila e vincenti negli ultimi 3 scontri.",
        "url": "https://pickdawgz.com/nhl-picks/maple-leafs-vs-kings-prediction-12-30-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Kings vincente (3-Way, solo tempi regolamentari)",
+       "odds": 2.0,
+       "stars": 3,
+       "reason": "Toronto probabilmente con Bobrovsky in porta (3 vittorie in 20 partenze); attacco dei Kings in forma.",
+       "url": "https://www.pickswise.com/nhl/games/los-angeles-kings-toronto-maple-leafs-nhl-2026-12-30-2200/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "A. Kempe segna (marcatore in qualsiasi momento)",
+       "odds": 2.45,
+       "stars": null,
+       "reason": "Esperto CBS Angelo Magliocca: Kempe in serie positiva, Toronto in back-to-back con portiere da 3.51 GAA.",
+       "url": "https://www.cbssports.com/nhl/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz (moneyline normale, supplementari inclusi); l'articolo cita sia -175 sia -173. Pickswise in 'Coming Soon', pick CBS a pagamento."
+     "consensus": "Tutte e tre le fonti puntano sui Kings: PickDawgz moneyline (supplementari inclusi, 1.57), Pickswise 3-Way solo tempi regolamentari (2.00, per questo quota più alta), CBS gol di Kempe."
     }
    ]
   },
