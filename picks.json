@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:14:30Z",
+ "updatedAt": "2026-12-30T18:14:51Z",
  "sports": {
   "nba": {
    "sources": {
@@ -534,8 +534,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 4,
-     "note": "pagina elenco aggiornata al 30/12 (4 partite); nessun pick su Oilers-Bruins"
+     "count": 5,
+     "note": "pagina elenco aggiornata al 30/12 (5 partite, aggiunto Oilers-Bruins)"
     },
     "cbs": {
      "status": "ok",
@@ -978,9 +978,17 @@
        "stars": null,
        "reason": "Esperto CBS Angelo Magliocca: Over in 8 delle ultime 10 e Boston concede molti tiri.",
        "url": "https://www.cbssports.com/nhl/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Oilers vincente",
+       "odds": 1.71,
+       "stars": 4,
+       "reason": "Pick 'High' a 4 stelle di Tyler Mortimer (moneyline -140) dalla pagina elenco Pickswise; analisi completa non letta.",
+       "url": "https://www.pickswise.com/nhl/games/boston-bruins-edmonton-oilers-nhl-2026-12-30-1930/picks/"
       }
      ],
-     "consensus": "PickDawgz sui Bruins sfavoriti (quota 2.20 in testata, +114 in tabella); il suo 'sistema' riporta record incoerenti (28-13 e 28-9) e non verificabili. CBS: Draisaitl Under tiri (modello) e Bouchard Over tiri (esperto)."
+     "consensus": "Disaccordo: Pickswise (4 stelle) sugli Oilers favoriti, PickDawgz sui Bruins sfavoriti (quota 2.20 in testata, +114 in tabella) con un 'sistema stanchezza' dai record incoerenti (28-13 e 28-9) e non verificabili. CBS: Draisaitl Under tiri (modello) e Bouchard Over tiri (esperto)."
     },
     {
      "start": "2026-12-31T02:30:00Z",
