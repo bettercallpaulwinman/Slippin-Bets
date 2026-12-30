@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:16:34Z",
+ "updatedAt": "2026-12-30T12:15:20Z",
  "sports": {
   "nba": {
    "sources": {
@@ -9,9 +9,9 @@
      "note": "articoli del 30/12: Celtics-Bulls, Pelicans-Pistons, Wizards-Raptors"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 3,
-     "note": "pagina /nba/predictions/ del 30/12: 3 pick con stelle (la pagina /nba/picks/ restituiva una copia vecchia)"
+     "note": "pagine Pickswise NBA rifiutate da WebFetch / elenco in copia vecchia; mantenuti i pick del giro precedente"
     },
     "cbs": {
      "status": "ok",
@@ -548,12 +548,12 @@
     "pickdawgz": {
      "status": "ok",
      "count": 2,
-     "note": "2 articoli del 30/12 trovati via ricerca; la pagina elenco letta era una copia del 29/12, possibili altri pick"
+     "note": "elenco del 30/12 letto: solo Kraken-Canucks e Maple Leafs-Kings"
     },
     "pickswise": {
      "status": "pending",
      "count": 0,
-     "note": "le 5 partite del 30/12 risultano 'Coming Soon'"
+     "note": "5 partite del 30/12 in elenco, tutte \"Coming Soon\""
     },
     "cbs": {
      "status": "locked",
@@ -562,122 +562,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-29T00:00:00Z",
-     "comp": "NHL",
-     "home": "Buffalo Sabres",
-     "away": "Detroit Red Wings",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Over 6",
-       "odds": 1.96,
-       "stars": 3,
-       "reason": "Almeno sette gol in quattro delle ultime cinque di Buffalo; entrambe concedono più di tre gol a partita.",
-       "url": "https://www.pickswise.com/nhl/games/buffalo-sabres-detroit-red-wings-nhl-2026-12-28-1900/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Sabres vincente",
-       "odds": 1.7,
-       "stars": null,
-       "reason": "Buffalo è 6-0 nelle ultime sei partite serali; Detroit da sfavorita in trasferta non copre la puck line da 4 gare su 5.",
-       "url": "https://pickdawgz.com/nhl-picks/red-wings-vs-sabres-prediction-12-28-2026-todays-nhl-picks/"
-      }
-     ],
-     "consensus": "Fonti compatibili su mercati diversi: PickDawgz punta sui Sabres vincenti, Pickswise sull'Over 6 (Sabres con 7+ gol totali in 4 delle ultime 5)."
-    },
-    {
-     "start": "2026-12-29T00:00:00Z",
-     "comp": "NHL",
-     "home": "Florida Panthers",
-     "away": "Nashville Predators",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Predators vincente",
-       "odds": 2.45,
-       "stars": null,
-       "reason": "Nashville ha vinto quattro trasferte di fila, buona difesa e penalty kill, e quattro delle ultime cinque visite in Florida.",
-       "url": "https://pickdawgz.com/nhl-picks/predators-vs-panthers-prediction-12-28-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 6.5",
-       "odds": 1.83,
-       "stars": 3,
-       "reason": "Nashville viene da partite a basso punteggio; entrambe hanno portieri sopra la media e difese solide.",
-       "url": "https://www.pickswise.com/nhl/games/florida-panthers-nashville-predators-nhl-2026-12-28-1900/"
-      }
-     ],
-     "consensus": "Fonti compatibili su mercati diversi: PickDawgz sui Predators vincenti da sfavoriti, Pickswise (3 stelle) su Under 6.5; entrambe vedono una gara chiusa e difensiva."
-    },
-    {
-     "start": "2026-12-29T00:00:00Z",
-     "comp": "NHL",
-     "home": "Washington Capitals",
-     "away": "Edmonton Oilers",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Capitals vincente",
-       "odds": 1.61,
-       "stars": 3,
-       "reason": "I Capitals hanno vinto 7 delle ultime 10 e sono il quarto attacco della lega.",
-       "url": "https://www.pickswise.com/nhl/games/washington-capitals-edmonton-oilers-nhl-2026-12-28-1900/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Oilers vincente",
-       "odds": 2.33,
-       "stars": null,
-       "reason": "Basato su un 'sistema' per sfavorite in trasferta (29-25 dal 2021 secondo l'autore), non sull'analisi della partita.",
-       "url": "https://pickdawgz.com/nhl-picks/oilers-vs-capitals-prediction-12-28-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Ovechkin Over 0.5 punti",
-       "odds": 2.41,
-       "stars": null,
-       "reason": "Prop gratuita dell'esperto SportsLine Matt Severance: almeno un punto (gol o assist) di Ovechkin; motivazione non riportata.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      }
-     ],
-     "consensus": "Disaccordo: Pickswise (3 stelle) sui Capitals, PickDawgz sugli Oilers sfavoriti in base a un 'sistema' storico non verificabile; la prop CBS su Ovechkin a punti va nella direzione dei Capitals. Quota Oilers incoerente nella pagina PickDawgz (+130 in tabella, +133 nel pick)."
-    },
-    {
-     "start": "2026-12-29T00:00:00Z",
-     "comp": "NHL",
-     "home": "Carolina Hurricanes",
-     "away": "Tampa Bay Lightning",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Hurricanes vincente (3-Way Moneyline, solo tempi regolamentari)",
-       "odds": 1.69,
-       "stars": 4,
-       "reason": "Carolina concede solo 22,8 tiri a partita ed è 14-2-2 in casa.",
-       "url": "https://www.pickswise.com/nhl/games/carolina-hurricanes-tampa-bay-lightning-nhl-2026-12-28-1900/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Lightning vincente",
-       "odds": 2.66,
-       "stars": null,
-       "reason": "Basato su un 'sistema' per sfavorite in trasferta reduci da sconfitta con una rivale di division (28-14 secondo l'autore).",
-       "url": "https://pickdawgz.com/nhl-picks/lightning-vs-hurricanes-prediction-12-28-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Hurricanes -1.5 (puck line)",
-       "odds": 2.21,
-       "stars": null,
-       "reason": "Carolina in forma vince spesso con due o più gol di scarto, mentre Tampa ha perso con quel margine la maggior parte delle gare.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      }
-     ],
-     "consensus": "Pickswise (4 stelle, 3-Way Moneyline: vale solo nei tempi regolamentari) e l'esperto CBS (Hurricanes -1.5) concordano su Carolina; PickDawgz in disaccordo sui Lightning sfavoriti per un 'sistema' storico non verificabile, con quota incoerente (+180 in tabella, +166 nel pick)."
-    },
     {
      "start": "2026-12-29T01:00:00Z",
      "comp": "NHL",
