@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T16:15:22Z",
+ "updatedAt": "2026-12-30T17:14:30Z",
  "sports": {
   "nba": {
    "sources": {
@@ -9,9 +9,9 @@
      "note": "letti i 6 articoli del 30/12"
     },
     "pickswise": {
-     "status": "error",
-     "count": 4,
-     "note": "pagine elenco Pickswise servite come copie di ottobre in questo giro; mantenuti i pick del 30/12 già letti"
+     "status": "ok",
+     "count": 7,
+     "note": "pagina elenco servita come copia di ottobre; pick del 30/12 dall'articolo best bets e dalle schede partita"
     },
     "cbs": {
      "status": "ok",
@@ -420,9 +420,17 @@
        "stars": null,
        "reason": "Prop gratuita del modello SportsLine: proiezione 2 assist; quota molto bassa (-200).",
        "url": "https://www.cbssports.com/nba/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Pritchard Over 14.5 punti",
+       "odds": 1.87,
+       "stars": null,
+       "reason": "Pritchard in serie positiva al tiro e già a 28 e 30 punti contro Chicago; Bulls senza riposo dopo la sconfitta ad Atlanta e ritmo alto.",
+       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-30-picks-predictions/"
       }
      ],
-     "consensus": "Solo PickDawgz su lato/spread (Celtics -11.5, linea alta); CBS una prop su Queta a quota molto bassa. Pickswise non ha pick su questa partita."
+     "consensus": "Mercati diversi ma coerenti con i Celtics: PickDawgz Celtics -11.5 (linea alta), Pickswise Over punti di Pritchard; CBS una prop su Queta a quota molto bassa."
     },
     {
      "start": "2026-12-31T02:00:00Z",
@@ -470,9 +478,17 @@
        "stars": null,
        "reason": "Esperto CBS Mike Barner: Utah rimbalza poco con Jaren Jackson Jr. da centro e senza Nurkic.",
        "url": "https://www.cbssports.com/nba/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Knicks -5.5",
+       "odds": 1.89,
+       "stars": null,
+       "reason": "Utah perde più palloni, New York concede poco e i Jazz sono 3-13 in casa; Nurkic assente.",
+       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-30-picks-predictions/"
       }
      ],
-     "consensus": "Mercati diversi: PickDawgz prende i Jazz +5.5, l'esperto CBS gioca Over rimbalzi di Towns; nessun pick Pickswise letto."
+     "consensus": "Disaccordo netto sullo spread: PickDawgz Jazz +5.5, Pickswise Knicks -5.5; la prop CBS su Towns (Over rimbalzi) è un mercato diverso."
     },
     {
      "start": "2026-12-31T03:00:00Z",
@@ -495,9 +511,17 @@
        "stars": null,
        "reason": "Houston in back-to-back e con 3 sconfitte nelle ultime 4: meglio prendere i punti con Golden State.",
        "url": "https://pickdawgz.com/nba-picks/rockets-vs-warriors-prediction-12-30-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Warriors +6.5",
+       "odds": 1.95,
+       "stars": null,
+       "reason": "Articolo best bets: Houston ha perso 3 delle ultime 4 ed è meno riposata; gli ultimi 9 scontri decisi in media da circa 4 punti.",
+       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-30-picks-predictions/"
       }
      ],
-     "consensus": "Disaccordo netto sullo spread: Pickswise Rockets -7.5 (3 stelle), PickDawgz Warriors +7.5 per la stanchezza di Houston in back-to-back."
+     "consensus": "Pickswise si contraddice: la scheda partita dà Rockets -7.5 (3 stelle), l'articolo best bets del 30/12 Warriors +6.5; PickDawgz Warriors +7.5. Maggioranza sui Warriors con i punti."
     }
    ]
   },
@@ -509,9 +533,9 @@
      "note": "letti i 4 articoli del 30/12"
     },
     "pickswise": {
-     "status": "error",
+     "status": "ok",
      "count": 4,
-     "note": "pagine elenco Pickswise servite come copie di ottobre in questo giro; mantenuti i pick del 30/12 già letti"
+     "note": "pagina elenco aggiornata al 30/12 (4 partite); nessun pick su Oilers-Bruins"
     },
     "cbs": {
      "status": "ok",
