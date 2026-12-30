@@ -1,50 +1,25 @@
 {
- "updatedAt": "2026-12-30T15:15:36Z",
+ "updatedAt": "2026-12-30T16:15:22Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 3,
-     "note": "pagina elenco rifiutata da WebFetch in questo giro; mantenuti i pick del giro precedente"
+     "status": "ok",
+     "count": 6,
+     "note": "letti i 6 articoli del 30/12"
     },
     "pickswise": {
      "status": "error",
      "count": 4,
-     "note": "pagina elenco rifiutata da WebFetch in questo giro; mantenuti i pick del giro precedente"
+     "note": "pagine elenco Pickswise servite come copie di ottobre in questo giro; mantenuti i pick del 30/12 già letti"
     },
     "cbs": {
      "status": "ok",
-     "count": 5,
-     "note": "prop gratuite su cbssports.com/nba/picks (modello SportsLine ed esperti Cohen/Barner); expert-picks a pagamento; non riletta in questo giro"
+     "count": 7,
+     "note": "pick gratuiti su cbssports.com/nba/picks (modello SportsLine ed esperti); expert-picks a pagamento"
     }
    },
    "games": [
-    {
-     "start": "2026-12-29T03:30:00Z",
-     "comp": "NBA",
-     "home": "Denver Nuggets",
-     "away": "Minnesota Timberwolves",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Nuggets -4.5",
-       "odds": 1.88,
-       "stars": null,
-       "reason": "Minnesota nel secondo di un back-to-back; Denver viene da quattro vittorie di fila e ha il vantaggio dell'altitudine.",
-       "url": "https://pickdawgz.com/nba-picks/timberwolves-vs-nuggets-prediction-12-28-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Nuggets -5.5",
-       "odds": 1.93,
-       "stars": 5,
-       "reason": "Wolves reduci da una sconfitta di un punto con rotazione corta; Nuggets in serie positiva e favoriti a staccarsi in casa.",
-       "url": "https://www.pickswise.com/nba/games/denver-nuggets-minnesota-timberwolves-nba-2026-12-28-2230/picks/"
-      }
-     ],
-     "consensus": "Accordo sui Nuggets (linee -4.5 e -5.5); Pickswise lo dà come best bet a 5 stelle, ma la sua scheda riporta anche un -3.5 incoerente con la linea -5.5."
-    },
     {
      "start": "2026-12-30T00:00:00Z",
      "comp": "NBA",
@@ -412,9 +387,17 @@
        "stars": null,
        "reason": "Esperto CBS Mike Barner: 9 rimbalzi in entrambe le gare dal rientro e Wizards ultimi nella lega per rimbalzi concessi.",
        "url": "https://www.cbssports.com/nba/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "C. Murray-Boyles Over 22.5 punti+rimbalzi",
+       "odds": 1.88,
+       "stars": null,
+       "reason": "Esperto CBS 'Prop Bet Guy': linea superata in 4 delle 6 gare senza Barnes; Washington debole in area.",
+       "url": "https://www.cbssports.com/nba/picks/"
       }
      ],
-     "consensus": "Mercati diversi: PickDawgz vede Toronto vincere largo (-8.5), Pickswise (3 stelle) e la prop del modello CBS su una gara a basso punteggio; gli esperti CBS giocano Over su Sarr e Poeltl. Over individuali e Under totale non sono in contrasto netto."
+     "consensus": "Mercati diversi: PickDawgz Raptors -8.5, Pickswise Under 220.5 (3 stelle); su CBS pareri opposti su Murray-Boyles (modello Under punti+assist, esperto Over punti+rimbalzi, mercati diversi) e Over su Sarr e Poeltl."
     },
     {
      "start": "2026-12-31T01:00:00Z",
@@ -454,9 +437,42 @@
        "stars": 3,
        "reason": "76ers alla quarta trasferta di fila e al secondo giorno di un back-to-back; Phoenix riposata in casa.",
        "url": "https://www.pickswise.com/nba/games/phoenix-suns-philadelphia-76ers-nba-2026-12-30-2100/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Suns -3.5",
+       "odds": 1.87,
+       "stars": null,
+       "reason": "76ers in back-to-back; Phoenix in casa, più riposata e con 6 vittorie nelle ultime 10.",
+       "url": "https://pickdawgz.com/nba-picks/76ers-vs-suns-prediction-12-30-2026-nba-picks-today/"
       }
      ],
-     "consensus": "Solo Pickswise (3 stelle). Linea incoerente sulla pagina: la scheda indica sia -3.5 (Bet365, -103) sia -4.5 (altri book); verificare la linea prima di giocare."
+     "consensus": "PickDawgz e Pickswise concordano su Suns -3.5 (back-to-back dei 76ers); su Pickswise la linea oscilla tra -3.5 e -4.5 a seconda del book."
+    },
+    {
+     "start": "2026-12-31T02:00:00Z",
+     "comp": "NBA",
+     "home": "Utah Jazz",
+     "away": "New York Knicks",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Jazz +5.5",
+       "odds": 1.93,
+       "stars": null,
+       "reason": "Knicks 3-7 ATS nelle ultime 10 e 4 vittorie nelle ultime 14; Utah ha coperto 6 delle ultime 10.",
+       "url": "https://pickdawgz.com/nba-picks/knicks-vs-jazz-prediction-12-30-2026-nba-picks-today/"
+      },
+      {
+       "src": "cbs",
+       "pick": "K. Towns Over 12.5 rimbalzi",
+       "odds": 1.89,
+       "stars": null,
+       "reason": "Esperto CBS Mike Barner: Utah rimbalza poco con Jaren Jackson Jr. da centro e senza Nurkic.",
+       "url": "https://www.cbssports.com/nba/picks/"
+      }
+     ],
+     "consensus": "Mercati diversi: PickDawgz prende i Jazz +5.5, l'esperto CBS gioca Over rimbalzi di Towns; nessun pick Pickswise letto."
     },
     {
      "start": "2026-12-31T03:00:00Z",
@@ -471,28 +487,36 @@
        "stars": 3,
        "reason": "Warriors senza Curry e con Richard in dubbio; Houston ha l'attacco più efficiente e Sengun segna 25+ da 5 gare; difesa GSW tra le peggiori a dicembre.",
        "url": "https://www.pickswise.com/nba/games/golden-state-warriors-houston-rockets-nba-2026-12-30-2200/picks/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Warriors +7.5",
+       "odds": 1.85,
+       "stars": null,
+       "reason": "Houston in back-to-back e con 3 sconfitte nelle ultime 4: meglio prendere i punti con Golden State.",
+       "url": "https://pickdawgz.com/nba-picks/rockets-vs-warriors-prediction-12-30-2026-nba-picks-today/"
       }
      ],
-     "consensus": "Solo Pickswise (3 stelle nella tabella, 'Medium' nella scheda); report infortuni di Houston non ancora uscito al momento della pubblicazione."
+     "consensus": "Disaccordo netto sullo spread: Pickswise Rockets -7.5 (3 stelle), PickDawgz Warriors +7.5 per la stanchezza di Houston in back-to-back."
     }
    ]
   },
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
-     "count": 2,
-     "note": "elenco NHL rifiutato da WebFetch in questo giro; mantenuti i pick già letti (Kraken-Canucks, Maple Leafs-Kings)"
-    },
-    "pickswise": {
      "status": "ok",
      "count": 4,
-     "note": "letta la pagina pickswise.com/nhl/predictions (pick del 30/12); la pagina /nhl/picks dà ancora una copia di ottobre"
+     "note": "letti i 4 articoli del 30/12"
+    },
+    "pickswise": {
+     "status": "error",
+     "count": 4,
+     "note": "pagine elenco Pickswise servite come copie di ottobre in questo giro; mantenuti i pick del 30/12 già letti"
     },
     "cbs": {
      "status": "ok",
-     "count": 5,
-     "note": "pick gratuiti su cbssports.com/nhl/picks: 3 prop modello SportsLine + 2 esperti (Severance, Magliocca); expert-picks a pagamento"
+     "count": 6,
+     "note": "pick gratuiti su cbssports.com/nhl/picks (modello SportsLine ed esperti); expert-picks a pagamento"
     }
    },
    "games": [
@@ -864,9 +888,17 @@
        "stars": 3,
        "reason": "Capitals su 2 vittorie di fila e oltre 5.5 gol in 3 delle ultime 5; Sorokin non ancora rientrato, total basso battibile.",
        "url": "https://www.pickswise.com/nhl/games/new-york-islanders-washington-capitals-nhl-2026-12-30-1600/picks/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Capitals vincente",
+       "odds": 1.71,
+       "stars": null,
+       "reason": "Washington ha vinto 6 trasferte di fila; dubbi sulla continuità offensiva degli Islanders.",
+       "url": "https://pickdawgz.com/nhl-picks/capitals-vs-islanders-prediction-12-30-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "Disaccordo sul total: Pickswise (3 stelle) Over 5.5, l'esperto CBS Severance Under 6.5 (linee diverse, entrambe vincenti con 6 gol); la prop del modello CBS su Leonard è su un altro mercato."
+     "consensus": "PickDawgz sui Capitals (moneyline, quota tra -140 e -142 sulla pagina); sul total disaccordo tra Pickswise Over 5.5 e l'esperto CBS Under 6.5 (CBS indica 6.5 mentre la linea in pagina è 5.5)."
     },
     {
      "start": "2026-12-31T00:00:00Z",
@@ -906,9 +938,25 @@
        "stars": null,
        "reason": "Prop gratuita del modello SportsLine (machine learning): proiezione 2.8 tiri, sotto la linea.",
        "url": "https://www.cbssports.com/nhl/picks/"
+      },
+      {
+       "src": "pickdawgz",
+       "pick": "Bruins vincente",
+       "odds": 2.2,
+       "stars": null,
+       "reason": "Oilers sopravvalutati e alla terza trasferta in 4 giorni secondo il 'sistema stanchezza' dell'autore.",
+       "url": "https://pickdawgz.com/nhl-picks/oilers-vs-bruins-prediction-12-30-2026-todays-nhl-picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "E. Bouchard Over 2.5 tiri in porta",
+       "odds": 1.88,
+       "stars": null,
+       "reason": "Esperto CBS Angelo Magliocca: Over in 8 delle ultime 10 e Boston concede molti tiri.",
+       "url": "https://www.cbssports.com/nhl/picks/"
       }
      ],
-     "consensus": "Solo una prop gratuita del modello CBS/SportsLine sui tiri in porta; PickDawgz e Pickswise non letti per questa partita. La pagina CBS non riporta la data dei pick."
+     "consensus": "PickDawgz sui Bruins sfavoriti (quota 2.20 in testata, +114 in tabella); il suo 'sistema' riporta record incoerenti (28-13 e 28-9) e non verificabili. CBS: Draisaitl Under tiri (modello) e Bouchard Over tiri (esperto)."
     },
     {
      "start": "2026-12-31T02:30:00Z",
