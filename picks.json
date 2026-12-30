@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-29T22:09:19Z",
+ "updatedAt": "2026-12-30T11:16:34Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 9,
-     "note": "articoli del 29/12 per tutte le 9 partite"
+     "count": 3,
+     "note": "articoli del 30/12: Celtics-Bulls, Pelicans-Pistons, Wizards-Raptors"
     },
     "pickswise": {
      "status": "ok",
-     "count": 9,
-     "note": "pagina elenco del 29/12 riletta alle 21:15: 9 pick con stelle; quote aggiornate (Hawks -110, Over 228.5 -106, Rockets -105), alcune linee incoerenti sulla pagina"
+     "count": 3,
+     "note": "pagina /nba/predictions/ del 30/12: 3 pick con stelle (la pagina /nba/picks/ restituiva una copia vecchia)"
     },
     "cbs": {
      "status": "ok",
-     "count": 8,
-     "note": "4 prop gratuite di esperti CBS + prop del modello SportsLine su cbssports.com/nba/picks; expert-picks a pagamento"
+     "count": 3,
+     "note": "3 prop gratuite del modello SportsLine su cbssports.com/nba/picks; expert-picks a pagamento"
     }
    },
    "games": [
@@ -432,6 +432,114 @@
       }
      ],
      "consensus": "Accordo: entrambe sui Rockets (PickDawgz -3.5, Pickswise -1.5 in tabella); Pickswise mostra linee incoerenti tra -1.5 e -2.5 nella stessa scheda."
+    },
+    {
+     "start": "2026-12-31T00:00:00Z",
+     "comp": "NBA",
+     "home": "Detroit Pistons",
+     "away": "New Orleans Pelicans",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Pistons -9.5",
+       "odds": 1.95,
+       "stars": null,
+       "reason": "Pelicans 8-26 con 11 sconfitte nelle ultime 12; Detroit ha vinto gli ultimi 5 scontri diretti e NOLA copre poco.",
+       "url": "https://pickdawgz.com/nba-picks/pelicans-vs-pistons-prediction-12-30-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Pistons -9.5",
+       "odds": 1.99,
+       "stars": 2,
+       "reason": "Detroit 3 vittorie nelle ultime 4 e difesa tra le migliori; Pelicans in striscia di 8 sconfitte con attacco in calo.",
+       "url": "https://www.pickswise.com/nba/games/detroit-pistons-new-orleans-pelicans-nba-2026-12-30-1900/"
+      },
+      {
+       "src": "cbs",
+       "pick": "P. Reed Under 24.5 punti+rimbalzi+assist",
+       "odds": 1.82,
+       "stars": null,
+       "reason": "Prop gratuita del modello SportsLine: proiezione 19.3, sotto la linea.",
+       "url": "https://www.cbssports.com/nba/picks/"
+      }
+     ],
+     "consensus": "PickDawgz e Pickswise concordano su Pistons -9.5 (Pickswise però solo 2 stelle, 'Fair'); la prop CBS è su un altro mercato. Alcuni book hanno già la linea a -8.5."
+    },
+    {
+     "start": "2026-12-31T00:30:00Z",
+     "comp": "NBA",
+     "home": "Toronto Raptors",
+     "away": "Washington Wizards",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Raptors -8.5",
+       "odds": 1.96,
+       "stars": null,
+       "reason": "Wizards decimati e senza Anthony Davis ceduto; Toronto viene dalla vittoria sui Pelicans e domina i precedenti recenti.",
+       "url": "https://pickdawgz.com/nba-picks/wizards-vs-raptors-prediction-12-30-2026-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 220.5",
+       "odds": 1.95,
+       "stars": 3,
+       "reason": "Entrambe segnano raramente più di 111 punti, poco tiro da fuori; ritmo lento di Washington e difesa di Toronto.",
+       "url": "https://www.pickswise.com/nba/games/toronto-raptors-washington-wizards-nba-2026-12-30-1930/"
+      },
+      {
+       "src": "cbs",
+       "pick": "C. Murray-Boyles Under 18.5 punti+assist",
+       "odds": 1.94,
+       "stars": null,
+       "reason": "Prop gratuita del modello SportsLine: proiezione 14.9 contro linea 18.5.",
+       "url": "https://www.cbssports.com/nba/picks/"
+      }
+     ],
+     "consensus": "Mercati diversi ma compatibili: PickDawgz vede Toronto vincere largo, Pickswise (3 stelle) e la prop CBS puntano su una partita a basso punteggio. Nessun contrasto diretto."
+    },
+    {
+     "start": "2026-12-31T01:00:00Z",
+     "comp": "NBA",
+     "home": "Chicago Bulls",
+     "away": "Boston Celtics",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Celtics -11.5",
+       "odds": 1.87,
+       "stars": null,
+       "reason": "Boston in striscia di 12 vittorie e 5-2 ATS negli ultimi 7 scontri; Chicago gioca senza riposo dopo la gara di ieri.",
+       "url": "https://pickdawgz.com/nba-picks/celtics-vs-bulls-prediction-12-30-2026-nba-picks-today/"
+      },
+      {
+       "src": "cbs",
+       "pick": "N. Queta Under 2.5 assist",
+       "odds": 1.47,
+       "stars": null,
+       "reason": "Prop gratuita del modello SportsLine: proiezione 2 assist; quota bassa (-215).",
+       "url": "https://www.cbssports.com/nba/picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz su lato/spread (Celtics -11.5, linea alta); CBS una prop su Queta a quota molto bassa. Pickswise non ha pick su questa partita."
+    },
+    {
+     "start": "2026-12-31T02:00:00Z",
+     "comp": "NBA",
+     "home": "Phoenix Suns",
+     "away": "Philadelphia 76ers",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Suns -4.5",
+       "odds": 1.94,
+       "stars": 3,
+       "reason": "76ers alla quarta trasferta di fila e al secondo giorno di un back-to-back; Phoenix riposata in casa.",
+       "url": "https://www.pickswise.com/nba/games/phoenix-suns-philadelphia-76ers-nba-2026-12-30-2100/"
+      }
+     ],
+     "consensus": "Solo Pickswise (3 stelle). Linea incoerente sulla pagina: la scheda indica sia -3.5 sia -4.5; diversi book sono a -3.5/-4."
     }
    ]
   },
@@ -439,54 +547,21 @@
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 11,
-     "note": "articoli del 29/12 per tutte le 11 partite (i 5 mancanti trovati alle 22:10); pagina elenco rifiutata da WebFetch"
+     "count": 2,
+     "note": "2 articoli del 30/12 trovati via ricerca; la pagina elenco letta era una copia del 29/12, possibili altri pick"
     },
     "pickswise": {
-     "status": "ok",
-     "count": 14,
-     "note": "pagina elenco del 29/12 riletta alle 23:10 (ora italiana): 11 pick con stelle, quote aggiornate (Under 5.5 -136, Mammoth -115, Kraken +120); +3 Over 6.5 dall'articolo best bets"
+     "status": "pending",
+     "count": 0,
+     "note": "le 5 partite del 30/12 risultano 'Coming Soon'"
     },
     "cbs": {
-     "status": "ok",
-     "count": 5,
-     "note": "3 pick gratuiti di esperti + 2 prop del modello SportsLine su cbssports.com/nhl/picks; expert-picks a pagamento"
+     "status": "locked",
+     "count": 0,
+     "note": "expert picks a pagamento; nessun articolo gratuito del modello SportsLine trovato per il 30/12"
     }
    },
    "games": [
-    {
-     "start": "2026-12-28T19:00:00Z",
-     "comp": "NHL",
-     "home": "Minnesota Wild",
-     "away": "Vegas Golden Knights",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Wild vincente",
-       "odds": 1.67,
-       "stars": 3,
-       "reason": "Minnesota reduce da tre sconfitte ma solida in casa; Vegas fatica a chiudere le partite.",
-       "url": "https://www.pickswise.com/nhl/games/minnesota-wild-vegas-golden-knights-nhl-2026-12-28-1400/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Wild vincente",
-       "odds": 1.69,
-       "stars": null,
-       "reason": "Vegas in calo, Minnesota ha battuto i Knights di recente ed è solida in casa con un buon portiere; orario pomeridiano a favore.",
-       "url": "https://pickdawgz.com/nhl-picks/golden-knights-vs-wild-prediction-12-28-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Eichel segna (marcatore in qualsiasi momento)",
-       "odds": 2.7,
-       "stars": null,
-       "reason": "Eichel è tornato a segnare dopo la pausa natalizia e Vegas dovrebbe trovare la rete spesso contro Gustavsson (3.58 gol subiti a partita).",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      }
-     ],
-     "consensus": "PickDawgz e Pickswise (3 stelle) concordano sui Wild vincenti (quote tra -145 e -150, Bet365 a -200); l'esperto CBS punta invece su un gol di Eichel, prop che va nella direzione opposta."
-    },
     {
      "start": "2026-12-29T00:00:00Z",
      "comp": "NHL",
@@ -999,6 +1074,40 @@
       }
      ],
      "consensus": "Maggioranza sui Maple Leafs: Pickswise (3 stelle) e l'esperto CBS Todd Fuhrman li danno vincenti, PickDawgz invece sceglie i Ducks; Pickswise ha anche Over 6.5."
+    },
+    {
+     "start": "2026-12-31T02:30:00Z",
+     "comp": "NHL",
+     "home": "Vancouver Canucks",
+     "away": "Seattle Kraken",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Kraken vincente",
+       "odds": 1.89,
+       "stars": null,
+       "reason": "Seattle in crisi (4 sconfitte), ma Vancouver è 8-31, piena di infortuni e 3-16 in casa: Kraken a buon prezzo.",
+       "url": "https://pickdawgz.com/nhl-picks/kraken-vs-canucks-prediction-12-30-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (moneyline normale, supplementari inclusi); Pickswise ha la partita in 'Coming Soon'. Seattle gioca la seconda sera di un back-to-back."
+    },
+    {
+     "start": "2026-12-31T03:00:00Z",
+     "comp": "NHL",
+     "home": "Los Angeles Kings",
+     "away": "Toronto Maple Leafs",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Kings vincente",
+       "odds": 1.57,
+       "stars": null,
+       "reason": "Toronto al secondo match di un back-to-back in trasferta con Bobrovsky in porta; Kings su 3 vittorie di fila e vincenti negli ultimi 3 scontri.",
+       "url": "https://pickdawgz.com/nhl-picks/maple-leafs-vs-kings-prediction-12-30-2026-todays-nhl-picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz (moneyline normale, supplementari inclusi); l'articolo cita sia -175 sia -173. Pickswise in 'Coming Soon', pick CBS a pagamento."
     }
    ]
   },
