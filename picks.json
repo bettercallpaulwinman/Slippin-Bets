@@ -1,58 +1,25 @@
 {
- "updatedAt": "2026-12-30T13:14:24Z",
+ "updatedAt": "2026-12-30T14:10:47Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
+     "status": "ok",
      "count": 3,
-     "note": "elenco NBA rifiutato da WebFetch in questo giro; mantenuti i pick del 30/12 già letti (Celtics-Bulls, Pelicans-Pistons, Wizards-Raptors)"
+     "note": "elenco del 30/12 letto: 3 partite (Pelicans-Pistons, Wizards-Raptors, Celtics-Bulls), pick dagli articoli"
     },
     "pickswise": {
-     "status": "error",
-     "count": 3,
-     "note": "pagine partita Pickswise NBA rifiutate da WebFetch; mantenuti i pick del giro precedente"
+     "status": "ok",
+     "count": 4,
+     "note": "elenco letto: 4 partite del 30/12 con pick"
     },
     "cbs": {
      "status": "ok",
-     "count": 3,
-     "note": "3 prop gratuite del modello SportsLine su cbssports.com/nba/picks; expert-picks a pagamento"
+     "count": 5,
+     "note": "prop gratuite su cbssports.com/nba/picks (modello SportsLine ed esperti Cohen/Barner); expert-picks a pagamento"
     }
    },
    "games": [
-    {
-     "start": "2026-12-29T02:00:00Z",
-     "comp": "NBA",
-     "home": "Phoenix Suns",
-     "away": "Golden State Warriors",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Warriors +9.5",
-       "odds": 1.96,
-       "stars": null,
-       "reason": "Suns troppo discontinui per dare così tanti punti; i Warriors hanno coperto entrambi i precedenti stagionali.",
-       "url": "https://pickdawgz.com/nba-picks/warriors-vs-suns-prediction-12-28-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Warriors +9.5",
-       "odds": 1.91,
-       "stars": 3,
-       "reason": "Phoenix con poco riposo dopo due sconfitte e senza Curry (in attesa di risonanza al ginocchio): difficile che vinca di 10+.",
-       "url": "https://www.pickswise.com/nba/games/phoenix-suns-golden-state-warriors-nba-2026-12-28-2100/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Podziemski Over 16.5 punti",
-       "odds": 1.83,
-       "stars": null,
-       "reason": "Prop gratuita dell'esperto CBS Brad Thomas sul giocatore dei Warriors; motivazione non riportata.",
-       "url": "https://www.cbssports.com/nba/picks/"
-      }
-     ],
-     "consensus": "Accordo pieno: PickDawgz e Pickswise (3 stelle) su Warriors +9.5; l'esperto CBS gioca una prop su Podziemski (Over 16.5 punti), coerente con una gara competitiva dei Warriors."
-    },
     {
      "start": "2026-12-29T03:30:00Z",
      "comp": "NBA",
@@ -384,17 +351,17 @@
       {
        "src": "pickswise",
        "pick": "Pistons -9.5",
-       "odds": 1.99,
+       "odds": 1.98,
        "stars": 2,
        "reason": "Detroit 3 vittorie nelle ultime 4 e difesa tra le migliori; Pelicans in striscia di 8 sconfitte con attacco in calo.",
        "url": "https://www.pickswise.com/nba/games/detroit-pistons-new-orleans-pelicans-nba-2026-12-30-1900/"
       },
       {
        "src": "cbs",
-       "pick": "P. Reed Under 24.5 punti+rimbalzi+assist",
-       "odds": 1.82,
+       "pick": "P. Reed Under 23.5 punti+rimbalzi+assist",
+       "odds": 1.88,
        "stars": null,
-       "reason": "Prop gratuita del modello SportsLine: proiezione 19.3, sotto la linea.",
+       "reason": "Prop gratuita del modello SportsLine: proiezione 21.7, sotto la linea aggiornata a 23.5.",
        "url": "https://www.cbssports.com/nba/picks/"
       }
      ],
@@ -425,13 +392,29 @@
       {
        "src": "cbs",
        "pick": "C. Murray-Boyles Under 18.5 punti+assist",
-       "odds": 1.94,
+       "odds": 1.88,
        "stars": null,
        "reason": "Prop gratuita del modello SportsLine: proiezione 14.9 contro linea 18.5.",
        "url": "https://www.cbssports.com/nba/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "A. Sarr Over 22.5 punti+assist+rimbalzi",
+       "odds": 1.89,
+       "stars": null,
+       "reason": "Esperto CBS Eric Cohen: senza Anthony Davis le medie di Sarr salgono; linea superata in 4 delle 6 gare senza di lui.",
+       "url": "https://www.cbssports.com/nba/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "J. Poeltl Over 7.5 rimbalzi",
+       "odds": 1.8,
+       "stars": null,
+       "reason": "Esperto CBS Mike Barner: 9 rimbalzi in entrambe le gare dal rientro e Wizards ultimi nella lega per rimbalzi concessi.",
+       "url": "https://www.cbssports.com/nba/picks/"
       }
      ],
-     "consensus": "Mercati diversi ma compatibili: PickDawgz vede Toronto vincere largo, Pickswise (3 stelle) e la prop CBS puntano su una partita a basso punteggio. Nessun contrasto diretto."
+     "consensus": "Mercati diversi: PickDawgz vede Toronto vincere largo (-8.5), Pickswise (3 stelle) e la prop del modello CBS su una gara a basso punteggio; gli esperti CBS giocano Over su Sarr e Poeltl. Over individuali e Under totale non sono in contrasto netto."
     },
     {
      "start": "2026-12-31T01:00:00Z",
@@ -450,9 +433,9 @@
       {
        "src": "cbs",
        "pick": "N. Queta Under 2.5 assist",
-       "odds": 1.47,
+       "odds": 1.5,
        "stars": null,
-       "reason": "Prop gratuita del modello SportsLine: proiezione 2 assist; quota bassa (-215).",
+       "reason": "Prop gratuita del modello SportsLine: proiezione 2 assist; quota molto bassa (-200).",
        "url": "https://www.cbssports.com/nba/picks/"
       }
      ],
@@ -466,14 +449,31 @@
      "picks": [
       {
        "src": "pickswise",
-       "pick": "Suns -4.5",
-       "odds": 1.94,
+       "pick": "Suns -3.5",
+       "odds": 1.97,
        "stars": 3,
        "reason": "76ers alla quarta trasferta di fila e al secondo giorno di un back-to-back; Phoenix riposata in casa.",
        "url": "https://www.pickswise.com/nba/games/phoenix-suns-philadelphia-76ers-nba-2026-12-30-2100/"
       }
      ],
-     "consensus": "Solo Pickswise (3 stelle). Linea incoerente sulla pagina: la scheda indica sia -3.5 sia -4.5; diversi book sono a -3.5/-4."
+     "consensus": "Solo Pickswise (3 stelle). Linea incoerente sulla pagina: la scheda indica sia -3.5 (Bet365, -103) sia -4.5 (altri book); verificare la linea prima di giocare."
+    },
+    {
+     "start": "2026-12-31T03:00:00Z",
+     "comp": "NBA",
+     "home": "Golden State Warriors",
+     "away": "Houston Rockets",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Rockets -7.5",
+       "odds": 1.98,
+       "stars": 3,
+       "reason": "Warriors senza Curry e con Richard in dubbio; Houston ha l'attacco più efficiente e Sengun segna 25+ da 5 gare; difesa GSW tra le peggiori a dicembre.",
+       "url": "https://www.pickswise.com/nba/games/golden-state-warriors-houston-rockets-nba-2026-12-30-2200/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise (3 stelle nella tabella, 'Medium' nella scheda); report infortuni di Houston non ancora uscito al momento della pubblicazione."
     }
    ]
   },
@@ -482,17 +482,17 @@
     "pickdawgz": {
      "status": "error",
      "count": 2,
-     "note": "elenco NHL rifiutato da WebFetch in questo giro; mantenuti i pick già letti (Kraken-Canucks, Maple Leafs-Kings)"
+     "note": "elenco NHL non trovato nelle ricerche in questo giro; mantenuti i pick già letti (Kraken-Canucks, Maple Leafs-Kings)"
     },
     "pickswise": {
-     "status": "pending",
+     "status": "error",
      "count": 0,
-     "note": "elenco letto: tutte le partite del 30/12 (Capitals-Islanders, Sabres-Panthers, Oilers-Bruins, Kraken-Canucks, Maple Leafs-Kings) ancora \"Coming Soon\""
+     "note": "WebFetch restituisce una copia in cache di ottobre delle pagine NHL; nel giro precedente le gare del 30/12 erano 'Coming Soon'"
     },
     "cbs": {
-     "status": "locked",
-     "count": 0,
-     "note": "expert picks a pagamento; nessun articolo gratuito del modello SportsLine trovato per il 30/12"
+     "status": "ok",
+     "count": 3,
+     "note": "3 prop gratuite del modello SportsLine su cbssports.com/nhl/picks; expert picks a pagamento"
     }
    },
    "games": [
@@ -869,6 +869,57 @@
      "consensus": "Maggioranza sui Maple Leafs: Pickswise (3 stelle) e l'esperto CBS Todd Fuhrman li danno vincenti, PickDawgz invece sceglie i Ducks; Pickswise ha anche Over 6.5."
     },
     {
+     "start": "2026-12-30T21:00:00Z",
+     "comp": "NHL",
+     "home": "New York Islanders",
+     "away": "Washington Capitals",
+     "picks": [
+      {
+       "src": "cbs",
+       "pick": "R. Leonard Under 2.5 tiri in porta",
+       "odds": 2.0,
+       "stars": null,
+       "reason": "Prop gratuita del modello SportsLine (machine learning): proiezione 2.1 tiri, sotto la linea.",
+       "url": "https://www.cbssports.com/nhl/picks/"
+      }
+     ],
+     "consensus": "Solo una prop gratuita del modello CBS/SportsLine sui tiri in porta; PickDawgz e Pickswise non letti per questa partita. La pagina CBS non riporta la data dei pick."
+    },
+    {
+     "start": "2026-12-31T00:00:00Z",
+     "comp": "NHL",
+     "home": "Florida Panthers",
+     "away": "Buffalo Sabres",
+     "picks": [
+      {
+       "src": "cbs",
+       "pick": "J. Doan Under 2.5 tiri in porta",
+       "odds": 1.71,
+       "stars": null,
+       "reason": "Prop gratuita del modello SportsLine (machine learning): proiezione 1.9 tiri, sotto la linea.",
+       "url": "https://www.cbssports.com/nhl/picks/"
+      }
+     ],
+     "consensus": "Solo una prop gratuita del modello CBS/SportsLine sui tiri in porta; PickDawgz e Pickswise non letti per questa partita. La pagina CBS non riporta la data dei pick."
+    },
+    {
+     "start": "2026-12-31T00:30:00Z",
+     "comp": "NHL",
+     "home": "Boston Bruins",
+     "away": "Edmonton Oilers",
+     "picks": [
+      {
+       "src": "cbs",
+       "pick": "L. Draisaitl Under 3.5 tiri in porta",
+       "odds": 1.64,
+       "stars": null,
+       "reason": "Prop gratuita del modello SportsLine (machine learning): proiezione 2.8 tiri, sotto la linea.",
+       "url": "https://www.cbssports.com/nhl/picks/"
+      }
+     ],
+     "consensus": "Solo una prop gratuita del modello CBS/SportsLine sui tiri in porta; PickDawgz e Pickswise non letti per questa partita. La pagina CBS non riporta la data dei pick."
+    },
+    {
      "start": "2026-12-31T02:30:00Z",
      "comp": "NHL",
      "home": "Vancouver Canucks",
@@ -922,57 +973,7 @@
      "note": "nessuna partita NFL da adesso fino a domani alle 12:00"
     }
    },
-   "games": [
-    {
-     "start": "2026-12-29T01:15:00Z",
-     "comp": "NFL – Week 16",
-     "home": "Detroit Lions",
-     "away": "New York Giants",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Lions -6",
-       "odds": 1.9,
-       "stars": null,
-       "reason": "Il 'sistema' turnover dell'autore dice di andare contro la squadra in trasferta che ha appena forzato palle perse; Lions più efficienti.",
-       "url": "https://pickdawgz.com/nfl-picks/giants-vs-lions-prediction-12-28-2026-todays-nfl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Lions -5.5",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Detroit forte in casa con difesa di vertice; Giants senza il QB titolare faticheranno a tenere il passo.",
-       "url": "https://www.pickswise.com/nfl/games/detroit-lions-new-york-giants-nfl-2026-12-28-2015/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 49.5",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Attacco Giants poco produttivo e in difficoltà nel gioco di corsa contro la buona difesa sulle corse dei Lions.",
-       "url": "https://www.pickswise.com/nfl/games/detroit-lions-new-york-giants-nfl-2026-12-28-2015/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "6 su 7 esperti: Lions -6",
-       "odds": null,
-       "stars": null,
-       "reason": "Ampia maggioranza degli esperti CBS sui Lions contro lo spread.",
-       "url": "https://www.cbssports.com/nfl/picks/experts/against-the-spread/16/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Over 50.5 (modello SportsLine)",
-       "odds": null,
-       "stars": null,
-       "reason": "Il modello simula la partita 10.000 volte e proietta circa 55 punti totali; il pick sullo spread è a pagamento.",
-       "url": "https://www.cbssports.com/betting/news/giants-lions-prediction-odds-time-nfl-week-16-monday-night-football-picks/"
-      }
-     ],
-     "consensus": "Tutte le fonti sui Lions (-5.5/-6, maggioranza esperti CBS); disaccordo sul totale: Under 49.5 Pickswise contro Over 50.5 del modello SportsLine. Il 'sistema' turnover di PickDawgz non è verificabile. Stelle Pickswise non indicate (fiducia alta/media)."
-    }
-   ]
+   "games": []
   }
  }
 }
