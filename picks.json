@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-31T15:15:30Z",
+ "updatedAt": "2026-12-31T16:14:45Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "error",
      "count": 4,
-     "note": "pagine rifiutate da WebFetch (permesso non concesso); mantenuti i 4 pick del 31/12 già letti"
+     "note": "pagine elenco rifiutate da WebFetch (permesso non concesso); mantenuti i pick del 31/12 già letti"
     },
     "pickswise": {
      "status": "ok",
@@ -20,31 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-30T03:30:00Z",
-     "comp": "NBA",
-     "home": "Los Angeles Lakers",
-     "away": "Houston Rockets",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Rockets -3.5",
-       "odds": 1.98,
-       "stars": null,
-       "reason": "Rockets in cerca di riscatto dopo la sconfitta con OKC; linea ragionevole con Doncic in dubbio.",
-       "url": "https://pickdawgz.com/nba-picks/rockets-vs-lakers-prediction-12-29-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Rockets -1.5",
-       "odds": 1.95,
-       "stars": 3,
-       "reason": "Lakers forse senza Doncic e con Reaves reduce da malattia; Houston più in salute.",
-       "url": "https://www.pickswise.com/nba/games/los-angeles-lakers-houston-rockets-nba-2026-12-29-2230/picks/"
-      }
-     ],
-     "consensus": "Accordo: entrambe sui Rockets (PickDawgz -3.5, Pickswise -1.5 in tabella); Pickswise mostra linee incoerenti tra -1.5 e -2.5 nella stessa scheda."
-    },
     {
      "start": "2026-12-31T00:00:00Z",
      "comp": "NBA",
@@ -411,19 +386,19 @@
     {
      "start": "2027-01-01T01:00:00Z",
      "comp": "NBA",
-     "home": "New Orleans Pelicans",
-     "away": "Los Angeles Lakers",
+     "home": "Los Angeles Lakers",
+     "away": "New Orleans Pelicans",
      "picks": [
       {
        "src": "pickswise",
-       "pick": "Lakers -11.5",
-       "odds": 1.95,
+       "pick": "Lakers -10.5",
+       "odds": 1.94,
        "stars": 3,
-       "reason": "Doncic e Reaves disponibili; Pelicans con 9 sconfitte di fila e in back-to-back.",
+       "reason": "Doncic e Reaves disponibili; Pelicans al secondo match in due sere e reduci da 9 sconfitte di fila.",
        "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-los-angeles-lakers-nba-2026-12-31-2000/picks/"
       }
      ],
-     "consensus": "Una sola fonte (Pickswise, 3 stelle): Lakers -11.5; la pagina mostra anche -12.5 come linea di apertura."
+     "consensus": "Solo Pickswise (3 stelle) sui Lakers; la scheda mostra linee incoerenti (-12.5/-11.5 in testata, -10.5 in tabella)."
     },
     {
      "start": "2027-01-01T01:00:00Z",
@@ -868,7 +843,7 @@
     "pickdawgz": {
      "status": "error",
      "count": 0,
-     "note": "pagina elenco NFL rifiutata da WebFetch (permesso non concesso)"
+     "note": "pagina elenco NFL rifiutata da WebFetch (permesso non concesso); nessun articolo Ravens-Bengals trovato con la ricerca"
     },
     "pickswise": {
      "status": "ok",
@@ -878,7 +853,7 @@
     "cbs": {
      "status": "error",
      "count": 1,
-     "note": "pagina esperti NFL rifiutata da WebFetch in questo giro; mantenuta la maggioranza ATS già letta (settimana 17)"
+     "note": "pagina esperti NFL rifiutata da WebFetch (permesso non concesso); mantenuta la maggioranza ATS già letta (settimana 17)"
     }
    },
    "games": [
