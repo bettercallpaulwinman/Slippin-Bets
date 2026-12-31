@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-31T20:10:18Z",
+ "updatedAt": "2026-12-31T21:14:05Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 5,
-     "note": "pagina elenco NBA letta: nessun nuovo articolo per le partite serali; mantenuti i pick già letti"
+     "note": "WebFetch rifiutato in questo giro (permesso non concesso); mantenuti i pick già letti"
     },
     "pickswise": {
-     "status": "ok",
+     "status": "error",
      "count": 9,
-     "note": "9 partite del 31/12 dalla pagina pick NBA"
+     "note": "WebFetch rifiutato in questo giro (permesso non concesso); mantenuti i pick già letti"
     },
     "cbs": {
      "status": "ok",
@@ -482,7 +482,7 @@
     "pickdawgz": {
      "status": "error",
      "count": 6,
-     "note": "non riletta in questo giro; mantenuti i pick già letti"
+     "note": "WebFetch rifiutato in questo giro (permesso non concesso); mantenuti i pick già letti"
     },
     "pickswise": {
      "status": "ok",
