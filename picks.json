@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-31T19:14:27Z",
+ "updatedAt": "2026-12-31T20:10:18Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
+     "status": "ok",
      "count": 5,
-     "note": "pagine rifiutate da WebFetch in questo giro; mantenuti i pick già letti"
+     "note": "pagina elenco NBA letta: nessun nuovo articolo per le partite serali; mantenuti i pick già letti"
     },
     "pickswise": {
      "status": "ok",
@@ -482,7 +482,7 @@
     "pickdawgz": {
      "status": "error",
      "count": 6,
-     "note": "pagine rifiutate da WebFetch in questo giro; mantenuti i pick già letti"
+     "note": "non riletta in questo giro; mantenuti i pick già letti"
     },
     "pickswise": {
      "status": "ok",
@@ -901,13 +901,13 @@
       {
        "src": "pickswise",
        "pick": "Rangers vincente",
-       "odds": 2.4,
+       "odds": 2.25,
        "stars": 3,
        "reason": "Dallas senza Robertson e Rantanen; Rangers con tre vittorie di fila.",
        "url": "https://www.pickswise.com/nhl/games/dallas-stars-new-york-rangers-nhl-2026-12-31-2100/picks/"
       }
      ],
-     "consensus": "Una sola fonte (Pickswise, 3 stelle): Rangers vincenti contro Dallas senza Robertson e Rantanen. Quote molto diverse tra i book (+140 Bet365, +105 DraftKings); mercato moneyline, non 3-Way."
+     "consensus": "Una sola fonte (Pickswise, 3 stelle): Rangers vincenti contro Dallas senza Robertson e Rantanen. Quote in calo e diverse tra i book (+125 Bet365, +105 DraftKings); mercato moneyline, non 3-Way."
     }
    ]
   },
@@ -916,7 +916,7 @@
     "pickdawgz": {
      "status": "error",
      "count": 1,
-     "note": "pagine rifiutate da WebFetch in questo giro; mantenuti i pick già letti"
+     "note": "non riletta in questo giro; mantenuti i pick già letti"
     },
     "pickswise": {
      "status": "ok",
