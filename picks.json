@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-31T21:14:05Z",
+ "updatedAt": "2026-12-31T22:09:44Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "error",
+     "status": "ok",
      "count": 5,
-     "note": "WebFetch rifiutato in questo giro (permesso non concesso); mantenuti i pick già letti"
+     "note": "elenco riletto: nessun nuovo articolo per le partite serali del 31/12; mantenuti i pick già letti"
     },
     "pickswise": {
      "status": "error",
      "count": 9,
-     "note": "WebFetch rifiutato in questo giro (permesso non concesso); mantenuti i pick già letti"
+     "note": "WebFetch restituisce una copia vecchia della pagina (26/10); mantenuti i pick già letti"
     },
     "cbs": {
      "status": "ok",
@@ -482,12 +482,12 @@
     "pickdawgz": {
      "status": "error",
      "count": 6,
-     "note": "WebFetch rifiutato in questo giro (permesso non concesso); mantenuti i pick già letti"
+     "note": "non riletta in questo giro; mantenuti i pick già letti"
     },
     "pickswise": {
      "status": "ok",
      "count": 8,
-     "note": "8 partite del 31/12 dalla pagina pick NHL"
+     "note": "pagina pick NHL riletta alle 22:10 UTC: 4 partite restanti del 31/12, quote aggiornate"
     },
     "cbs": {
      "status": "ok",
@@ -851,7 +851,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6",
-       "odds": 2.0,
+       "odds": 2.12,
        "stars": 3,
        "reason": "Colorado secondo attacco della lega e senza il portiere titolare; penalty kill di Utah 26°.",
        "url": "https://www.pickswise.com/nhl/games/utah-mammoth-colorado-avalanche-nhl-2026-12-31-1800/picks/"
@@ -865,7 +865,7 @@
        "url": "https://pickdawgz.com/nhl-picks/avalanche-vs-mammoth-prediction-12-31-2026-todays-nhl-picks/"
       }
      ],
-     "consensus": "PickDawgz e CBS (Severance) concordano su Utah vincente; Pickswise prevede Over 6 per l'attacco di Colorado senza portiere titolare: non in contrasto. Partita all'aperto (Winter Classic)."
+     "consensus": "PickDawgz e CBS (Severance) concordano su Utah vincente; Pickswise prevede l'Over per l'attacco di Colorado senza portiere titolare: non in contrasto. Pickswise incoerente sulla linea (Over 6 nella scheda, 6.5 in tabella). Partita all'aperto (Winter Classic)."
     },
     {
      "start": "2027-01-01T01:00:00Z",
@@ -901,13 +901,13 @@
       {
        "src": "pickswise",
        "pick": "Rangers vincente",
-       "odds": 2.25,
+       "odds": 2.15,
        "stars": 3,
        "reason": "Dallas senza Robertson e Rantanen; Rangers con tre vittorie di fila.",
        "url": "https://www.pickswise.com/nhl/games/dallas-stars-new-york-rangers-nhl-2026-12-31-2100/picks/"
       }
      ],
-     "consensus": "Una sola fonte (Pickswise, 3 stelle): Rangers vincenti contro Dallas senza Robertson e Rantanen. Quote in calo e diverse tra i book (+125 Bet365, +105 DraftKings); mercato moneyline, non 3-Way."
+     "consensus": "Una sola fonte (Pickswise, 3 stelle): Rangers vincenti contro Dallas senza Robertson e Rantanen. Quote diverse tra i book (+115 Bet365, +105 DraftKings); moneyline normale, non 3-Way."
     }
    ]
   },
