@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-31T18:14:58Z",
+ "updatedAt": "2026-12-31T19:14:27Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 5,
-     "note": "5 articoli del 31/12"
+     "note": "pagine rifiutate da WebFetch in questo giro; mantenuti i pick già letti"
     },
     "pickswise": {
      "status": "ok",
@@ -408,8 +408,8 @@
      "picks": [
       {
        "src": "pickswise",
-       "pick": "Lakers -10.5",
-       "odds": 1.91,
+       "pick": "Lakers -12.5",
+       "odds": 1.93,
        "stars": 3,
        "reason": "Doncic e Reaves disponibili, mentre New Orleans arriva da nove sconfitte di fila.",
        "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-los-angeles-lakers-nba-2026-12-31-2000/picks/"
@@ -480,9 +480,9 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 6,
-     "note": "6 articoli del 31/12"
+     "note": "pagine rifiutate da WebFetch in questo giro; mantenuti i pick già letti"
     },
     "pickswise": {
      "status": "ok",
@@ -694,7 +694,7 @@
       {
        "src": "pickswise",
        "pick": "Capitals vincente",
-       "odds": 1.91,
+       "odds": 1.8,
        "stars": 4,
        "reason": "Capitals con 4 vittorie di fila e 11 nelle ultime 14, attacco tra i migliori.",
        "url": "https://www.pickswise.com/nhl/games/columbus-blue-jackets-washington-capitals-nhl-2026-12-31-1400/picks/"
@@ -914,19 +914,19 @@
   "nfl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
+     "status": "error",
      "count": 1,
-     "note": "Ravens-Bengals (TNF settimana 17)"
+     "note": "pagine rifiutate da WebFetch in questo giro; mantenuti i pick già letti"
     },
     "pickswise": {
-     "status": "error",
+     "status": "ok",
      "count": 2,
-     "note": "pagina NFL rifiutata da WebFetch in questo giro; mantenuti i pick Ravens-Bengals già letti"
+     "note": "Ravens-Bengals (TNF settimana 17)"
     },
     "cbs": {
-     "status": "error",
+     "status": "ok",
      "count": 1,
-     "note": "pagina esperti NFL non raggiunta in questo giro; mantenuta la maggioranza ATS già letta (settimana 17)"
+     "note": "tabella esperti ATS settimana 17 (gratuita); modello SportsLine a pagamento"
     }
    },
    "games": [
@@ -938,16 +938,16 @@
      "picks": [
       {
        "src": "cbs",
-       "pick": "5 su 5 esperti: Bengals -8.5",
+       "pick": "6 su 7 esperti: Bengals -10.5",
        "odds": null,
        "stars": null,
-       "reason": "Scelta unanime degli esperti CBS contro lo spread nella pagina Week 17.",
+       "reason": "Maggioranza contro lo spread nella tabella esperti CBS della settimana 17 (conteggio da lettura parziale della pagina).",
        "url": "https://www.cbssports.com/nfl/picks/experts/against-the-spread/17/"
       },
       {
        "src": "pickswise",
-       "pick": "Bengals -11.5",
-       "odds": 1.93,
+       "pick": "Bengals -10.5",
+       "odds": 1.96,
        "stars": 5,
        "reason": "Matchup e momento pessimi per i Ravens, ideali per i Bengals.",
        "url": "https://www.pickswise.com/nfl/games/cincinnati-bengals-baltimore-ravens-nfl-2026-12-31-2015/picks/"
@@ -969,7 +969,7 @@
        "url": "https://pickdawgz.com/nfl-picks/ravens-vs-bengals-prediction-12-31-2026-todays-nfl-picks/"
       }
      ],
-     "consensus": "Disaccordo: Pickswise (5 stelle) e la maggioranza CBS (5 su 5, a -8.5) sui Bengals, PickDawgz sui Ravens +11.5. Linee diverse tra fonti (-8.5 su CBS, -11.5 attuale)."
+     "consensus": "Disaccordo: Pickswise (5 stelle, Bengals -10.5) e la maggioranza CBS (6 su 7) sui Bengals; PickDawgz sui Ravens +11.5. Linea di mercato ora intorno a -10.5 (SportsLine: Bengals -10.5, totale 51.5)."
     }
    ]
   }
