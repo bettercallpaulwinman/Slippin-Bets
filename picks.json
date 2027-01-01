@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T17:10:03Z",
+ "updatedAt": "2027-01-01T19:09:29Z",
  "sports": {
   "nba": {
    "sources": {
@@ -10,13 +10,13 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 5,
-     "note": "5 pick del 1/1/2027 dalla pagina elenco (aggiunti Spurs-Wizards, Magic-Pistons, 76ers-Bucks); nessun pick per Celtics-Jazz"
+     "count": 6,
+     "note": "6 pick del 1/1/2027 dalla pagina elenco (aggiunto Celtics-Jazz)"
     },
     "cbs": {
      "status": "ok",
      "count": 3,
-     "note": "nessun nuovo articolo gratuito SportsLine trovato per il 1/1/2027; tenuti i 3 prop già presenti; expert-picks a pagamento"
+     "note": "nessun articolo gratuito SportsLine del 1/1/2027 trovato (risultati solo di anni precedenti); tenuti i 3 prop già presenti; expert-picks a pagamento"
     }
    },
    "games": [
@@ -302,8 +302,8 @@
       },
       {
        "src": "pickswise",
-       "pick": "Under 210.5",
-       "odds": 1.93,
+       "pick": "Under 211.5",
+       "odds": 1.95,
        "stars": 3,
        "reason": "Orlando al secondo match in due notti senza i due migliori marcatori, contro una difesa forte",
        "url": "https://www.pickswise.com/nba/games/detroit-pistons-orlando-magic-nba-2027-01-01-1930/picks/"
@@ -423,9 +423,17 @@
        "stars": null,
        "reason": "Prezzo dei Celtics gonfiato dalla serie di 14 vittorie; Boston ha perso 6 delle ultime 8 in trasferta, Utah ha coperto 4 delle ultime 5",
        "url": "https://pickdawgz.com/nba-picks/celtics-vs-jazz-prediction-1-1-2027-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 225.5",
+       "odds": 1.91,
+       "stars": 3,
+       "reason": "Jazz con molte assenze e altitudine che può accorciare le rotazioni e rallentare il ritmo, nonostante i 273 punti di dicembre.",
+       "url": "https://www.pickswise.com/nba/games/utah-jazz-boston-celtics-nba-2027-01-01-2130/"
       }
      ],
-     "consensus": "Solo PickDawgz: Jazz +7.5 nel titolo, ma la tabella della pagina indica +8.5 (-114): linea incoerente."
+     "consensus": "Fonti su mercati diversi: PickDawgz prende i Jazz +7.5, Pickswise l'Under 225.5; scelte compatibili (partita chiusa e a basso punteggio), nessun disaccordo diretto."
     }
    ]
   },
