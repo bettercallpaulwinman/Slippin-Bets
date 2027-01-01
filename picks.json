@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T11:16:27Z",
+ "updatedAt": "2027-01-01T12:14:36Z",
  "sports": {
   "nba": {
    "sources": {
@@ -20,39 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-31T00:00:00Z",
-     "comp": "NBA",
-     "home": "Detroit Pistons",
-     "away": "New Orleans Pelicans",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Pistons -9.5",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Pelicans 8-26 con 11 sconfitte nelle ultime 12; Detroit ha vinto gli ultimi 5 scontri diretti e NOLA copre poco.",
-       "url": "https://pickdawgz.com/nba-picks/pelicans-vs-pistons-prediction-12-30-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Pistons -9.5",
-       "odds": 1.98,
-       "stars": 2,
-       "reason": "Detroit 3 vittorie nelle ultime 4 e difesa tra le migliori; Pelicans in striscia di 8 sconfitte con attacco in calo.",
-       "url": "https://www.pickswise.com/nba/games/detroit-pistons-new-orleans-pelicans-nba-2026-12-30-1900/"
-      },
-      {
-       "src": "cbs",
-       "pick": "P. Reed Under 23.5 punti+rimbalzi+assist",
-       "odds": 1.88,
-       "stars": null,
-       "reason": "Prop gratuita del modello SportsLine: proiezione 21.7, sotto la linea aggiornata a 23.5.",
-       "url": "https://www.cbssports.com/nba/picks/"
-      }
-     ],
-     "consensus": "PickDawgz e Pickswise concordano su Pistons -9.5 (Pickswise però solo 2 stelle, 'Fair'); la prop CBS è su un altro mercato. Alcuni book hanno già la linea a -8.5."
-    },
     {
      "start": "2026-12-31T00:30:00Z",
      "comp": "NBA",
@@ -616,7 +583,7 @@
     "pickdawgz": {
      "status": "ok",
      "count": 3,
-     "note": "3 articoli del 1/1/2027; nessun articolo trovato per Panthers-Predators e Ducks-Devils"
+     "note": "3 articoli del 1/1/2027; nessun articolo trovato per Panthers-Predators e Ducks-Devils; in questo giro la pagina elenco è stata rifiutata da WebFetch, tenuti i pick già presenti"
     },
     "pickswise": {
      "status": "ok",
@@ -630,31 +597,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-31T00:00:00Z",
-     "comp": "NHL",
-     "home": "Florida Panthers",
-     "away": "Buffalo Sabres",
-     "picks": [
-      {
-       "src": "cbs",
-       "pick": "J. Doan Under 2.5 tiri in porta",
-       "odds": 1.71,
-       "stars": null,
-       "reason": "Prop gratuita del modello SportsLine (machine learning): proiezione 1.9 tiri, sotto la linea.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Panthers vincente (3-Way, solo tempi regolamentari)",
-       "odds": 1.95,
-       "stars": 3,
-       "reason": "Florida 12-5-0 in casa; difesa e portiere di Buffalo più deboli.",
-       "url": "https://www.pickswise.com/nhl/games/florida-panthers-buffalo-sabres-nhl-2026-12-30-1900/picks/"
-      }
-     ],
-     "consensus": "Pickswise (3 stelle) sui Panthers nel 3-Way Moneyline, valido solo nei tempi regolamentari; la prop CBS su Doan è su un altro mercato. Nessun pick PickDawgz letto."
-    },
     {
      "start": "2026-12-31T00:30:00Z",
      "comp": "NHL",
@@ -1088,19 +1030,19 @@
     {
      "start": "2027-01-01T21:00:00Z",
      "comp": "NHL",
-     "home": "New Jersey Devils",
-     "away": "Anaheim Ducks",
+     "home": "Anaheim Ducks",
+     "away": "New Jersey Devils",
      "picks": [
       {
        "src": "pickswise",
        "pick": "Over 6.5",
        "odds": 1.99,
        "stars": 5,
-       "reason": "Devils con 20 gol subiti in 5 sconfitte di fila; Anaheim segna e concede più di 3.5 gol a partita, power play oltre il 30%",
+       "reason": "Devils con 20 gol subiti in 5 sconfitte di fila; i Ducks in casa segnano molto e hanno il power play oltre il 30%",
        "url": "https://www.pickswise.com/nhl/games/new-jersey-devils-anaheim-ducks-nhl-2027-01-01-1600/picks/"
       }
      ],
-     "consensus": "Solo Pickswise: Over 6.5, la sua best bet del giorno (5 stelle)."
+     "consensus": "Solo Pickswise: Over 6.5, la sua best bet del giorno (5 stelle); nel testo la quota è -125 contro -101 nella tabella."
     },
     {
      "start": "2027-01-01T23:00:00Z",
