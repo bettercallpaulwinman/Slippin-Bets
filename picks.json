@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T14:15:17Z",
+ "updatedAt": "2027-01-01T15:09:38Z",
  "sports": {
   "nba": {
    "sources": {
@@ -11,7 +11,7 @@
     "pickswise": {
      "status": "ok",
      "count": 2,
-     "note": "pubblicati per ora Clippers-Raptors e Mavericks-Rockets per il 1/1"
+     "note": "pubblicati per ora Clippers-Raptors e Mavericks-Rockets per il 1/1 (linee aggiornate)"
     },
     "cbs": {
      "status": "ok",
@@ -20,39 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-31T03:00:00Z",
-     "comp": "NBA",
-     "home": "Golden State Warriors",
-     "away": "Houston Rockets",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Rockets -7.5",
-       "odds": 1.98,
-       "stars": 3,
-       "reason": "Warriors senza Curry e con Richard in dubbio; Houston ha l'attacco più efficiente e Sengun segna 25+ da 5 gare; difesa GSW tra le peggiori a dicembre.",
-       "url": "https://www.pickswise.com/nba/games/golden-state-warriors-houston-rockets-nba-2026-12-30-2200/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Warriors +7.5",
-       "odds": 1.85,
-       "stars": null,
-       "reason": "Houston in back-to-back e con 3 sconfitte nelle ultime 4: meglio prendere i punti con Golden State.",
-       "url": "https://pickdawgz.com/nba-picks/rockets-vs-warriors-prediction-12-30-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Warriors +6.5",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Articolo best bets: Houston ha perso 3 delle ultime 4 ed è meno riposata; gli ultimi 9 scontri decisi in media da circa 4 punti.",
-       "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-30-picks-predictions/"
-      }
-     ],
-     "consensus": "Pickswise si contraddice: la scheda partita dà Rockets -7.5 (3 stelle), l'articolo best bets del 30/12 Warriors +6.5; PickDawgz Warriors +7.5. Maggioranza sui Warriors con i punti."
-    },
     {
      "start": "2026-12-31T18:00:00Z",
      "comp": "NBA",
@@ -344,14 +311,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Raptors -8.5",
-       "odds": 1.91,
+       "pick": "Raptors -9.5",
+       "odds": 1.93,
        "stars": 2,
        "reason": "Clippers in striscia di 4 sconfitte e in back-to-back dopo Cleveland; Toronto riposata, Barrett in forma e forse il rientro di Quickley",
        "url": "https://www.pickswise.com/nba/games/toronto-raptors-los-angeles-clippers-nba-2027-01-01-1930/"
       }
      ],
-     "consensus": "PickDawgz e Pickswise concordano: Raptors -8.5 (Pickswise solo 2 stelle); entrambi citano il back-to-back in trasferta dei Clippers."
+     "consensus": "PickDawgz e Pickswise concordano sui Raptors (PickDawgz -8.5, Pickswise ora -9.5 dopo il movimento della linea, solo 2 stelle); entrambi citano il back-to-back in trasferta dei Clippers."
     },
     {
      "start": "2027-01-02T01:00:00Z",
@@ -386,7 +353,7 @@
       },
       {
        "src": "pickswise",
-       "pick": "Mavericks +14.5",
+       "pick": "Mavericks +13.5",
        "odds": 1.94,
        "stars": 2,
        "reason": "Houston in calo (1 vittoria nelle ultime 5), Dallas con 5 vittorie di fila: Rockets favoriti ma Dallas resta sotto lo spread",
@@ -417,7 +384,7 @@
        "url": "https://www.cbssports.com/nba/picks/"
       }
      ],
-     "consensus": "PickDawgz e Pickswise concordano: Mavericks +14.5 (Pickswise solo 2 stelle); CBS dà solo prop Under del modello SportsLine, coerenti con una partita a punteggio contenuto. Il 9-1 ATS citato da PickDawgz non è verificato."
+     "consensus": "PickDawgz (+14.5) e Pickswise (+13.5, solo 2 stelle) concordano sui Mavericks contro lo spread; CBS dà solo prop Under del modello SportsLine, coerenti con una partita a punteggio contenuto. Il 9-1 ATS citato da PickDawgz non è verificato."
     },
     {
      "start": "2027-01-02T02:30:00Z",
@@ -447,8 +414,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 4,
-     "note": "4 partite del 1/1/2027"
+     "count": 5,
+     "note": "5 partite del 1/1/2027 (aggiunto Flyers-Sharks)"
     },
     "cbs": {
      "status": "ok",
@@ -457,72 +424,6 @@
     }
    },
    "games": [
-    {
-     "start": "2026-12-31T02:30:00Z",
-     "comp": "NHL",
-     "home": "Vancouver Canucks",
-     "away": "Seattle Kraken",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Kraken vincente",
-       "odds": 1.89,
-       "stars": null,
-       "reason": "Seattle in crisi (4 sconfitte), ma Vancouver è 8-31, piena di infortuni e 3-16 in casa: Kraken a buon prezzo.",
-       "url": "https://pickdawgz.com/nhl-picks/kraken-vs-canucks-prediction-12-30-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 6.5",
-       "odds": 2.12,
-       "stars": 4,
-       "reason": "Seattle in back-to-back e quarta per gol concessi, Vancouver la peggiore della lega: attese molte reti.",
-       "url": "https://www.pickswise.com/nhl/games/vancouver-canucks-seattle-kraken-nhl-2026-12-30-2130/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "L. Karlsson Under 1.5 tiri in porta",
-       "odds": 2.22,
-       "stars": null,
-       "reason": "Prop gratuita del modello SportsLine: proiezione 1.2 tiri, sotto la linea.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      }
-     ],
-     "consensus": "Mercati diversi e compatibili: PickDawgz Kraken vincente (moneyline con supplementari), Pickswise Over (4 stelle). Linea incoerente su Pickswise: la scheda dice Over 6, la tabella Over 6.5 (+112); verificare. La prop CBS su Karlsson (Under tiri) è su un altro mercato."
-    },
-    {
-     "start": "2026-12-31T03:00:00Z",
-     "comp": "NHL",
-     "home": "Los Angeles Kings",
-     "away": "Toronto Maple Leafs",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Kings vincente",
-       "odds": 1.57,
-       "stars": null,
-       "reason": "Toronto al secondo match di un back-to-back in trasferta con Bobrovsky in porta; Kings su 3 vittorie di fila e vincenti negli ultimi 3 scontri.",
-       "url": "https://pickdawgz.com/nhl-picks/maple-leafs-vs-kings-prediction-12-30-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Kings vincente (3-Way, solo tempi regolamentari)",
-       "odds": 2.0,
-       "stars": 3,
-       "reason": "Toronto probabilmente con Bobrovsky in porta (3 vittorie in 20 partenze); attacco dei Kings in forma.",
-       "url": "https://www.pickswise.com/nhl/games/los-angeles-kings-toronto-maple-leafs-nhl-2026-12-30-2200/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "A. Kempe segna (marcatore in qualsiasi momento)",
-       "odds": 2.45,
-       "stars": null,
-       "reason": "Esperto CBS Angelo Magliocca: Kempe in serie positiva, Toronto in back-to-back con portiere da 3.51 GAA.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      }
-     ],
-     "consensus": "Tutte e tre le fonti puntano sui Kings: PickDawgz moneyline (supplementari inclusi, 1.57), Pickswise 3-Way solo tempi regolamentari (2.00, per questo quota più alta), CBS gol di Kempe."
-    },
     {
      "start": "2026-12-31T19:00:00Z",
      "comp": "NHL",
@@ -772,7 +673,7 @@
       {
        "src": "pickswise",
        "pick": "Over 6",
-       "odds": 2.03,
+       "odds": 2.04,
        "stars": 3,
        "reason": "Panthers vincenti 3-2 ai supplementari lunedì; entrambi gli attacchi sopra i 3 gol a partita e power play oltre il 22%",
        "url": "https://www.pickswise.com/nhl/games/nashville-predators-florida-panthers-nhl-2027-01-01-1400/picks/"
@@ -805,7 +706,7 @@
       {
        "src": "pickswise",
        "pick": "Bruins vincente",
-       "odds": 1.67,
+       "odds": 1.69,
        "stars": 4,
        "reason": "Boston ha già battuto Chicago quest'anno; Blackhawks a circa 2.5 gol a partita con Bedard fuori",
        "url": "https://www.pickswise.com/nhl/games/chicago-blackhawks-boston-bruins-nhl-2027-01-01-1500/picks/"
@@ -836,6 +737,14 @@
        "url": "https://pickdawgz.com/nhl-picks/flyers-vs-sharks-prediction-1-1-2027-todays-nhl-picks/"
       },
       {
+       "src": "pickswise",
+       "pick": "Sharks vincente",
+       "odds": 1.83,
+       "stars": 4,
+       "reason": "San Jose considerata superiore sulla carta e favorita contro una Philadelphia sotto la media",
+       "url": "https://www.pickswise.com/nhl/games/san-jose-sharks-philadelphia-flyers-nhl-2027-01-01-1600/picks/"
+      },
+      {
        "src": "cbs",
        "pick": "Konecny Over 1.5 tiri in porta",
        "odds": 1.53,
@@ -844,7 +753,7 @@
        "url": "https://www.cbssports.com/nhl/picks/"
       }
      ],
-     "consensus": "Fonti compatibili (Flyers vincenti e prop Over su Konecny). Quota PickDawgz incoerente: il testo dice +110/+120, la tabella -112; il 'sistema' citato non è verificabile."
+     "consensus": "Disaccordo: PickDawgz sui Flyers vincenti, Pickswise (4 stelle) sugli Sharks vincenti; il prop CBS Over su Konecny non decide l'esito. Quota PickDawgz incoerente (testo +110/+120, tabella -112) e 'sistema' non verificabile."
     },
     {
      "start": "2027-01-01T21:00:00Z",
@@ -880,7 +789,7 @@
       {
        "src": "pickswise",
        "pick": "Wild vincente (solo tempi regolamentari, 3-Way)",
-       "odds": 1.87,
+       "odds": 1.8,
        "stars": 4,
        "reason": "Pittsburgh ha perso 4 di fila ed è al secondo match in due notti; Minnesota riposata e 14-5-3 in trasferta",
        "url": "https://www.pickswise.com/nhl/games/pittsburgh-penguins-minnesota-wild-nhl-2027-01-01-1800/picks/"
