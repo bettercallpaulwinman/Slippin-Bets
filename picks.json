@@ -1,17 +1,17 @@
 {
- "updatedAt": "2027-01-02T11:16:32Z",
+ "updatedAt": "2027-01-02T12:14:25Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 10,
-     "note": "10 articoli del 2/1/2027; alcune linee pick/tabella incoerenti (quota omessa)"
+     "note": "10 articoli del 2/1/2027 (letti nel giro delle 12:16); alle 13:08 la pagina elenco è stata rifiutata da WebFetch, pick mantenuti"
     },
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "6 pick del 2/1/2027 dalla pagina elenco"
+     "note": "6 pick del 2/1/2027 dalla pagina elenco (ricontrollati alle 13:08, quote aggiornate)"
     },
     "cbs": {
      "status": "ok",
@@ -311,7 +311,7 @@
       {
        "src": "pickswise",
        "pick": "Knicks vincente",
-       "odds": 2.68,
+       "odds": 2.72,
        "stars": 3,
        "reason": "Difesa e fisicità dei Knicks possono mettere in difficoltà Denver; momento negativo da sfruttare come valore.",
        "url": "https://www.pickswise.com/nba/games/denver-nuggets-new-york-knicks-nba-2027-01-02-1700/picks/"
@@ -477,14 +477,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Kings +13.5",
+       "pick": "Kings +12.5",
        "odds": 1.98,
        "stars": 3,
        "reason": "Sacramento ha abbastanza attacco per restare in partita da grosso underdog.",
        "url": "https://www.pickswise.com/nba/games/phoenix-suns-sacramento-kings-nba-2027-01-02-2100/picks/"
       }
      ],
-     "consensus": "Disaccordo: PickDawgz Suns -12.5 (tabella -13.5, quota omessa), Pickswise Kings +13.5 (etichetta +12.5). Linee incoerenti in entrambe le fonti."
+     "consensus": "Disaccordo: PickDawgz Suns -12.5 (tabella -13.5, quota omessa), Pickswise Kings +12.5 (tabella +13.5). Linee incoerenti in entrambe le fonti."
     },
     {
      "start": "2027-01-03T03:00:00Z",
@@ -516,9 +516,9 @@
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "pending",
+     "status": "error",
      "count": 0,
-     "note": "elenco NHL leggibile ma senza articoli del 2/1/2027 (ultimi: 1/1/2027)"
+     "note": "pagina elenco NHL rifiutata da WebFetch; nessun articolo NHL del 2/1/2027 trovato con la ricerca"
     },
     "pickswise": {
      "status": "ok",
