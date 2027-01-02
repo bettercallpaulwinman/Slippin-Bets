@@ -1,191 +1,25 @@
 {
- "updatedAt": "2027-01-01T19:09:29Z",
+ "updatedAt": "2027-01-02T11:16:32Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 6,
-     "note": "6 articoli del 1/1/2027 confermati sulla pagina elenco; pick già presenti"
+     "count": 10,
+     "note": "10 articoli del 2/1/2027; alcune linee pick/tabella incoerenti (quota omessa)"
     },
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "6 pick del 1/1/2027 dalla pagina elenco (aggiunto Celtics-Jazz)"
+     "note": "6 pick del 2/1/2027 dalla pagina elenco"
     },
     "cbs": {
      "status": "ok",
      "count": 3,
-     "note": "nessun articolo gratuito SportsLine del 1/1/2027 trovato (risultati solo di anni precedenti); tenuti i 3 prop già presenti; expert-picks a pagamento"
+     "note": "3 prop gratuite del modello SportsLine; nessun articolo gratuito del 2/1/2027 trovato; expert-picks a pagamento"
     }
    },
    "games": [
-    {
-     "start": "2026-12-31T18:00:00Z",
-     "comp": "NBA",
-     "home": "Charlotte Hornets",
-     "away": "San Antonio Spurs",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Hornets +8.5",
-       "odds": 1.96,
-       "stars": null,
-       "reason": "Spurs favoriti per vincere, ma -8.5 è troppo con le loro assenze; 3-7 ATS negli ultimi 10 scontri diretti.",
-       "url": "https://pickdawgz.com/nba-picks/spurs-vs-hornets-prediction-12-31-2026-nba-picks-today/"
-      },
-      {
-       "src": "cbs",
-       "pick": "C. Bryant Under 2.5 rimbalzi (modello SportsLine)",
-       "odds": 2.38,
-       "stars": null,
-       "reason": "Prop gratuita del modello SportsLine (proiezione 2.2) sulla pagina pick CBS; nessun esperto nominato.",
-       "url": "https://www.cbssports.com/nba/picks"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Hornets +8.5",
-       "odds": 1.98,
-       "stars": 3,
-       "reason": "Totale basso e difesa degli Hornets: 8.5 punti di vantaggio sono interessanti.",
-       "url": "https://www.pickswise.com/nba/games/charlotte-hornets-san-antonio-spurs-nba-2026-12-31-1300/picks/"
-      }
-     ],
-     "consensus": "PickDawgz e Pickswise concordano: Hornets +8.5 (quote simili). La prop CBS riguarda un singolo giocatore."
-    },
-    {
-     "start": "2026-12-31T20:00:00Z",
-     "comp": "NBA",
-     "home": "Atlanta Hawks",
-     "away": "Milwaukee Bucks",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Hawks -9.5",
-       "odds": null,
-       "stars": null,
-       "reason": "Bucks 5-29 con 11 sconfitte di fila, quasi sempre in doppia cifra; Hawks molto superiori in casa. Linea del pick (-9.5) diversa dalla tabella (-10.5).",
-       "url": "https://pickdawgz.com/nba-picks/bucks-vs-hawks-prediction-12-31-2026-nba-picks-today/"
-      },
-      {
-       "src": "cbs",
-       "pick": "T. Herro Over 20.5 punti (modello SportsLine)",
-       "odds": 1.76,
-       "stars": null,
-       "reason": "Prop gratuita del modello SportsLine (proiezione 26.5) sulla pagina pick CBS; nessun esperto nominato.",
-       "url": "https://www.cbssports.com/nba/picks"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Hawks -10.5",
-       "odds": 1.93,
-       "stars": 2,
-       "reason": "Bucks con 11 sconfitte di fila: per gli Hawks occasione per ritrovarsi.",
-       "url": "https://www.pickswise.com/nba/games/atlanta-hawks-milwaukee-bucks-nba-2026-12-31-1500/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "K. Ware Over 10.5 rimbalzi",
-       "odds": 1.85,
-       "stars": null,
-       "reason": "Larry Hartstein (pick gratuito CBS): Ware titolare con le assenze dei Bucks, 40 rimbalzi nelle ultime 3.",
-       "url": "https://www.cbssports.com/nba/picks"
-      }
-     ],
-     "consensus": "PickDawgz (-9.5) e Pickswise (-10.5, 2 stelle) concordano sugli Hawks con lo spread; CBS aggiunge prop compatibili (Ware Over rimbalzi, Herro Over punti del modello). Dati diversi sulle sconfitte dei Bucks tra le fonti."
-    },
-    {
-     "start": "2026-12-31T20:00:00Z",
-     "comp": "NBA",
-     "home": "Cleveland Cavaliers",
-     "away": "Los Angeles Clippers",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Cavaliers -11.5",
-       "odds": 1.91,
-       "stars": null,
-       "reason": "Clippers in crisi e probabilmente senza giocatori chiave; Cavaliers in crescita e favoriti netti in casa.",
-       "url": "https://pickdawgz.com/nba-picks/clippers-vs-cavaliers-prediction-12-31-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Clippers +11.5",
-       "odds": 1.91,
-       "stars": 3,
-       "reason": "Clippers più competitivi nelle ultime quattro e difesa dei Cavaliers poco solida.",
-       "url": "https://www.pickswise.com/nba/games/cleveland-cavaliers-los-angeles-clippers-nba-2026-12-31-1500/picks/"
-      }
-     ],
-     "consensus": "Disaccordo diretto: PickDawgz prende Cavaliers -11.5, Pickswise (3 stelle) Clippers +11.5 sulla stessa linea."
-    },
-    {
-     "start": "2026-12-31T20:00:00Z",
-     "comp": "NBA",
-     "home": "Indiana Pacers",
-     "away": "Orlando Magic",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Pacers -2.5",
-       "odds": 1.85,
-       "stars": null,
-       "reason": "Pacers più in forma (9 vittorie nelle ultime 13); attesa una partita tirata vinta in casa.",
-       "url": "https://pickdawgz.com/nba-picks/magic-vs-pacers-prediction-12-31-2026-nba-picks-today/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Pacers -2.5",
-       "odds": 1.95,
-       "stars": 4,
-       "reason": "Magic in difficoltà senza Wagner e Banchero; il ritmo dei Pacers può fare la differenza.",
-       "url": "https://www.pickswise.com/nba/games/indiana-pacers-orlando-magic-nba-2026-12-31-1500/picks/"
-      }
-     ],
-     "consensus": "PickDawgz e Pickswise concordano: Pacers -2.5 (Pickswise 4 stelle)."
-    },
-    {
-     "start": "2026-12-31T21:00:00Z",
-     "comp": "NBA",
-     "home": "Minnesota Timberwolves",
-     "away": "Denver Nuggets",
-     "picks": [
-      {
-       "src": "cbs",
-       "pick": "D. DiVincenzo Over 13.5 punti+rimbalzi (modello SportsLine)",
-       "odds": 1.77,
-       "stars": null,
-       "reason": "Prop gratuita del modello SportsLine (proiezione 20.6) sulla pagina pick CBS; nessun esperto nominato.",
-       "url": "https://www.cbssports.com/nba/picks"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Nuggets -2.5",
-       "odds": 1.97,
-       "stars": 4,
-       "reason": "Nuggets motivati dopo la sconfitta di lunedì con Minnesota; vinte le ultime due a Minneapolis.",
-       "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-denver-nuggets-nba-2026-12-31-1600/picks/"
-      }
-     ],
-     "consensus": "Mercati diversi: Pickswise prende i Nuggets -2.5 (4 stelle), CBS una prop del modello SportsLine; nessun disaccordo diretto."
-    },
-    {
-     "start": "2026-12-31T23:00:00Z",
-     "comp": "NBA",
-     "home": "Sacramento Kings",
-     "away": "Brooklyn Nets",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Over 224.5",
-       "odds": 1.93,
-       "stars": 2,
-       "reason": "Pick a 2 stelle dalla pagina elenco Pickswise; motivazione dettagliata non letta in questo giro.",
-       "url": "https://www.pickswise.com/nba/games/sacramento-kings-brooklyn-nets-nba-2026-12-31-1800/"
-      }
-     ],
-     "consensus": "Una sola fonte (Pickswise, 2 stelle): Over; la pagina mostra linee incoerenti (224.5 nella scheda, 225.5 nella tabella)."
-    },
     {
      "start": "2027-01-01T01:00:00Z",
      "comp": "NBA",
@@ -434,226 +268,270 @@
       }
      ],
      "consensus": "Fonti su mercati diversi: PickDawgz prende i Jazz +7.5, Pickswise l'Under 225.5; scelte compatibili (partita chiusa e a basso punteggio), nessun disaccordo diretto."
+    },
+    {
+     "start": "2027-01-02T18:00:00Z",
+     "comp": "NBA",
+     "home": "Charlotte Hornets",
+     "away": "Cleveland Cavaliers",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Hornets +2.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Hornets più in forma e underdog di valore in casa; Cavs coprono poco in trasferta dopo una vittoria.",
+       "url": "https://pickdawgz.com/nba-picks/cavaliers-vs-hornets-prediction-1-2-2027-nba-picks-today/"
+      },
+      {
+       "src": "cbs",
+       "pick": "C. Porter Jr. Under 10.5 punti+assist+rimbalzi (modello SportsLine)",
+       "odds": 1.78,
+       "stars": null,
+       "reason": "Prop gratuita del modello SportsLine (proiezione 5.6); nessun esperto nominato.",
+       "url": "https://www.cbssports.com/nba/picks/"
+      }
+     ],
+     "consensus": "Solo PickDawgz sul lato (Hornets); CBS propone una prop. Attenzione: PickDawgz indica +2.5 nel pick ma +3.5 (-117) nella tabella quote, quota omessa."
+    },
+    {
+     "start": "2027-01-02T22:00:00Z",
+     "comp": "NBA",
+     "home": "Denver Nuggets",
+     "away": "New York Knicks",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Nuggets -5.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Denver in forma migliore; Knicks in crisi e con assenze importanti.",
+       "url": "https://pickdawgz.com/nba-picks/knicks-vs-nuggets-prediction-1-2-2027-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Knicks vincente",
+       "odds": 2.68,
+       "stars": 3,
+       "reason": "Difesa e fisicità dei Knicks possono mettere in difficoltà Denver; momento negativo da sfruttare come valore.",
+       "url": "https://www.pickswise.com/nba/games/denver-nuggets-new-york-knicks-nba-2027-01-02-1700/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "C. Johnson Over 2.5 assist (modello SportsLine)",
+       "odds": 2.46,
+       "stars": null,
+       "reason": "Prop gratuita del modello SportsLine (proiezione 2.7); nessun esperto nominato.",
+       "url": "https://www.cbssports.com/nba/picks/"
+      }
+     ],
+     "consensus": "Disaccordo netto: PickDawgz su Denver -5.5, Pickswise sui Knicks vincenti. PickDawgz dà -5.5 nel pick ma -4.5 in tabella (quota omessa)."
+    },
+    {
+     "start": "2027-01-03T00:00:00Z",
+     "comp": "NBA",
+     "home": "Indiana Pacers",
+     "away": "Minnesota Timberwolves",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Pacers +2.5",
+       "odds": 1.98,
+       "stars": null,
+       "reason": "Pacers più sani e in crescita in casa; Wolves hanno perso 6 delle ultime 8.",
+       "url": "https://pickdawgz.com/nba-picks/timberwolves-vs-pacers-prediction-1-2-2027-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Timberwolves -2.5",
+       "odds": 1.97,
+       "stars": 3,
+       "reason": "Occasione di rimbalzo: Minnesota ha vinto 8 degli ultimi 10 scontri diretti ed è 12-4 in trasferta.",
+       "url": "https://www.pickswise.com/nba/games/indiana-pacers-minnesota-timberwolves-nba-2027-01-02-1900/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "T. Shannon Jr. Over 2.5 assist (modello SportsLine)",
+       "odds": 2.22,
+       "stars": null,
+       "reason": "Prop gratuita del modello SportsLine (proiezione 2.5); nessun esperto nominato.",
+       "url": "https://www.cbssports.com/nba/picks/"
+      }
+     ],
+     "consensus": "Disaccordo diretto sullo spread: PickDawgz Pacers +2.5, Pickswise Timberwolves -2.5 (etichetta Pickswise ambigua \"-2.5 -3.5\")."
+    },
+    {
+     "start": "2027-01-03T00:00:00Z",
+     "comp": "NBA",
+     "home": "New Orleans Pelicans",
+     "away": "Miami Heat",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Heat -6.5",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Heat vincenti in 9 degli ultimi 10 scontri; Pelicans in lunga serie negativa.",
+       "url": "https://pickdawgz.com/nba-picks/heat-vs-pelicans-prediction-1-2-2027-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 231.5",
+       "odds": 1.95,
+       "stars": 4,
+       "reason": "Ritmo alto di Miami (circa 117 punti fatti e subiti a partita): il totale è raggiungibile.",
+       "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-miami-heat-nba-2027-01-02-1900/picks/"
+      }
+     ],
+     "consensus": "Mercati diversi ma compatibili: PickDawgz su Miami -6.5, Pickswise sull'Over 231.5 (4 stelle)."
+    },
+    {
+     "start": "2027-01-03T00:30:00Z",
+     "comp": "NBA",
+     "home": "Atlanta Hawks",
+     "away": "Dallas Mavericks",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Mavericks +6.5",
+       "odds": 1.95,
+       "stars": null,
+       "reason": "Dallas in gran forma (9 delle ultime 10); Hawks non meritano di essere favoriti di così tanto.",
+       "url": "https://pickdawgz.com/nba-picks/mavericks-vs-hawks-prediction-1-2-2027-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Mavericks +6.5."
+    },
+    {
+     "start": "2027-01-03T01:00:00Z",
+     "comp": "NBA",
+     "home": "Chicago Bulls",
+     "away": "Los Angeles Lakers",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Bulls +6.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Linee dei Lakers gonfiate dal pubblico; Bulls coprono spesso da underdog in casa.",
+       "url": "https://pickdawgz.com/nba-picks/lakers-vs-bulls-prediction-1-2-2027-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Bulls +6.5; la tabella dell'articolo indica +7.5 (-115), quota omessa per incoerenza."
+    },
+    {
+     "start": "2027-01-03T01:00:00Z",
+     "comp": "NBA",
+     "home": "Oklahoma City Thunder",
+     "away": "Utah Jazz",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Thunder -11.5",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "OKC ha vinto 9 scontri di fila con Utah; Jazz alla seconda sera di un back-to-back.",
+       "url": "https://pickdawgz.com/nba-picks/jazz-vs-thunder-prediction-1-2-2027-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Thunder -11.5",
+       "odds": 1.91,
+       "stars": 3,
+       "reason": "Jazz stanchi in trasferta contro Thunder riposati, con SGA reduce da due gare da 40 punti.",
+       "url": "https://www.pickswise.com/nba/games/oklahoma-city-thunder-utah-jazz-nba-2027-01-02-2000/picks/"
+      }
+     ],
+     "consensus": "Pieno accordo: entrambe le fonti su Thunder -11.5 a -110."
+    },
+    {
+     "start": "2027-01-03T01:30:00Z",
+     "comp": "NBA",
+     "home": "Golden State Warriors",
+     "away": "Brooklyn Nets",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Nets +8.5",
+       "odds": 1.89,
+       "stars": null,
+       "reason": "Prezzo dei Warriors gonfiato dopo un grosso movimento di mercato; Nets 21-13 contro lo spread.",
+       "url": "https://pickdawgz.com/nba-picks/nets-vs-warriors-prediction-1-2-2027-nba-picks-today/"
+      }
+     ],
+     "consensus": "Solo PickDawgz: Nets +8.5. Nota: l'articolo elenca Curry fuori tra gli infortuni, in contrasto con l'analisi."
+    },
+    {
+     "start": "2027-01-03T02:00:00Z",
+     "comp": "NBA",
+     "home": "Phoenix Suns",
+     "away": "Sacramento Kings",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Suns -12.5",
+       "odds": null,
+       "stars": null,
+       "reason": "Kings 4-28 e in serie negativa; Suns vincenti negli ultimi 6 scontri diretti.",
+       "url": "https://pickdawgz.com/nba-picks/kings-vs-suns-prediction-1-2-2027-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Kings +13.5",
+       "odds": 1.98,
+       "stars": 3,
+       "reason": "Sacramento ha abbastanza attacco per restare in partita da grosso underdog.",
+       "url": "https://www.pickswise.com/nba/games/phoenix-suns-sacramento-kings-nba-2027-01-02-2100/picks/"
+      }
+     ],
+     "consensus": "Disaccordo: PickDawgz Suns -12.5 (tabella -13.5, quota omessa), Pickswise Kings +13.5 (etichetta +12.5). Linee incoerenti in entrambe le fonti."
+    },
+    {
+     "start": "2027-01-03T03:00:00Z",
+     "comp": "NBA",
+     "home": "Portland Trail Blazers",
+     "away": "Boston Celtics",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Trail Blazers vincente/coprono (linea incoerente: -1.5 nel pick, +1.5 in tabella)",
+       "odds": null,
+       "stars": null,
+       "reason": "Rientra Lillard; Celtics alla seconda sera di un back-to-back dopo 15 vittorie di fila.",
+       "url": "https://pickdawgz.com/nba-picks/celtics-vs-trail-blazers-prediction-1-2-2027-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Celtics -1.5",
+       "odds": 1.95,
+       "stars": 2,
+       "reason": "Boston in lunga striscia vincente e con Tatum atteso al rientro.",
+       "url": "https://www.pickswise.com/nba/games/portland-trail-blazers-boston-celtics-nba-2027-01-02-2200/picks/"
+      }
+     ],
+     "consensus": "Disaccordo: PickDawgz su Portland, Pickswise su Boston -1.5 (2 stelle). PickDawgz ha linee contraddittorie tra pick e tabella."
     }
    ]
   },
   "nhl": {
    "sources": {
     "pickdawgz": {
-     "status": "ok",
-     "count": 5,
-     "note": "5 articoli del 1/1/2027 (aggiunti Panthers-Predators e Devils-Ducks)"
+     "status": "pending",
+     "count": 0,
+     "note": "elenco NHL leggibile ma senza articoli del 2/1/2027 (ultimi: 1/1/2027)"
     },
     "pickswise": {
      "status": "ok",
-     "count": 5,
-     "note": "5 pick del 1/1/2027 dalla pagina elenco; 3-Way Moneyline vale solo nei tempi regolamentari"
+     "count": 6,
+     "note": "6 pick del 2/1/2027 dalla pagina elenco"
     },
     "cbs": {
      "status": "ok",
      "count": 3,
-     "note": "tenuti i 3 prop SportsLine già presenti; expert-picks a pagamento"
+     "note": "3 prop gratuite del modello SportsLine (pagina senza data esplicita); expert-picks a pagamento"
     }
    },
    "games": [
-    {
-     "start": "2026-12-31T19:00:00Z",
-     "comp": "NHL",
-     "home": "Columbus Blue Jackets",
-     "away": "Washington Capitals",
-     "picks": [
-      {
-       "src": "pickdawgz",
-       "pick": "Capitals vincente",
-       "odds": 1.85,
-       "stars": null,
-       "reason": "Quota dei Blue Jackets gonfiata dal back-to-back dei Capitals, che hanno vinto 8 degli ultimi 10 scontri diretti.",
-       "url": "https://pickdawgz.com/nhl-picks/capitals-vs-blue-jackets-prediction-12-31-2026-todays-nhl-picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "Over 6.5",
-       "odds": 1.88,
-       "stars": null,
-       "reason": "Todd Fuhrman (pick gratuito CBS): Washington dovrebbe schierare il portiere di riserva Lindgren nel back-to-back.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Capitals vincente",
-       "odds": 1.8,
-       "stars": 4,
-       "reason": "Capitals con 4 vittorie di fila e 11 nelle ultime 14, attacco tra i migliori.",
-       "url": "https://www.pickswise.com/nhl/games/columbus-blue-jackets-washington-capitals-nhl-2026-12-31-1400/picks/"
-      }
-     ],
-     "consensus": "PickDawgz e Pickswise (4 stelle) concordano sui Capitals vincenti (moneyline, quote -118 e -110); CBS (Fuhrman) aggiunge Over 6.5 per il portiere di riserva di Washington, compatibile con una vittoria Capitals in partita aperta."
-    },
-    {
-     "start": "2026-12-31T19:00:00Z",
-     "comp": "NHL",
-     "home": "Detroit Red Wings",
-     "away": "Carolina Hurricanes",
-     "picks": [
-      {
-       "src": "cbs",
-       "pick": "J. Blake Over 2.5 tiri in porta (modello SportsLine)",
-       "odds": 2.42,
-       "stars": null,
-       "reason": "Il modello SportsLine proietta 2,9 tiri in porta per Jackson Blake.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 6",
-       "odds": 1.93,
-       "stars": 3,
-       "reason": "Entrambi i portieri titolari con numeri ottimi: attesi pochi gol.",
-       "url": "https://www.pickswise.com/nhl/games/detroit-red-wings-carolina-hurricanes-nhl-2026-12-31-1400/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "A. Svechnikov Over 2.5 tiri in porta",
-       "odds": 1.93,
-       "stars": null,
-       "reason": "Angelo Magliocca (pick gratuito CBS): penalty kill di Detroit 27° nella lega.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Hurricanes vincente",
-       "odds": 1.36,
-       "stars": null,
-       "reason": "Carolina è più forte e segna molto; Detroit ha perso sette volte di fila da sfavorita in casa.",
-       "url": "https://pickdawgz.com/nhl-picks/hurricanes-vs-red-wings-prediction-12-31-2026-todays-nhl-picks/"
-      }
-     ],
-     "consensus": "PickDawgz punta sugli Hurricanes vincenti (quota bassa, 1.36); Pickswise vede pochi gol (Under 6) e CBS ha prop Over tiri in porta: compatibili. PickDawgz cita un 'sistema vincente' senza dati verificabili."
-    },
-    {
-     "start": "2026-12-31T19:00:00Z",
-     "comp": "NHL",
-     "home": "Ottawa Senators",
-     "away": "Pittsburgh Penguins",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Senators vincente (3-Way, solo tempi regolamentari)",
-       "odds": 1.87,
-       "stars": 5,
-       "reason": "Penguins in stagione negativa, pieni di infortuni e senza slancio contro la capolista Atlantic.",
-       "url": "https://www.pickswise.com/nhl/games/ottawa-senators-pittsburgh-penguins-nhl-2026-12-31-1400/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Senators -1.5",
-       "odds": 2.24,
-       "stars": null,
-       "reason": "Ottawa nettamente superiore in casa e in porta; Pittsburgh ha perso tre di fila subendo 15 gol nelle ultime due.",
-       "url": "https://pickdawgz.com/nhl-picks/penguins-vs-senators-prediction-12-31-2026-todays-nhl-picks/"
-      }
-     ],
-     "consensus": "Accordo sui Senators: Pickswise (best bet 5 stelle) col 3-Way Moneyline, valido solo nei tempi regolamentari, PickDawgz col puck line -1.5 (vittoria con 2+ gol di scarto)."
-    },
-    {
-     "start": "2026-12-31T19:00:00Z",
-     "comp": "NHL",
-     "home": "Tampa Bay Lightning",
-     "away": "Montreal Canadiens",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Canadiens vincente",
-       "odds": 1.91,
-       "stars": 2,
-       "reason": "Tampa ha perso 5 di fila e ha sospeso Kucherov in attesa di scambio; Montreal solida in trasferta.",
-       "url": "https://www.pickswise.com/nhl/games/tampa-bay-lightning-montr-al-canadiens-nhl-2026-12-31-1400/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Canadiens vincente",
-       "odds": 2.15,
-       "stars": null,
-       "reason": "Sistema 'contro' le squadre di casa dopo una sconfitta di misura e alla terza gara in quattro giorni: Tampa rientra nel profilo.",
-       "url": "https://pickdawgz.com/nhl-picks/canadiens-vs-lightning-prediction-12-31-2026-todays-nhl-picks-2/"
-      }
-     ],
-     "consensus": "Accordo sui Canadiens vincenti (Pickswise 2 stelle, PickDawgz). Quote incoerenti: PickDawgz scrive +115 ma la sua tabella dà -112. Il sistema PickDawgz (100-59 dal 2018, +28% di rendimento) è un claim non verificabile."
-    },
-    {
-     "start": "2026-12-31T20:00:00Z",
-     "comp": "NHL",
-     "home": "Vegas Golden Knights",
-     "away": "St. Louis Blues",
-     "picks": [
-      {
-       "src": "cbs",
-       "pick": "D. Holloway Over 1.5 tiri in porta (modello SportsLine)",
-       "odds": 1.55,
-       "stars": null,
-       "reason": "Il modello SportsLine proietta 2,2 tiri in porta per Dylan Holloway.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Under 6.5",
-       "odds": 1.87,
-       "stars": 3,
-       "reason": "Vegas concede meno di 2.9 gol a partita ed è forte in casa; St. Louis poco prolifica.",
-       "url": "https://www.pickswise.com/nhl/games/vegas-golden-knights-st-louis-blues-nhl-2026-12-31-1500/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Golden Knights vincente",
-       "odds": 1.65,
-       "stars": null,
-       "reason": "Vegas torna in casa dopo un periodo difficile e ha vinto le ultime quattro contro squadre della Central.",
-       "url": "https://pickdawgz.com/nhl-picks/blues-vs-golden-knights-prediction-12-31-2026-todays-nhl-picks/"
-      }
-     ],
-     "consensus": "PickDawgz su Vegas vincente, Pickswise sull'Under 6.5: compatibili (vittoria Vegas in partita chiusa). Quote PickDawgz incoerenti (-145 nel pick, -155 in tabella)."
-    },
-    {
-     "start": "2026-12-31T23:00:00Z",
-     "comp": "NHL – Winter Classic",
-     "home": "Utah Mammoth",
-     "away": "Colorado Avalanche",
-     "picks": [
-      {
-       "src": "cbs",
-       "pick": "Mammoth vincente",
-       "odds": 2.12,
-       "stars": null,
-       "reason": "Matt Severance (pick gratuito CBS): Utah viene da una serie record di 8 partite casalinghe con punti.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "C. Keller Over 2.5 tiri in porta (modello SportsLine)",
-       "odds": 2.26,
-       "stars": null,
-       "reason": "Il modello SportsLine proietta 2,9 tiri in porta per Clayton Keller.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 6",
-       "odds": 2.12,
-       "stars": 3,
-       "reason": "Colorado secondo attacco della lega e senza il portiere titolare; penalty kill di Utah 26°.",
-       "url": "https://www.pickswise.com/nhl/games/utah-mammoth-colorado-avalanche-nhl-2026-12-31-1800/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Mammoth vincente",
-       "odds": 2.1,
-       "stars": null,
-       "reason": "Utah ha battuto Colorado due volte quest'anno, vince spesso in casa e Colorado è senza il portiere titolare.",
-       "url": "https://pickdawgz.com/nhl-picks/avalanche-vs-mammoth-prediction-12-31-2026-todays-nhl-picks/"
-      }
-     ],
-     "consensus": "PickDawgz e CBS (Severance) concordano su Utah vincente; Pickswise prevede l'Over per l'attacco di Colorado senza portiere titolare: non in contrasto. Pickswise incoerente sulla linea (Over 6 nella scheda, 6.5 in tabella). Partita all'aperto (Winter Classic)."
-    },
     {
      "start": "2027-01-01T01:00:00Z",
      "comp": "NHL",
@@ -844,6 +722,141 @@
       }
      ],
      "consensus": "Entrambe sui Wild: PickDawgz puck line -1.5 (quota +120 in tabella, +125 nel titolo), Pickswise 3-Way Moneyline valida solo nei tempi regolamentari. Il 'sistema' di PickDawgz non è verificabile."
+    },
+    {
+     "start": "2027-01-02T18:00:00Z",
+     "comp": "NHL",
+     "home": "Florida Panthers",
+     "away": "Montreal Canadiens",
+     "picks": [
+      {
+       "src": "cbs",
+       "pick": "L. Hutson Under 1.5 tiri in porta (modello SportsLine)",
+       "odds": 2.0,
+       "stars": null,
+       "reason": "Prop gratuita del modello SportsLine (proiezione 1.3); pagina senza data esplicita.",
+       "url": "https://www.cbssports.com/nhl/picks/"
+      }
+     ],
+     "consensus": "Solo una prop del modello CBS/SportsLine; data della pagina non esplicita."
+    },
+    {
+     "start": "2027-01-02T20:30:00Z",
+     "comp": "NHL",
+     "home": "Detroit Red Wings",
+     "away": "Edmonton Oilers",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Over 6",
+       "odds": 2.13,
+       "stars": 3,
+       "reason": "Portiere di Detroit reduce dalla peggior gara stagionale; Red Wings con 13 gol nelle ultime 3.",
+       "url": "https://www.pickswise.com/nhl/games/detroit-red-wings-edmonton-oilers-nhl-2027-01-02-1530/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "R. Nugent-Hopkins Over 1.5 tiri in porta (modello SportsLine)",
+       "odds": 1.83,
+       "stars": null,
+       "reason": "Prop gratuita del modello SportsLine (proiezione 1.8).",
+       "url": "https://www.cbssports.com/nhl/picks/"
+      }
+     ],
+     "consensus": "Pickswise su Over 6; CBS con prop offensiva su Nugent-Hopkins: orientamento simile verso una gara aperta."
+    },
+    {
+     "start": "2027-01-03T00:00:00Z",
+     "comp": "NHL",
+     "home": "Tampa Bay Lightning",
+     "away": "Buffalo Sabres",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Over 6",
+       "odds": 2.04,
+       "stars": 3,
+       "reason": "I due precedenti stagionali sono finiti Over; Tampa senza Kucherov e con 6 sconfitte di fila.",
+       "url": "https://www.pickswise.com/nhl/games/tampa-bay-lightning-buffalo-sabres-nhl-2027-01-02-1900/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise: Over 6."
+    },
+    {
+     "start": "2027-01-03T00:00:00Z",
+     "comp": "NHL",
+     "home": "Winnipeg Jets",
+     "away": "Calgary Flames",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Jets vincente (solo tempi regolamentari)",
+       "odds": 2.1,
+       "stars": 2,
+       "reason": "Calgary ha vinto 5-2 giovedì, ma il cambio di campo dovrebbe favorire Winnipeg.",
+       "url": "https://www.pickswise.com/nhl/games/winnipeg-jets-calgary-flames-nhl-2027-01-02-1900/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise (2 stelle). 3-Way Moneyline vale solo nei tempi regolamentari. Quota incoerente: +110 su DraftKings contro circa -105/-111 sugli altri book."
+    },
+    {
+     "start": "2027-01-03T00:00:00Z",
+     "comp": "NHL",
+     "home": "San Jose Sharks",
+     "away": "Toronto Maple Leafs",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Over 6.5",
+       "odds": 2.12,
+       "stars": 4,
+       "reason": "Sharks alla seconda di un back-to-back con penalty kill debole; Toronto subisce oltre 3.3 gol a gara.",
+       "url": "https://www.pickswise.com/nhl/games/san-jose-sharks-toronto-maple-leafs-nhl-2027-01-02-1900/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "J. Tavares Over 1.5 tiri in porta (modello SportsLine)",
+       "odds": 1.51,
+       "stars": null,
+       "reason": "Prop gratuita del modello SportsLine (proiezione 2.2).",
+       "url": "https://www.cbssports.com/nhl/picks/"
+      }
+     ],
+     "consensus": "Concordanza di fondo: Pickswise Over 6.5 (4 stelle) e CBS con prop offensiva su Tavares."
+    },
+    {
+     "start": "2027-01-03T01:00:00Z",
+     "comp": "NHL",
+     "home": "Dallas Stars",
+     "away": "Chicago Blackhawks",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Under 6",
+       "odds": 1.72,
+       "stars": 3,
+       "reason": "Chicago segna 2.39 gol a gara in trasferta; Dallas senza Robertson e Rantanen.",
+       "url": "https://www.pickswise.com/nhl/games/dallas-stars-chicago-blackhawks-nhl-2027-01-02-2000/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise: Under 6."
+    },
+    {
+     "start": "2027-01-03T03:00:00Z",
+     "comp": "NHL",
+     "home": "Seattle Kraken",
+     "away": "New York Islanders",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Under 6.5",
+       "odds": 1.78,
+       "stars": 2,
+       "reason": "Islanders incerottati e sotto i 3 gol a gara; Seattle reduce da due 3-1 consecutivi.",
+       "url": "https://www.pickswise.com/nhl/games/seattle-kraken-new-york-islanders-nhl-2027-01-02-2200/picks/"
+      }
+     ],
+     "consensus": "Solo Pickswise (2 stelle): Under 6.5."
     }
    ]
   },
@@ -851,18 +864,18 @@
    "sources": {
     "pickdawgz": {
      "status": "ok",
-     "count": 0,
-     "note": "nessuna partita NFL fino alle 12:00 di domani (ora italiana); non riletta, mantenuti i pick di Ravens-Bengals"
+     "count": 1,
+     "note": "1 partita sabato 2/1/2027 (Commanders-Jaguars)"
     },
     "pickswise": {
      "status": "ok",
-     "count": 0,
-     "note": "nessuna partita NFL fino alle 12:00 di domani (ora italiana); non riletta, mantenuti i pick di Ravens-Bengals"
+     "count": 4,
+     "note": "4 pick sulle 2 partite di sabato 2/1/2027"
     },
     "cbs": {
      "status": "ok",
-     "count": 0,
-     "note": "nessuna partita NFL fino alle 12:00 di domani (ora italiana); non riletta, mantenuti i pick di Ravens-Bengals"
+     "count": 2,
+     "note": "pagina contro lo spread rifiutata da WebFetch; riportata la maggioranza straight-up della Week 17"
     }
    },
    "games": [
@@ -906,6 +919,80 @@
       }
      ],
      "consensus": "Disaccordo: Pickswise (5 stelle, Bengals -10.5) e la maggioranza CBS (6 su 7) sui Bengals; PickDawgz sui Ravens +11.5. Linea di mercato ora intorno a -10.5 (SportsLine: Bengals -10.5, totale 51.5)."
+    },
+    {
+     "start": "2027-01-02T21:30:00Z",
+     "comp": "NFL – Week 17",
+     "home": "Jacksonville Jaguars",
+     "away": "Washington Commanders",
+     "picks": [
+      {
+       "src": "pickdawgz",
+       "pick": "Jaguars -6.5",
+       "odds": 1.91,
+       "stars": null,
+       "reason": "Jaguars 11-4 in corsa per il seed, coprono spesso da favoriti di 3+ in casa; Washington quasi fuori dai playoff.",
+       "url": "https://pickdawgz.com/nfl-picks/commanders-vs-jaguars-prediction-1-2-2027-todays-nfl-picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Commanders +6.5",
+       "odds": 1.95,
+       "stars": 3,
+       "reason": "Jacksonville ha già il titolo di division, Washington lotta per la stagione.",
+       "url": "https://www.pickswise.com/nfl/games/jacksonville-jaguars-washington-commanders-nfl-2027-01-02-1300/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 43.5",
+       "odds": 1.93,
+       "stars": 4,
+       "reason": "Il totale è già sceso di tre punti: valore sull'Over.",
+       "url": "https://www.pickswise.com/nfl/games/jacksonville-jaguars-washington-commanders-nfl-2027-01-02-1300/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "6 su 7 esperti: Jaguars vincente (straight-up)",
+       "odds": null,
+       "stars": null,
+       "reason": "Pagina CBS contro lo spread non leggibile; riportata la maggioranza straight-up degli esperti CBS.",
+       "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/17"
+      }
+     ],
+     "consensus": "Disaccordo sullo spread: PickDawgz Jaguars -6.5, Pickswise Commanders +6.5; gli esperti CBS scelgono i Jaguars vincenti (straight-up, non ATS). Pickswise aggiunge Over 43.5."
+    },
+    {
+     "start": "2027-01-03T01:00:00Z",
+     "comp": "NFL – Week 17",
+     "home": "Los Angeles Chargers",
+     "away": "Kansas City Chiefs",
+     "picks": [
+      {
+       "src": "pickswise",
+       "pick": "Chiefs -6.5",
+       "odds": 1.83,
+       "stars": 4,
+       "reason": "KC reduce dal 20-9 sui 49ers e con più motivazioni dei Chargers.",
+       "url": "https://www.pickswise.com/nfl/games/los-angeles-chargers-kansas-city-chiefs-nfl-2027-01-02-1300/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Under 43.5",
+       "odds": 2.02,
+       "stars": 3,
+       "reason": "Il precedente stagionale ha prodotto solo 28 punti; la difesa dei Chargers ha tenuto SF a una cifra.",
+       "url": "https://www.pickswise.com/nfl/games/los-angeles-chargers-kansas-city-chiefs-nfl-2027-01-02-1300/picks/"
+      },
+      {
+       "src": "cbs",
+       "pick": "7 su 7 esperti: Chiefs vincente (straight-up)",
+       "odds": null,
+       "stars": null,
+       "reason": "Pagina CBS contro lo spread non leggibile; riportata la scelta unanime straight-up degli esperti CBS.",
+       "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/17"
+      }
+     ],
+     "consensus": "Accordo sui Chiefs: Pickswise Chiefs -6.5 (4 stelle) e 7/7 esperti CBS per KC vincente (straight-up). Pickswise indica Under 44 in tabella e u43.5 nel pick."
     }
    ]
   }
