@@ -1,17 +1,17 @@
 {
- "updatedAt": "2027-01-02T12:14:25Z",
+ "updatedAt": "2027-01-02T13:14:09Z",
  "sports": {
   "nba": {
    "sources": {
     "pickdawgz": {
      "status": "ok",
      "count": 10,
-     "note": "10 articoli del 2/1/2027 (letti nel giro delle 12:16); alle 13:08 la pagina elenco è stata rifiutata da WebFetch, pick mantenuti"
+     "note": "10 articoli del 2/1/2027 (letti nel giro delle 12:16); pagina elenco non riletta, pick mantenuti"
     },
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "6 pick del 2/1/2027 dalla pagina elenco (ricontrollati alle 13:08, quote aggiornate)"
+     "note": "6 pick del 2/1/2027 (letti nel giro delle 13:08); alle 14:08 WebFetch ha restituito solo una copia vecchia di ottobre, pick mantenuti"
     },
     "cbs": {
      "status": "ok",
@@ -20,64 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2027-01-01T01:00:00Z",
-     "comp": "NBA",
-     "home": "New Orleans Pelicans",
-     "away": "Los Angeles Lakers",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Lakers -12.5",
-       "odds": 1.93,
-       "stars": 3,
-       "reason": "Doncic e Reaves disponibili, mentre New Orleans arriva da nove sconfitte di fila.",
-       "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-los-angeles-lakers-nba-2026-12-31-2000/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Lakers -12.5",
-       "odds": 1.94,
-       "stars": null,
-       "reason": "Lakers molto più costanti (25-8, 21-12 ATS); Pelicans 1-9 nelle ultime 10. L'autore la definisce solo una preferenza leggera.",
-       "url": "https://pickdawgz.com/nba-picks/lakers-vs-pelicans-prediction-12-31-2026-nba-picks-today/"
-      }
-     ],
-     "consensus": "PickDawgz e Pickswise concordano sui Lakers con lo spread (-12.5 e -10.5); PickDawgz lo considera un pick debole. La scheda Pickswise mostra linee incoerenti (-12.5 e -10.5)."
-    },
-    {
-     "start": "2027-01-01T01:00:00Z",
-     "comp": "NBA",
-     "home": "Oklahoma City Thunder",
-     "away": "Miami Heat",
-     "picks": [
-      {
-       "src": "cbs",
-       "pick": "Thunder -2.5",
-       "odds": 1.95,
-       "stars": null,
-       "reason": "Brad Thomas (pick gratuito CBS): OKC ha vinto 8 delle ultime 10 con 6+ punti, Miami 4 sconfitte di fila.",
-       "url": "https://www.cbssports.com/nba/picks"
-      },
-      {
-       "src": "cbs",
-       "pick": "J. McCain Over 2.5 triple",
-       "odds": 1.76,
-       "stars": null,
-       "reason": "Prop Bet Guy (pick gratuito CBS): McCain tira molto da tre dopo l'infortunio di Mitchell; Miami concede tante triple.",
-       "url": "https://www.cbssports.com/nba/picks"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Thunder -2.5",
-       "odds": 1.95,
-       "stars": 4,
-       "reason": "Pick a 4 stelle dalla pagina elenco Pickswise; motivazione dettagliata non letta in questo giro.",
-       "url": "https://www.pickswise.com/nba/games/oklahoma-city-thunder-miami-heat-nba-2026-12-31-2000/"
-      }
-     ],
-     "consensus": "CBS (Brad Thomas) e Pickswise (4 stelle) concordano: Thunder -2.5; il prop su McCain Over 2.5 triple è coerente."
-    },
     {
      "start": "2027-01-01T02:00:00Z",
      "comp": "NBA",
@@ -518,12 +460,12 @@
     "pickdawgz": {
      "status": "error",
      "count": 0,
-     "note": "pagina elenco NHL rifiutata da WebFetch; nessun articolo NHL del 2/1/2027 trovato con la ricerca"
+     "note": "pagina elenco NHL rifiutata da WebFetch (14:08); nessun articolo NHL del 2/1/2027 trovato con la ricerca"
     },
     "pickswise": {
      "status": "ok",
      "count": 6,
-     "note": "6 pick del 2/1/2027 dalla pagina elenco"
+     "note": "6 pick del 2/1/2027 (letti in un giro precedente); alle 14:08 WebFetch ha restituito solo una copia vecchia di ottobre, pick mantenuti"
     },
     "cbs": {
      "status": "ok",
@@ -532,31 +474,6 @@
     }
    },
    "games": [
-    {
-     "start": "2027-01-01T01:00:00Z",
-     "comp": "NHL",
-     "home": "Calgary Flames",
-     "away": "Winnipeg Jets",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Under 6.5",
-       "odds": 1.8,
-       "stars": 3,
-       "reason": "Entrambe tirano molto ma segnano poco: gol col contagocce.",
-       "url": "https://www.pickswise.com/nhl/games/calgary-flames-winnipeg-jets-nhl-2026-12-31-2000/picks/"
-      },
-      {
-       "src": "cbs",
-       "pick": "J. Farabee Over 0.5 punti",
-       "odds": 1.83,
-       "stars": null,
-       "reason": "Angelo Magliocca (pick gratuito CBS): Winnipeg tra le peggiori per gol attesi concessi; Farabee 17 punti in 18 gare casalinghe.",
-       "url": "https://www.cbssports.com/nhl/picks/"
-      }
-     ],
-     "consensus": "Pickswise Under 6.5 (3 stelle) e CBS prop Farabee a segno/assist: compatibili."
-    },
     {
      "start": "2027-01-01T02:00:00Z",
      "comp": "NHL",
