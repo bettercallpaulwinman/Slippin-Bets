@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T14:09:23Z",
+ "updatedAt": "2027-01-02T15:09:40Z",
  "sports": {
   "nba": {
    "sources": {
@@ -10,8 +10,8 @@
     },
     "pickswise": {
      "status": "ok",
-     "count": 6,
-     "note": "6 pick del 2/1/2027 (letti nel giro delle 13:08); alle 14:08 WebFetch ha restituito solo una copia vecchia di ottobre, pick mantenuti"
+     "count": 9,
+     "note": "9 pick del 2/1/2027 dalla pagina elenco (riletta alle 15:10 UTC); nessun pick per Nets-Warriors"
     },
     "cbs": {
      "status": "ok",
@@ -215,9 +215,17 @@
        "stars": null,
        "reason": "Prop gratuita del modello SportsLine (proiezione 5.6); nessun esperto nominato.",
        "url": "https://www.cbssports.com/nba/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Hornets vincente",
+       "odds": 2.16,
+       "stars": 2,
+       "reason": "Charlotte ha vinto 9 delle ultime 11 e punta su difesa, ritmo lento e rimbalzi.",
+       "url": "https://www.pickswise.com/nba/games/charlotte-hornets-cleveland-cavaliers-nba-2027-01-02-1300/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz sul lato (Hornets); CBS propone una prop. Attenzione: PickDawgz indica +2.5 nel pick ma +3.5 (-117) nella tabella quote, quota omessa."
+     "consensus": "Accordo sul lato: PickDawgz Hornets +2.5 e Pickswise Hornets vincenti; CBS propone una prop. PickDawgz indica +2.5 nel pick ma +3.5 in tabella, quota omessa."
     },
     {
      "start": "2027-01-02T22:00:00Z",
@@ -234,20 +242,20 @@
        "url": "https://pickdawgz.com/nba-picks/knicks-vs-nuggets-prediction-1-2-2027-nba-picks-today/"
       },
       {
-       "src": "pickswise",
-       "pick": "Knicks vincente",
-       "odds": 2.72,
-       "stars": 3,
-       "reason": "Difesa e fisicità dei Knicks possono mettere in difficoltà Denver; momento negativo da sfruttare come valore.",
-       "url": "https://www.pickswise.com/nba/games/denver-nuggets-new-york-knicks-nba-2027-01-02-1700/picks/"
-      },
-      {
        "src": "cbs",
        "pick": "C. Johnson Over 2.5 assist (modello SportsLine)",
        "odds": 2.46,
        "stars": null,
        "reason": "Prop gratuita del modello SportsLine (proiezione 2.7); nessun esperto nominato.",
        "url": "https://www.cbssports.com/nba/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Knicks vincente",
+       "odds": 2.46,
+       "stars": 3,
+       "reason": "Knicks in un momento negativo dopo la batosta a Phoenix: occasione di valore contro Denver.",
+       "url": "https://www.pickswise.com/nba/games/denver-nuggets-new-york-knicks-nba-2027-01-02-1700/picks/"
       }
      ],
      "consensus": "Disaccordo netto: PickDawgz su Denver -5.5, Pickswise sui Knicks vincenti. PickDawgz dà -5.5 nel pick ma -4.5 in tabella (quota omessa)."
@@ -267,23 +275,23 @@
        "url": "https://pickdawgz.com/nba-picks/timberwolves-vs-pacers-prediction-1-2-2027-nba-picks-today/"
       },
       {
-       "src": "pickswise",
-       "pick": "Timberwolves -2.5",
-       "odds": 1.97,
-       "stars": 3,
-       "reason": "Occasione di rimbalzo: Minnesota ha vinto 8 degli ultimi 10 scontri diretti ed è 12-4 in trasferta.",
-       "url": "https://www.pickswise.com/nba/games/indiana-pacers-minnesota-timberwolves-nba-2027-01-02-1900/picks/"
-      },
-      {
        "src": "cbs",
        "pick": "T. Shannon Jr. Over 2.5 assist (modello SportsLine)",
        "odds": 2.22,
        "stars": null,
        "reason": "Prop gratuita del modello SportsLine (proiezione 2.5); nessun esperto nominato.",
        "url": "https://www.cbssports.com/nba/picks/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Timberwolves -2.5",
+       "odds": 1.91,
+       "stars": 3,
+       "reason": "Minnesota ha vinto 8 degli ultimi 10 scontri diretti, è 12-4 in trasferta e ha la difesa migliore.",
+       "url": "https://www.pickswise.com/nba/games/indiana-pacers-minnesota-timberwolves-nba-2027-01-02-1900/picks/"
       }
      ],
-     "consensus": "Disaccordo diretto sullo spread: PickDawgz Pacers +2.5, Pickswise Timberwolves -2.5 (etichetta Pickswise ambigua \"-2.5 -3.5\")."
+     "consensus": "Disaccordo diretto sullo spread: PickDawgz Pacers +2.5, Pickswise Timberwolves -2.5."
     },
     {
      "start": "2027-01-03T00:00:00Z",
@@ -304,7 +312,7 @@
        "pick": "Over 231.5",
        "odds": 1.95,
        "stars": 4,
-       "reason": "Ritmo alto di Miami (circa 117 punti fatti e subiti a partita): il totale è raggiungibile.",
+       "reason": "Ritmo alto di Miami e due squadre che segnano e subiscono molto: Over preferito.",
        "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-miami-heat-nba-2027-01-02-1900/picks/"
       }
      ],
@@ -323,9 +331,17 @@
        "stars": null,
        "reason": "Dallas in gran forma (9 delle ultime 10); Hawks non meritano di essere favoriti di così tanto.",
        "url": "https://pickdawgz.com/nba-picks/mavericks-vs-hawks-prediction-1-2-2027-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Hawks -6.5",
+       "odds": 1.91,
+       "stars": 4,
+       "reason": "Dallas al secondo giorno consecutivo e senza il quintetto titolare.",
+       "url": "https://www.pickswise.com/nba/games/atlanta-hawks-dallas-mavericks-nba-2027-01-02-1930/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz: Mavericks +6.5."
+     "consensus": "Disaccordo: PickDawgz Mavericks +6.5, Pickswise Hawks -6.5 (4 stelle). Incoerenza interna a Pickswise: il suo articolo \"best bets\" del giorno consiglia invece Mavericks +6.5."
     },
     {
      "start": "2027-01-03T01:00:00Z",
@@ -340,9 +356,17 @@
        "stars": null,
        "reason": "Linee dei Lakers gonfiate dal pubblico; Bulls coprono spesso da underdog in casa.",
        "url": "https://pickdawgz.com/nba-picks/lakers-vs-bulls-prediction-1-2-2027-nba-picks-today/"
+      },
+      {
+       "src": "pickswise",
+       "pick": "Over 231.5",
+       "odds": 1.94,
+       "stars": 3,
+       "reason": "Entrambe giocano a ritmo alto e Doncic e Reaves sono disponibili.",
+       "url": "https://www.pickswise.com/nba/games/chicago-bulls-los-angeles-lakers-nba-2027-01-02-2000/picks/"
       }
      ],
-     "consensus": "Solo PickDawgz: Bulls +6.5; la tabella dell'articolo indica +7.5 (-115), quota omessa per incoerenza."
+     "consensus": "Mercati diversi: PickDawgz Bulls +6.5 (tabella +7.5, quota omessa), Pickswise Over 231.5 (nell'articolo best bets Over 232.5 a 1.88)."
     },
     {
      "start": "2027-01-03T01:00:00Z",
@@ -360,14 +384,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Thunder -11.5",
-       "odds": 1.91,
+       "pick": "Thunder -12",
+       "odds": 1.96,
        "stars": 3,
-       "reason": "Jazz stanchi in trasferta contro Thunder riposati, con SGA reduce da due gare da 40 punti.",
+       "reason": "Jazz stanchi in trasferta, SGA reduce da due gare consecutive da 40 punti.",
        "url": "https://www.pickswise.com/nba/games/oklahoma-city-thunder-utah-jazz-nba-2027-01-02-2000/picks/"
       }
      ],
-     "consensus": "Pieno accordo: entrambe le fonti su Thunder -11.5 a -110."
+     "consensus": "Accordo: entrambe le fonti sui Thunder (PickDawgz -11.5, Pickswise -12; la scheda Pickswise mostra linee da -11.5 a -12.5)."
     },
     {
      "start": "2027-01-03T01:30:00Z",
@@ -402,14 +426,14 @@
       },
       {
        "src": "pickswise",
-       "pick": "Kings +12.5",
+       "pick": "Kings +13.5",
        "odds": 1.98,
        "stars": 3,
-       "reason": "Sacramento ha abbastanza attacco per restare in partita da grosso underdog.",
+       "reason": "Sacramento ha abbastanza attacco per restare competitiva da grosso underdog.",
        "url": "https://www.pickswise.com/nba/games/phoenix-suns-sacramento-kings-nba-2027-01-02-2100/picks/"
       }
      ],
-     "consensus": "Disaccordo: PickDawgz Suns -12.5 (tabella -13.5, quota omessa), Pickswise Kings +12.5 (tabella +13.5). Linee incoerenti in entrambe le fonti."
+     "consensus": "Disaccordo: PickDawgz Suns -12.5 (tabella -13.5, quota omessa), Pickswise Kings (+12.5 nella scheda, +13.5 in tabella). Linee incoerenti in entrambe le fonti."
     },
     {
      "start": "2027-01-03T03:00:00Z",
@@ -430,7 +454,7 @@
        "pick": "Celtics -1.5",
        "odds": 1.95,
        "stars": 2,
-       "reason": "Boston in lunga striscia vincente e con Tatum atteso al rientro.",
+       "reason": "Boston è la squadra più in forma, a caccia della 15ª vittoria di fila, con Tatum atteso al rientro.",
        "url": "https://www.pickswise.com/nba/games/portland-trail-blazers-boston-celtics-nba-2027-01-02-2200/picks/"
       }
      ],
