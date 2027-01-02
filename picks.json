@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T13:14:09Z",
+ "updatedAt": "2027-01-02T14:09:23Z",
  "sports": {
   "nba": {
    "sources": {
@@ -20,23 +20,6 @@
     }
    },
    "games": [
-    {
-     "start": "2027-01-01T02:00:00Z",
-     "comp": "NBA",
-     "home": "Phoenix Suns",
-     "away": "New York Knicks",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Suns vincente",
-       "odds": 2.17,
-       "stars": 3,
-       "reason": "Suns in casa senza viaggio dopo la partita di mercoledì e Booker in grande forma.",
-       "url": "https://www.pickswise.com/nba/games/phoenix-suns-new-york-knicks-nba-2026-12-31-2100/picks/"
-      }
-     ],
-     "consensus": "Una sola fonte (Pickswise, 3 stelle): Suns vincenti da sfavoriti (+114/+117 a seconda del bookmaker)."
-    },
     {
      "start": "2027-01-01T22:00:00Z",
      "comp": "NBA",
@@ -460,7 +443,7 @@
     "pickdawgz": {
      "status": "error",
      "count": 0,
-     "note": "pagina elenco NHL rifiutata da WebFetch (14:08); nessun articolo NHL del 2/1/2027 trovato con la ricerca"
+     "note": "nessun articolo NHL del 2/1/2027 su PickDawgz (ultimi articoli recenti del sito solo college); ricontrollato alle 15:08"
     },
     "pickswise": {
      "status": "ok",
@@ -474,23 +457,6 @@
     }
    },
    "games": [
-    {
-     "start": "2027-01-01T02:00:00Z",
-     "comp": "NHL",
-     "home": "Dallas Stars",
-     "away": "New York Rangers",
-     "picks": [
-      {
-       "src": "pickswise",
-       "pick": "Rangers vincente",
-       "odds": 2.15,
-       "stars": 3,
-       "reason": "Dallas senza Robertson e Rantanen; Rangers con tre vittorie di fila.",
-       "url": "https://www.pickswise.com/nhl/games/dallas-stars-new-york-rangers-nhl-2026-12-31-2100/picks/"
-      }
-     ],
-     "consensus": "Una sola fonte (Pickswise, 3 stelle): Rangers vincenti contro Dallas senza Robertson e Rantanen. Quote diverse tra i book (+115 Bet365, +105 DraftKings); moneyline normale, non 3-Way."
-    },
     {
      "start": "2027-01-01T19:00:00Z",
      "comp": "NHL",
@@ -792,51 +758,10 @@
     "cbs": {
      "status": "ok",
      "count": 2,
-     "note": "pagina contro lo spread rifiutata da WebFetch; riportata la maggioranza straight-up della Week 17"
+     "note": "pagina esperti contro lo spread non leggibile; riportata la maggioranza straight-up della Week 17; articolo SportsLine Week 17 con pick a pagamento"
     }
    },
    "games": [
-    {
-     "start": "2027-01-01T01:15:00Z",
-     "comp": "NFL – Week 17",
-     "home": "Cincinnati Bengals",
-     "away": "Baltimore Ravens",
-     "picks": [
-      {
-       "src": "cbs",
-       "pick": "6 su 7 esperti: Bengals -10.5",
-       "odds": null,
-       "stars": null,
-       "reason": "Maggioranza contro lo spread nella tabella esperti CBS della settimana 17 (conteggio da lettura parziale della pagina).",
-       "url": "https://www.cbssports.com/nfl/picks/experts/against-the-spread/17/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Bengals -10.5",
-       "odds": 1.96,
-       "stars": 5,
-       "reason": "Matchup e momento pessimi per i Ravens, ideali per i Bengals.",
-       "url": "https://www.pickswise.com/nfl/games/cincinnati-bengals-baltimore-ravens-nfl-2026-12-31-2015/picks/"
-      },
-      {
-       "src": "pickswise",
-       "pick": "Over 51.5",
-       "odds": 1.91,
-       "stars": 4,
-       "reason": "Se Baltimore segna la sua media (22 punti) il totale può essere superato.",
-       "url": "https://www.pickswise.com/nfl/games/cincinnati-bengals-baltimore-ravens-nfl-2026-12-31-2015/picks/"
-      },
-      {
-       "src": "pickdawgz",
-       "pick": "Ravens +11.5",
-       "odds": 1.89,
-       "stars": null,
-       "reason": "Non vuole un favorito in doppia cifra con la settimana corta; difesa Bengals 29ª e molte gare dei Ravens decise di poco.",
-       "url": "https://pickdawgz.com/nfl-picks/ravens-vs-bengals-prediction-12-31-2026-todays-nfl-picks/"
-      }
-     ],
-     "consensus": "Disaccordo: Pickswise (5 stelle, Bengals -10.5) e la maggioranza CBS (6 su 7) sui Bengals; PickDawgz sui Ravens +11.5. Linea di mercato ora intorno a -10.5 (SportsLine: Bengals -10.5, totale 51.5)."
-    },
     {
      "start": "2027-01-02T21:30:00Z",
      "comp": "NFL – Week 17",
